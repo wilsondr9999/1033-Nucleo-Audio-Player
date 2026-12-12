@@ -1,0 +1,322 @@
+(footprint "[J] GCT MEM2061-01-188-00-A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MEM2061-01-188-00-A-4")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 5.785 -3.112 0)
+		(layer "F.SilkS")
+		(uuid "978bdc32-9278-4894-b7fa-f70cca4b411e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "MEM2061-01-188-00-A"
+		(at 5.785 -3.112 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "02dc35f7-91af-444b-87b4-999e2e3c77d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://gct.co/files/specs/mem2061-spec.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2f984f3-d0fd-43d6-970b-c48f42db7e8a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "CONN MICRO SD CARD R/A SMD"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fccb2cc4-0537-4341-8cf9-ac131f8efb32")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.24 -10.95)
+		(end -0.64 -10.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "683d1561-1ac9-447a-9e7c-64a5461a648a")
+	)
+	(fp_line
+		(start -1.24 1.025)
+		(end -1.24 -10.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "02460d74-52db-4e60-8281-965c22359190")
+	)
+	(fp_line
+		(start -1.24 4.5)
+		(end 11.26 4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c141ce9-76a8-4bd4-baf5-9288151ca8ea")
+	)
+	(fp_line
+		(start 7.7 5.025)
+		(end 7.7 5.025)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9a36cca-d9ea-4c96-8e01-fc3a768a6fbc")
+	)
+	(fp_line
+		(start 7.7 5.225)
+		(end 7.7 5.225)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb1012ea-97bd-419f-98ac-4163fa926b53")
+	)
+	(fp_line
+		(start 7.76 -10.95)
+		(end 12.76 -10.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "713fc852-9dc2-405e-b5eb-3be80f1704aa")
+	)
+	(fp_line
+		(start 12.76 -10.95)
+		(end 12.76 2.825)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b672bde6-c4c1-41e5-bafe-8175149a9e91")
+	)
+	(fp_arc
+		(start 7.7 5.025)
+		(mid 7.8 5.125)
+		(end 7.7 5.225)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89239133-e0cc-4b4f-af5a-a96f3ee41967")
+	)
+	(fp_arc
+		(start 7.7 5.225)
+		(mid 7.6 5.125)
+		(end 7.7 5.025)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a597b342-23a0-4313-8212-45ae5e0f77af")
+	)
+	(fp_line
+		(start -2.49 -12.25)
+		(end 14.06 -12.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ed138cae-82e4-40f9-baa0-7f22962b7345")
+	)
+	(fp_line
+		(start -2.49 6.025)
+		(end -2.49 -12.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "64987f57-59c5-46ef-8029-022c70b673a1")
+	)
+	(fp_line
+		(start 14.06 -12.25)
+		(end 14.06 6.025)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7d99acdc-0e64-4850-abc6-fa1d9b9eb990")
+	)
+	(fp_line
+		(start 14.06 6.025)
+		(end -2.49 6.025)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "74f5d309-2184-47de-b92f-0f7628ddad7b")
+	)
+	(fp_line
+		(start -1.24 -10.95)
+		(end 12.76 -10.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d9d3988-54f7-49c6-a06e-24a5d6f07461")
+	)
+	(fp_line
+		(start -1.24 4.5)
+		(end -1.24 -10.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f01067d1-c6d7-421e-8141-80464e838b5f")
+	)
+	(fp_line
+		(start 12.76 -10.95)
+		(end 12.76 4.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4337ca97-c2d1-4ea3-9adb-64c6e2970806")
+	)
+	(fp_line
+		(start 12.76 4.5)
+		(end -1.24 4.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d9de5866-f398-4253-85c6-c0413a7791b1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.785 -3.112 0)
+		(layer "F.Fab")
+		(uuid "86049c0e-7b51-45ce-9044-ea4ba8dc1f76")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "CD1" smd rect
+		(at 6.51 -10.55 90)
+		(size 1.4 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e6632617-a1f0-4928-b10a-36dfefbdf7a8")
+	)
+	(pad "CD2" smd rect
+		(at 0.81 -10.55 90)
+		(size 1.4 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d20ba6e7-34d6-433f-b2e1-8baa3db6aeb8")
+	)
+	(pad "G1" smd rect
+		(at 12.36 3.5)
+		(size 1.4 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c2894c32-0ed4-4a99-a576-8df0c3c2ec9c")
+	)
+	(pad "G2" smd rect
+		(at -0.79 2.5)
+		(size 1.4 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "75e3df3a-1a91-4ec8-8c74-cc546adb7cb0")
+	)
+	(pad "P1" smd rect
+		(at 7.7 0)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d970d710-db73-49b3-b11d-027ae987c9a2")
+	)
+	(pad "P2" smd rect
+		(at 6.6 -0.4)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "83e0e4bb-d133-49a5-9908-91e40798880d")
+	)
+	(pad "P3" smd rect
+		(at 5.5 0)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "647ccc4c-ba89-44f0-8424-2f8aa537ced3")
+	)
+	(pad "P4" smd rect
+		(at 4.4 0.2)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6ddaff6c-58e8-4b22-b56b-a588ca822d01")
+	)
+	(pad "P5" smd rect
+		(at 3.3 0)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "19235ca8-9b19-4bf3-a393-4aff6b052643")
+	)
+	(pad "P6" smd rect
+		(at 2.2 0.2)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6832ad99-90eb-4ca4-a511-7ab77a80d31b")
+	)
+	(pad "P7" smd rect
+		(at 1.1 0)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6d1e70c0-d9d7-40fa-a061-33a453ebceb0")
+	)
+	(pad "P8" smd rect
+		(at 0 0)
+		(size 0.8 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "de5914fe-6626-4d2b-8e67-2f7b328e1df3")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../Libraries/3D/GCT MEM2061-01-188-00-A.stp"
+		(offset
+			(xyz 5.780000123 -4.610000064 0.04999999999)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -180 -180)
+		)
+	)
+)
