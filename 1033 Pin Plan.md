@@ -25,14 +25,14 @@ through the Morpho headers (CN7 / CN10), with several GND pins.
 | **Audio (I2S2 → TAS5825P)** | I2S2_CK (SCLK) | PB13 | I2S2, Half-Duplex Master, transmit | |
 | | I2S2_WS (LRCLK) | PB12 | | |
 | | I2S2_SD (SDIN) | PB15 | | |
-| | (I2S2_MCK) | PC6 | *not enabled* | Left free; the TAS5825 family is believed to clock from SCLK with no MCLK (to confirm from the datasheet) |
+| | (I2S2_MCK) | PC6 | *not enabled* | Not needed: the TAS5825P has no MCLK pin and clocks from SCLK (32 or 64 × fs; TI SLASET9A). PC6 stays free |
 | **Control I2C (I2C3)** | I2C3_SCL | PC8 | I2C3 | Shared by the TAS5825P and the STUSB4500 (default addresses differ: STUSB4500 0x28, TAS5825P 0x4C–0x4F). Pull-ups on the extension board to its 3V3 |
 | | I2C3_SDA | PC9 | | |
 | **SD card (SPI3)** | SPI3_SCK | PC10 | SPI3, Full-Duplex Master | |
 | | SPI3_MISO | PC11 | | Pull-up on the extension board (SD SPI mode) |
 | | SPI3_MOSI | PC12 | | |
 | | SD_CS | PD2 | GPIO_Output, start low | Driven high by firmware once EXT_3V3_SENSE is high |
-| | SD_DET | PC7 | GPIO_EXTI7, both edges, pull-up | Card-detect switch |
+| | SD_DET | PC7 | GPIO_EXTI7, both edges, pull-up | Card-detect switch (GCT MEM2061, normally closed to the grounded shell): **low = no card, high = card inserted**. Wire one CD pad to PC7 with a pull-up; the shell pads must go to GND |
 | **Display (SPI1, ST7735)** | SPI1_SCK | PA5 | SPI1, Transmit Only Master | Shared with LD2 |
 | | SPI1_MOSI | PA7 | | |
 | | LCD_CS | PA4 | GPIO_Output, start low | Driven high by firmware once EXT_3V3_SENSE is high |
