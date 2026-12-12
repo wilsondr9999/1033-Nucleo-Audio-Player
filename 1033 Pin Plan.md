@@ -67,7 +67,17 @@ through ESD diodes while one board is unpowered.
   16-bit-in-32-bit frames. CubeMX's display (43.904 kHz) does not match what the HAL actually programs.
   Acceptable for this test; an exact rate would need an external clock on I2S_CKIN.
 
-## Open hardware point raised by this plan
-- If the USB-C source cannot give 20 V, the STUSB4500 falls back to 5 V. For the board to still power
-  up and show "incompatible supply", **the 3V3 buck must accept 5 V input as well as 20 V**
-  (e.g. 4.5–24 V input range). Pick the buck with this in mind.
+## USB PD start-up (firmware)
+The STUSB4500's factory defaults (PDO2 15 V / 1.5 A, PDO3 20 V / 1.0 A; DS12499 Table 16) would accept
+a 15 V or a 20 V / 1 A contract, so on **every power-up** the firmware must:
+1. Wait for EXT_3V3_SENSE high (the extension board's 3V3, and so the I2C pull-ups, is up).
+2. Write PDO2 and PDO3 = **20 V, 2.5 A** into the STUSB4500's working registers over I2C3
+   (7-bit address 0x28; ADDR0 and ADDR1 are grounded). The NVM is left at its factory values.
+3. Restart the PD negotiation (soft reset) so the source is asked again with the new PDOs.
+4. Wait until that negotiation has finished (ALERT on PD_ALERT, with a timeout).
+5. Read the negotiated contract. If it is 20 V at 2.5 A, release TAS_PDN and allow playback;
+   otherwise show "incompatible supply" on the display and keep TAS_PDN low.
+
+With no 20 V / 2.5 A match the STUSB4500 settles on a 5 V contract with the capability-mismatch flag
+set. The "20V" rail carries whatever was negotiated (5 V at first, every time), and POWER_OK2 / POWER_OK3
+are not used. The TPS560430 buck (4–36 V input) makes the extension 3V3 from any of these, even 5 V.
