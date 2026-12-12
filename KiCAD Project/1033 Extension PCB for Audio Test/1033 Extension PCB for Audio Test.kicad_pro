@@ -717,6 +717,10 @@
     [
       "1759cc07-0eb3-4c8d-88e1-2b058a89d668",
       "USB PD"
+    ],
+    [
+      "4b37e064-cd03-49b2-9b0b-d15032f8a810",
+      "Buck 3V3"
     ]
   ],
   "text_variables": {},
