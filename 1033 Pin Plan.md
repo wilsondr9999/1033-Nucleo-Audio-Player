@@ -1,0 +1,73 @@
+# 1033 Pin Plan — Nucleo-G474RE (STM32G474RET6, LQFP64)
+
+Status: **draft for CubeMX** (2026-12-12). Pin functions checked against the STM32CubeMX database
+(`STM32G474R(B-C-E)Tx.xml` and the NUCLEO-G474RE board file). All signals go to the extension board
+through the Morpho headers (CN7 / CN10), with several GND pins.
+
+## Pins already used by the Nucleo (do not use for the extension board)
+
+| Pin | Nucleo use | Notes |
+|---|---|---|
+| PA13, PA14 | SWDIO, SWCLK (ST-LINK) | Debugger |
+| PB3 | SWO (ST-LINK) | Kept free for trace output |
+| PA2, PA3 | LPUART1 TX/RX → ST-LINK virtual COM port | Kept for debug printf |
+| PF0, PF1 | HSE 24 MHz crystal | |
+| PC14, PC15 | LSE 32.768 kHz crystal | |
+| PC13 | B1 blue user button | Free to use as a spare button in firmware |
+| PG10 | NRST | |
+| PB8 | **BOOT0** | Avoid: a pull-up on this pin at reset can start the ROM bootloader |
+| PA5 | LD2 green LED | Shared with SPI1_SCK below; LD2 will flicker while the display updates (harmless) |
+
+## Extension board signals
+
+| Function | Signal | Pin | CubeMX mode | Notes |
+|---|---|---|---|---|
+| **Audio (I2S2 → TAS5825P)** | I2S2_CK (SCLK) | PB13 | I2S2, Half-Duplex Master, transmit | |
+| | I2S2_WS (LRCLK) | PB12 | | |
+| | I2S2_SD (SDIN) | PB15 | | |
+| | (I2S2_MCK) | PC6 | *not enabled* | Left free; the TAS5825 family is believed to clock from SCLK with no MCLK (to confirm from the datasheet) |
+| **Control I2C (I2C3)** | I2C3_SCL | PC8 | I2C3 | Shared by the TAS5825P and the STUSB4500 (default addresses differ: STUSB4500 0x28, TAS5825P 0x4C–0x4F). Pull-ups on the extension board to its 3V3 |
+| | I2C3_SDA | PC9 | | |
+| **SD card (SPI3)** | SPI3_SCK | PC10 | SPI3, Full-Duplex Master | |
+| | SPI3_MISO | PC11 | | Pull-up on the extension board (SD SPI mode) |
+| | SPI3_MOSI | PC12 | | |
+| | SD_CS | PD2 | GPIO_Output, start low | Driven high by firmware once EXT_3V3_SENSE is high |
+| | SD_DET | PC7 | GPIO_EXTI7, both edges, pull-up | Card-detect switch |
+| **Display (SPI1, ST7735)** | SPI1_SCK | PA5 | SPI1, Transmit Only Master | Shared with LD2 |
+| | SPI1_MOSI | PA7 | | |
+| | LCD_CS | PA4 | GPIO_Output, start low | Driven high by firmware once EXT_3V3_SENSE is high |
+| | LCD_DC | PA6 | GPIO_Output | |
+| | LCD_RST | PB0 | GPIO_Output, start low | |
+| | LCD_BL | PB6 | TIM4_CH1 PWM | Backlight brightness |
+| **Amplifier control** | TAS_PDN | PB14 | GPIO_Output, start low | Keeps the amp powered down until set up |
+| | TAS_FAULT | PC4 | GPIO_EXTI4, falling edge, pull-up | TAS5825P FAULTZ (open-drain) |
+| **USB PD** | PD_ALERT | PC3 | GPIO_EXTI3, falling edge, pull-up | STUSB4500 ALERT# (open-drain) |
+| **Buttons** | BTN_PLAY | PC0 | GPIO_EXTI0, falling edge, pull-up | Play/Pause |
+| | BTN_NEXT | PC1 | GPIO_EXTI1, falling edge, pull-up | Next Track |
+| **Power sense** | EXT_3V3_SENSE | PC2 | GPIO_EXTI2, both edges, **pull-down** | Through a series resistor (~10 kΩ) on the extension board, so the extension 3V3 cannot back-power the Nucleo |
+
+Every interrupt input uses a different EXTI line (0, 1, 2, 3, 4, 7), and none collides with B1 (EXTI13).
+
+## Free pins left for later
+PA0, PA1, PA8, PA9, PA10, PA11, PA12, PA15, PB1, PB2, PB4, PB5, PB7, PB9, PB10, PB11, PC5, PC6, PC13 (B1).
+
+## Power-up rule (from the project plan)
+The firmware keeps every extension-board signal idle (outputs low or high-impedance) until EXT_3V3_SENSE
+is high, and returns them to idle when it goes low. On the extension board, put series resistors
+(≈33–100 Ω) on the SPI / I2S lines driven into the Nucleo or out to unpowered parts, to limit current
+through ESD diodes while one board is unpowered.
+
+## Clock notes
+- SYSCLK 170 MHz: HSE 24 MHz, PLLM /6, PLLN ×85, PLLR /2. AHB 170 MHz, APB2 170 MHz.
+- **APB1 /2 = 85 MHz**, so SPI3 can reach the SD card's ≤400 kHz start-up clock (85 MHz /256 = 332 kHz).
+  SPI3 then runs at /4 = 21.25 MHz for data (SD SPI-mode limit 25 MHz). APB1 timers still run at 170 MHz.
+- SPI1 (APB2) /16 = 10.6 MHz for the ST7735.
+- I2S2 clocked from SYSCLK (170 MHz). The HAL rounds the divider at run time (stm32g4xx_hal_i2s.c), giving
+  44.1 kHz → 44.27 kHz (+0.39 %, ≈7 cents) and 48 kHz → 47.86 kHz (−0.29 %), for both 16-bit and
+  16-bit-in-32-bit frames. CubeMX's display (43.904 kHz) does not match what the HAL actually programs.
+  Acceptable for this test; an exact rate would need an external clock on I2S_CKIN.
+
+## Open hardware point raised by this plan
+- If the USB-C source cannot give 20 V, the STUSB4500 falls back to 5 V. For the board to still power
+  up and show "incompatible supply", **the 3V3 buck must accept 5 V input as well as 20 V**
+  (e.g. 4.5–24 V input range). Pick the buck with this in mind.
