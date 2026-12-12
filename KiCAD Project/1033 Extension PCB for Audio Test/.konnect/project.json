@@ -1,0 +1,8 @@
+{
+  "design_rules": [
+    "Board is OshPark 4-layer (1.6 mm FR408-HR, 1 oz outer / 0.5 oz inner, ENIG). Default track 8 mil (0.2032 mm), Power netclass track 12 mil (0.3048 mm), minimum clearance 6 mil (0.1524 mm). Never go below OshPark 4-layer minimums: 5 mil track, 4 mil annular ring, 18 mil via pad, 10 mil drill, 15 mil copper to board edge, 10 mil plated hole to inner-layer copper. See '1033 OshPark 4-Layer Specs.md' in the project root."
+  ],
+  "fab_constraints": {},
+  "naming_conventions": {},
+  "sourcing": {}
+}

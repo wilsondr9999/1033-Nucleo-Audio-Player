@@ -9,8 +9,9 @@
 **/.obsidian/
 **/Extras/
 
-# Per-machine Claude Code settings
+# Per-machine Claude Code settings and MCP server config (machine-specific paths)
 .claude/settings.local.json
+/.mcp.json
 
 # Part-import working folders (zips waiting to import; automatic library backups)
 **/Libraries/! Temp Import/
