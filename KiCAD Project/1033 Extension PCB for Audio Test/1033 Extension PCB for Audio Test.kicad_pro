@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 3.2,
+          "height": 3.2,
+          "width": 3.2
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -94,7 +94,19 @@
           ""
         ],
         [
+          "lib_footprint_mismatch|130870000|87430000|4e58e182-d6b6-4301-8cca-1a6a7e6acb37|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
           "lib_footprint_mismatch|144000000|136617500|c8f1b6f2-6b6b-489f-842f-78e09819a898|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|163890000|139500000|082e22aa-842c-4c3e-8782-37486d7fc1ca|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|179130000|88700000|9fa27e33-5340-42c3-aaa8-4ece2a4a19f0|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
