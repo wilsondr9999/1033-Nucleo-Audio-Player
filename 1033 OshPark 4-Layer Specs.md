@@ -59,6 +59,6 @@ Board size 6.35 mm × 6.35 mm minimum, 406.4 mm × 558.8 mm maximum.
 $10 per sq in for three boards; 9–14 calendar days.
 
 ## Ordering files
-- A `.kicad_pcb` can be uploaded directly. **Fill all zones (B) before saving**, because OshPark does not refill them.
+- **Upload Gerbers, not the `.kicad_pcb`.** OshPark accepts a `.kicad_pcb` upload but processes it with KiCad 9.x; this project is made in KiCad 10, which OshPark may not process correctly (decided 2026-12-13).
 - For Gerbers, plot F.Cu, In1.Cu, In2.Cu, B.Cu, F/B.SilkScreen, F/B.Mask and Edge.Cuts (paste optional), with X2 format on, aperture macros enabled and "plot on all layers" off.
 - For drill files, use Excellon with Absolute origin, Mirror Y off, Alternate drill mode on and decimal format.
