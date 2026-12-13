@@ -135,6 +135,112 @@
 			)
 		)
 	)
+	(sheet
+		(at 25.4 114.3)
+		(size 38.1 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "eda5812a-00e3-4a9a-b3f2-690f950d7372")
+		(property "Sheetname" "Display"
+			(at 25.4 113.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Display.kicad_sch"
+			(at 25.4 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LCD_BL" input
+			(at 63.5 116.84 0)
+			(uuid "49af358c-407b-4fd9-9ac1-bd771a05fcb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_RST" input
+			(at 63.5 119.38 0)
+			(uuid "da019648-01dc-4c23-979a-6db1b44fb262")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_DC" input
+			(at 63.5 121.92 0)
+			(uuid "82511dd7-5318-44f9-a06c-3ca774548597")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MOSI" input
+			(at 63.5 124.46 0)
+			(uuid "31d4da05-2557-4f29-bff7-f9c6b0d45cc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_SCK" input
+			(at 63.5 127 0)
+			(uuid "1b6c88ed-381e-479d-93c7-c39c4023fb1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_CS" input
+			(at 63.5 129.54 0)
+			(uuid "37e1bbef-18c0-4995-aa87-d5a3ecf5db6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

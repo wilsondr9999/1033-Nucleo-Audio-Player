@@ -721,6 +721,10 @@
     [
       "4b37e064-cd03-49b2-9b0b-d15032f8a810",
       "Buck 3V3"
+    ],
+    [
+      "eda5812a-00e3-4a9a-b3f2-690f950d7372",
+      "Display"
     ]
   ],
   "text_variables": {},

@@ -38,7 +38,7 @@ through the Morpho headers (CN7 / CN10), with several GND pins.
 | | LCD_CS | PA4 | GPIO_Output, start low | Driven high by firmware once EXT_3V3_SENSE is high |
 | | LCD_DC | PA6 | GPIO_Output | |
 | | LCD_RST | PB0 | GPIO_Output, start low | |
-| | LCD_BL | PB6 | TIM4_CH1 PWM | Backlight brightness |
+| | LCD_BL | PB6 | TIM4_CH1 PWM, **active low** | Backlight brightness. Drives the gate of P-FET Q2 (DMG2305UX); low = backlight on, so use inverted PWM polarity. R9 (10 kΩ) holds it off until firmware drives the pin. LED current is set by R8 (15 Ω): ~15 mA typical, up to ~25 mA with a low-V_F LED, so cap the maximum duty so the average stays ≤ 20 mA |
 | **Amplifier control** | TAS_PDN | PB14 | GPIO_Output, start low | Keeps the amp powered down until set up |
 | | TAS_FAULT | PC4 | GPIO_EXTI4, falling edge, pull-up | TAS5825P FAULTZ (open-drain) |
 | **USB PD** | PD_ALERT | PC3 | GPIO_EXTI3, falling edge, pull-up | STUSB4500 ALERT# (open-drain) |
