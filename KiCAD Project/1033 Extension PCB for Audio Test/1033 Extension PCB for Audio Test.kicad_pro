@@ -770,6 +770,10 @@
     [
       "ddb97f9f-d738-41e7-8fe3-922a5534fadb",
       "Audio Amp"
+    ],
+    [
+      "43570704-aaf6-491c-92fe-cb81f3edf9aa",
+      "MCU Interface"
     ]
   ],
   "text_variables": {},

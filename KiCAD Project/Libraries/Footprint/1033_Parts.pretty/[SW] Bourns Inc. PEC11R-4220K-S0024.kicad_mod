@@ -1,0 +1,274 @@
+(footprint "[SW] Bourns Inc. PEC11R-4220K-S0024"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bourns PEC11R-4xxxx-Sxxxx 12 mm rotary encoder with push switch, vertical. SnapEDA footprint (matches PEC11R datasheet land pattern, plated mounting-tab slots 2.0x2.8 mm), pads renamed to S1/S2/MP for Device:RotaryEncoder_Switch_MP, courtyard 0.5 mm.")
+	(property "Reference" "REF**"
+		(at -3.075 -9.385 0)
+		(layer "F.SilkS")
+		(uuid "6e535ce8-ec32-459b-bc5e-bbd5829b4b38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PEC11R-4220K-S0024"
+		(at 8.355 9.365 0)
+		(layer "F.Fab")
+		(uuid "23b9cf5a-2a60-44ee-a0fe-be7562598e1c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/PEC11R.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11e78e06-d3fd-43d2-ab0b-bd0e7b9e4771")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "ENCODER INCREM QUAD VERT PC PIN"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fafb453f-c9e7-4a32-be82-9302d5e3df5e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.25 -6.7)
+		(end -3.7 -6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "50e878cd-a1ed-418b-b370-635e58a0a1ec")
+	)
+	(fp_line
+		(start -6.25 -3.4)
+		(end -6.25 -6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3fd07abd-b9a9-459c-8571-77f716151a93")
+	)
+	(fp_line
+		(start -6.25 3.4)
+		(end -6.25 6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4333578-db01-4b91-a4d8-c0e87dd19fe4")
+	)
+	(fp_line
+		(start -6.25 6.7)
+		(end -3.7 6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35437e8e-b8f7-4e89-af82-dd48286be56a")
+	)
+	(fp_line
+		(start 3.7 -6.7)
+		(end 6.25 -6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "af0d7ac7-f990-428e-bc59-e040afdd7579")
+	)
+	(fp_line
+		(start 3.7 6.7)
+		(end 6.25 6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13af545e-2f2e-4986-9eb0-d8a7cdf68858")
+	)
+	(fp_line
+		(start 6.25 -6.7)
+		(end 6.25 -3.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "faa89840-afd4-451a-92f7-4da56539c77b")
+	)
+	(fp_line
+		(start 6.25 6.7)
+		(end 6.25 3.4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c0b2b62-7ee5-4370-b38f-66080775f2cc")
+	)
+	(fp_circle
+		(center -2.5 -8.35)
+		(end -2.4 -8.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5b94343e-769c-4825-95de-816596540ddd")
+	)
+	(fp_rect
+		(start -7.7 -8.35)
+		(end 7.7 8.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "069ea7a3-8368-4392-ad83-673d1baa3adf")
+	)
+	(fp_line
+		(start -6.25 -6.7)
+		(end 6.25 -6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f749a113-5e33-47dc-bd01-e3af5e9793a3")
+	)
+	(fp_line
+		(start -6.25 6.7)
+		(end -6.25 -6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4bbe08db-401f-46ef-93df-51c38ebe68ba")
+	)
+	(fp_line
+		(start 6.25 -6.7)
+		(end 6.25 6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b2a36cdf-ce21-43aa-b116-4dd6c6763d3d")
+	)
+	(fp_line
+		(start 6.25 6.7)
+		(end -6.25 6.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b86d7fdc-ed02-4eee-b82e-89a151f7f34f")
+	)
+	(fp_circle
+		(center -2.5 -8.35)
+		(end -2.4 -8.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "114e7899-2cef-4392-b3be-530b25e416c5")
+	)
+	(pad "A" thru_hole circle
+		(at -2.5 7.5)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "69fb9879-84af-4826-ac21-db40e68fab83")
+	)
+	(pad "B" thru_hole circle
+		(at 2.5 7.5)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "73b639b9-d656-4e51-b5cc-1c0124ee8c51")
+	)
+	(pad "C" thru_hole circle
+		(at 0 7.5)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "63066182-bfeb-406d-94d7-700ea686c8c1")
+	)
+	(pad "MP" thru_hole oval
+		(at -5.7 0)
+		(size 3 6)
+		(drill oval 2 2.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "07d767df-38d5-4c24-a8ed-cf75174cc6e5")
+	)
+	(pad "MP" thru_hole oval
+		(at 5.7 0)
+		(size 3 6)
+		(drill oval 2 2.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "61e2e911-8908-47e7-a433-9d7018632797")
+	)
+	(pad "S1" thru_hole rect
+		(at -2.5 -7)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8ce9910c-2d7d-405f-bf8a-faf6bac74d02")
+	)
+	(pad "S2" thru_hole circle
+		(at 2.5 -7)
+		(size 1.65 1.65)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "69e71a23-1534-4001-9f92-169609335214")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../Libraries/3D/Bourns Inc. PEC11R-4220K-S0024.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

@@ -44,18 +44,46 @@ through the Morpho headers (CN7 / CN10), with several GND pins.
 | **USB PD** | PD_ALERT | PC3 | GPIO_EXTI3, falling edge, pull-up | STUSB4500 ALERT# (open-drain) |
 | **Buttons** | BTN_PLAY | PC0 | GPIO_EXTI0, falling edge, pull-up | Play/Pause |
 | | BTN_NEXT | PC1 | GPIO_EXTI1, falling edge, pull-up | Next Track |
+| **Rotary encoder (SW3, Bourns PEC11R-4220K-S0024)** | ENC_A | PA0 (CN7-28) | TIM2_CH1, Encoder Mode TI1 and TI2 | Bourns suggested filter on the board: 10 kΩ pull-up to the extension 3V3, 10 kΩ series, 10 nF to GND (τ ≈ 100 µs). 24 pulses and 24 detents per turn, so one full quadrature cycle (4 counts) per detent: divide the count by 4 |
+| | ENC_B | PA1 (CN7-30) | TIM2_CH2 | Same filter as ENC_A. Swap A/B in firmware (or set the TI1 polarity inverted) if clockwise counts down |
+| | ENC_SW | PB5 (CN10-29) | GPIO_EXTI5, falling edge, pull-up | Push switch: same RC debounce as the buttons (10 kΩ pull-up, 100 nF, 1 kΩ series). Low = pressed |
 | **Power sense** | EXT_3V3_SENSE | PC2 | GPIO_EXTI2, both edges, **pull-down** | Through a series resistor (~10 kΩ) on the extension board, so the extension 3V3 cannot back-power the Nucleo |
 
-Every interrupt input uses a different EXTI line (0, 1, 2, 3, 4, 7), and none collides with B1 (EXTI13).
+Every interrupt input uses a different EXTI line (0, 1, 2, 3, 4, 5, 7), and none collides with B1 (EXTI13).
+TIM2 is used only for the encoder (TIM4 drives LCD_BL).
+
+PA0 can also be wired to the Nucleo's user-button net through solder bridge SB21 (UM2505), which is open by
+default. Leave SB21 open. PA1 and PB5 also appear on the Arduino headers (A1 and D4); nothing is plugged in there.
 
 ## Free pins left for later
-PA0, PA1, PA8, PA9, PA10, PA11, PA12, PA15, PB1, PB2, PB4, PB5, PB7, PB9, PB10, PB11, PC5, PC6, PC13 (B1).
+PA8, PA9, PA10, PA11, PA12, PA15, PB1, PB2, PB4, PB7, PB9, PB10, PB11, PC5, PC6, PC13 (B1).
+
+## Volume and brightness control (firmware)
+These are my suggestions for the firmware behaviour; only the control scheme itself (rotate = volume, press =
+brightness mode) was the user's decision:
+- Rotate: TAS5825P digital volume, one step per detent, with a maximum-volume cap.
+- Press (ENC_SW): switch to brightness mode; rotating then changes the LCD_BL duty cycle. Press again, or
+  about 5 s without rotation, returns to volume mode.
+- Brightness: apply a gamma curve so the steps look even, keep a minimum duty so the screen never goes fully
+  dark, and keep the maximum-duty cap given for LCD_BL above.
+- Save volume and brightness in flash, and restore them at start-up.
 
 ## Power-up rule (from the project plan)
 The firmware keeps every extension-board signal idle (outputs low or high-impedance) until EXT_3V3_SENSE
-is high, and returns them to idle when it goes low. On the extension board, put series resistors
-(≈33–100 Ω) on the SPI / I2S lines driven into the Nucleo or out to unpowered parts, to limit current
-through ESD diodes while one board is unpowered.
+is high, and returns them to idle when it goes low.
+
+No series resistors on the Morpho signal lines (decided 2026-12-12, after checking DS12288 Rev 6):
+- Every MCU pin used is FT or TT (PA0, PA1, PA4–PA7, PB0, PB12–PB15, PC1, PC3: TT_a; PC0, PC2: FT_a; PC4: FT_fa;
+  PB5, PC7–PC9, PC11: FT_f; PC10, PC12, PD2: FT; PB6: FT_c). Table 15 note 3: positive injection (VIN > VDD)
+  is not possible on FT/TT pins. Table 14: VIN max is min(VDD, VDDA) + 4.0 V on FT pins (4.0 V with the
+  Nucleo off), 4.0 V on TT pins, 5.5 V on FT_c. So the extension's 3.3 V pull-ups cannot back-power an
+  unpowered Nucleo; Table 54 leakage for VIN above VDD is at most 2 µA (TT) / 650 nA (FT).
+- I/Os are floating inputs during and after reset (Table 11), so nothing drives an unpowered extension
+  board before the firmware runs.
+- Edge rate is set in firmware instead of with resistors: OSPEEDR = 01 (medium) gives 4.5–9 ns edges and
+  25 MHz at 50 pF (Table 56), enough for SPI3 at 21.25 MHz, SPI1 at 10.6 MHz and I2S2.
+- PB6 (LCD_BL) is a UCPD1_CC1 pin: a 5.1 kΩ dead-battery pull-down turns on if PA9 is high. Set
+  PWR_CR3.UCPD1_DBDIS = 1 at start-up (pin-table note 6).
 
 ## Clock notes
 - SYSCLK 170 MHz: HSE 24 MHz, PLLM /6, PLLN ×85, PLLR /2. AHB 170 MHz, APB2 170 MHz.
