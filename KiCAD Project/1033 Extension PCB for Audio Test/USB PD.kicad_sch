@@ -754,7 +754,7 @@
 					)
 				)
 			)
-			(property "Spec" "4u7F 50V"
+			(property "Spec" "4.7uF 50V"
 				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)

@@ -1,0 +1,190 @@
+(footprint "[L] Murata Electronics 1274AS-H-100M=P3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3939 (100100) T=5.0mm")
+	(tags "Inductor")
+	(property "Reference" "L**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "dae75b74-c452-4475-8b63-3e8ddb7f088f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "10u"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "213cc3ef-3517-4e93-bb8f-a363ab30caf8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/inductor/J(E)TE243B-0058_DEM10050C_REFERENCE_PDF_INDUCTOR"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "069cb06e-d21c-45f5-a7ba-6a588ff705ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "FIXED IND 10UH 4.4A 30.4 MOHM"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "89fa919b-a191-452c-83a4-26390208ff34")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.15 5)
+		(end 5.15 5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b3c336d-4e0a-42d4-8ab7-53f3fbe4decc")
+	)
+	(fp_line
+		(start 5.15 -5)
+		(end -5.15 -5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d94d1d8-fb30-463a-b7cf-62f45ff38a12")
+	)
+	(fp_line
+		(start -6.075 -5.4)
+		(end 6.075 -5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eb78ba7b-cdd3-4962-9ac7-43a817b896f6")
+	)
+	(fp_line
+		(start -6.075 5.4)
+		(end -6.075 -5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c6d179e2-9a25-4bbc-b371-248bbf9c6dc9")
+	)
+	(fp_line
+		(start 6.075 -5.4)
+		(end 6.075 5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "713b3cad-35de-467b-a35d-33e5696cade0")
+	)
+	(fp_line
+		(start 6.075 5.4)
+		(end -6.075 5.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "284833a0-b6b8-4e8a-a951-cf359f417b06")
+	)
+	(fp_line
+		(start -5.15 -5)
+		(end 5.15 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c7bc8d1b-a85f-4a4c-99c8-4f536d2dc62b")
+	)
+	(fp_line
+		(start -5.15 5)
+		(end -5.15 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad2e7c46-a805-4cf4-b2a7-bf9304c3dde3")
+	)
+	(fp_line
+		(start 5.15 -5)
+		(end 5.15 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f2b89b1-945f-4e0d-a88a-95e0b578cb58")
+	)
+	(fp_line
+		(start 5.15 5)
+		(end -5.15 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ffdfead-d7ed-40b3-86a1-5904c0a3f53c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b3b8e00c-0be9-451b-a11d-e6108835656d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.175 0)
+		(size 2.15 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06328196-78ad-4a17-adab-431bbcbdd315")
+	)
+	(pad "2" smd rect
+		(at 4.175 0)
+		(size 2.15 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6f44192b-7dd3-431c-8a54-bdc2b69067c0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../Libraries/3D/Murata Electronics 1274AS-H-100M=P3.stp"
+		(offset
+			(xyz 0 0 2.680000027)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 0 0)
+		)
+	)
+)
