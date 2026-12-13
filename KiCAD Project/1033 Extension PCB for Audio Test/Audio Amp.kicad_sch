@@ -9974,7 +9974,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R6YA475KE15-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT188R6YA475KE13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 48.26 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10029,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "GRM188R6YA475KE15D"
+		(property "Mfr PN" "GRT188R6YA475KE13D"
 			(at 48.895 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10040,7 +10040,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "81-GRM188R6YA475KE5D"
+		(property "Mouser PN" "81-GRT188R6YA475KE3D"
 			(at 48.895 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10051,7 +10051,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "490-7205-1-ND"
+		(property "Digikey PN" "490-12337-1-ND"
 			(at 48.895 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10062,7 +10062,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C162274"
+		(property "LCSC PN" "C711100"
 			(at 48.895 104.14 0)
 			(hide yes)
 			(show_name no)

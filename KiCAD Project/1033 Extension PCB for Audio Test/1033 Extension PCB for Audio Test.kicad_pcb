@@ -4472,7 +4472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R6YA475KE15-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT188R6YA475KE13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4533,7 +4533,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "GRM188R6YA475KE15D"
+		(property "Mfr PN" "GRT188R6YA475KE13D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4546,7 +4546,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "81-GRM188R6YA475KE5D"
+		(property "Mouser PN" "81-GRT188R6YA475KE3D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4559,7 +4559,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "490-7205-1-ND"
+		(property "Digikey PN" "490-12337-1-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4572,7 +4572,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C162274"
+		(property "LCSC PN" "C711100"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10982,7 +10982,7 @@
 				)
 			)
 		)
-		(property "Value" "DMG2305UX-7"
+		(property "Value" "DMP2045U-7"
 			(at 0 2.4 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -10995,7 +10995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMG2305UX.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP2045U.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11006,7 +11006,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET P-CH 20V 4.2A SOT23"
+		(property "Description" "MOSFET P-CH 20V 4.3A SOT23"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11030,7 +11030,7 @@
 				)
 			)
 		)
-		(property "Spec" "DMG2305UX-7"
+		(property "Spec" "DMP2045U-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11056,7 +11056,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "DMG2305UX-7"
+		(property "Mfr PN" "DMP2045U-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11069,7 +11069,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "621-DMG2305UX-7"
+		(property "Mouser PN" "621-DMP2045U-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11082,7 +11082,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "DMG2305UX-7DICT-ND"
+		(property "Digikey PN" "DMP2045U-7DICT-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11095,7 +11095,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C150470"
+		(property "LCSC PN" "C459541"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44298,7 +44298,7 @@
 		(net "/USB PD/CC2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30275)
+		(priority 30268)
 		(attr
 			(teardrop
 				(type padvia)
@@ -44389,7 +44389,7 @@
 		(net "/Audio Amp/BST_A-")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30297)
+		(priority 30292)
 		(attr
 			(teardrop
 				(type padvia)
@@ -44538,7 +44538,7 @@
 		(net "/I2C3_SCL")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30313)
+		(priority 30308)
 		(attr
 			(teardrop
 				(type padvia)
@@ -44569,7 +44569,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30069)
+		(priority 30068)
 		(attr
 			(teardrop
 				(type padvia)
@@ -44598,7 +44598,7 @@
 		(net "/USB PD/CC2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30311)
+		(priority 30306)
 		(attr
 			(teardrop
 				(type padvia)
@@ -44629,7 +44629,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30073)
+		(priority 30069)
 		(attr
 			(teardrop
 				(type padvia)
@@ -44716,7 +44716,7 @@
 		(net "/I2S2_SD")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30308)
+		(priority 30303)
 		(attr
 			(teardrop
 				(type padvia)
@@ -45045,7 +45045,7 @@
 		(net "/I2C3_SDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30324)
+		(priority 30319)
 		(attr
 			(teardrop
 				(type padvia)
@@ -45098,35 +45098,6 @@
 			(layer "F.Cu")
 			(pts
 				(xy 123.3516 89.54) (xy 123.1484 89.54) (xy 122.914525 90.39) (xy 123.25 91.241) (xy 123.585475 90.39)
-			)
-		)
-	)
-	(zone
-		(net "/Audio Amp/BST_A+")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30068)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 149.575 108.4) (xy 149.575 108.6) (xy 150.152113 108.95) (xy 150.476 108.5) (xy 150.152113 108.05)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 149.575 108.4) (xy 149.575 108.6) (xy 150.152113 108.95) (xy 150.476 108.5) (xy 150.152113 108.05)
 			)
 		)
 	)
@@ -45461,7 +45432,7 @@
 		(net "/USB PD/CC1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30273)
+		(priority 30257)
 		(attr
 			(teardrop
 				(type padvia)
@@ -45895,7 +45866,7 @@
 		(net "/USB PD/CC2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30299)
+		(priority 30294)
 		(attr
 			(teardrop
 				(type padvia)
@@ -45984,7 +45955,7 @@
 		(net "Net-(U1-VBUS_VS_DISCH)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30316)
+		(priority 30311)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46013,7 +45984,7 @@
 		(net "/Audio Amp/BST_B-")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30298)
+		(priority 30293)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46042,7 +46013,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30194)
+		(priority 30190)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46133,7 +46104,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30204)
+		(priority 30198)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46164,7 +46135,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30238)
+		(priority 30223)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46195,7 +46166,7 @@
 		(net "/PD_ALERT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30310)
+		(priority 30305)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46224,7 +46195,7 @@
 		(net "/TAS_FAULT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30292)
+		(priority 30271)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46253,7 +46224,7 @@
 		(net "/USB PD/CC1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30300)
+		(priority 30295)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46311,7 +46282,7 @@
 		(net "20V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30198)
+		(priority 30195)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46400,7 +46371,7 @@
 		(net "Net-(U1-VREG_2V7)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30301)
+		(priority 30296)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46455,41 +46426,10 @@
 		)
 	)
 	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30269)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 144.503439 103.3516) (xy 144.503439 103.1484) (xy 144.25 103.1484) (xy 144.178158 103.178158)
-				(xy 143.960216 103.197808) (xy 143.997449 103.502551) (xy 144.302192 103.539784) (xy 144.321842 103.321842)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 144.503439 103.3516) (xy 144.503439 103.1484) (xy 144.25 103.1484) (xy 144.178158 103.178158)
-				(xy 143.960216 103.197808) (xy 143.997449 103.502551) (xy 144.302192 103.539784) (xy 144.321842 103.321842)
-			)
-		)
-	)
-	(zone
 		(net "Net-(U1-VREG_1V2)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30302)
+		(priority 30297)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46547,7 +46487,7 @@
 		(net "Net-(U3-AVDD)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30293)
+		(priority 30273)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46663,7 +46603,7 @@
 		(net "/Audio Amp/TAS_GPIO2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30294)
+		(priority 30274)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46858,7 +46798,7 @@
 		(net "Net-(U1-RESET)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30159)
+		(priority 30145)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47007,7 +46947,7 @@
 		(net "Net-(U1-VREG_2V7)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30170)
+		(priority 30159)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47036,7 +46976,7 @@
 		(net "/USB PD/CC2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30274)
+		(priority 30263)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47193,7 +47133,7 @@
 		(net "Net-(U1-VREG_1V2)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30171)
+		(priority 30170)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47551,7 +47491,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30239)
+		(priority 30230)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47640,7 +47580,7 @@
 		(net "/USB PD/CC2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30317)
+		(priority 30312)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47787,7 +47727,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30223)
+		(priority 30204)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47938,7 +47878,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30240)
+		(priority 30231)
 		(attr
 			(teardrop
 				(type padvia)
@@ -47969,7 +47909,7 @@
 		(net "/I2S2_CK")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30307)
+		(priority 30302)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48000,7 +47940,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30241)
+		(priority 30239)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48238,7 +48178,7 @@
 		(net "Net-(U1-RESET)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30303)
+		(priority 30298)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48296,7 +48236,7 @@
 		(net "/USB PD/VBUS_EN_SNK")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30309)
+		(priority 30304)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48351,35 +48291,6 @@
 			(pts
 				(xy 184.76901 73.160595) (xy 184.589405 72.98099) (xy 184.133358 73.218402) (xy 184.247449 73.502551)
 				(xy 184.531598 73.616642)
-			)
-		)
-	)
-	(zone
-		(net "3V3")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30173)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.798 122.375) (xy 163.052 122.375) (xy 163.209776 121.851537) (xy 162.925 121.499) (xy 162.525 121.944098)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.798 122.375) (xy 163.052 122.375) (xy 163.209776 121.851537) (xy 162.925 121.499) (xy 162.525 121.944098)
 			)
 		)
 	)
@@ -48478,7 +48389,7 @@
 		(net "Net-(U3-GVDD)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30325)
+		(priority 30320)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48509,7 +48420,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30295)
+		(priority 30275)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48718,7 +48629,7 @@
 		(net "/LCD_BL")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30193)
+		(priority 30185)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48805,7 +48716,7 @@
 		(net "/I2S2_WS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30306)
+		(priority 30301)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48867,7 +48778,7 @@
 		(net "Net-(U3-AVDD)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30172)
+		(priority 30173)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48956,7 +48867,7 @@
 		(net "20V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30141)
+		(priority 30097)
 		(attr
 			(teardrop
 				(type padvia)
@@ -48985,7 +48896,7 @@
 		(net "/LCD_BL")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30263)
+		(priority 30242)
 		(attr
 			(teardrop
 				(type padvia)
@@ -49192,7 +49103,7 @@
 		(net "/Audio Amp/BST_B+")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30322)
+		(priority 30317)
 		(attr
 			(teardrop
 				(type padvia)
@@ -49692,7 +49603,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30211)
+		(priority 30197)
 		(attr
 			(teardrop
 				(type padvia)
@@ -49723,7 +49634,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30195)
+		(priority 30193)
 		(attr
 			(teardrop
 				(type padvia)
@@ -49783,7 +49694,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30183)
+		(priority 30177)
 		(attr
 			(teardrop
 				(type padvia)
@@ -49932,7 +49843,7 @@
 		(net "/USB PD/DISCH")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30304)
+		(priority 30299)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50023,7 +49934,7 @@
 		(net "/TAS_FAULT")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30190)
+		(priority 30186)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50081,7 +49992,7 @@
 		(net "/LCD_BL")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30252)
+		(priority 30240)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50110,7 +50021,7 @@
 		(net "/Audio Amp/BST_A+")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30326)
+		(priority 30321)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50172,7 +50083,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30196)
+		(priority 30194)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50232,7 +50143,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30216)
+		(priority 30199)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50263,7 +50174,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30249)
+		(priority 30238)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50381,7 +50292,7 @@
 		(net "/USB PD/CC1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30318)
+		(priority 30313)
 		(attr
 			(teardrop
 				(type padvia)
@@ -50590,7 +50501,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30087)
+		(priority 30085)
 		(attr
 			(teardrop
 				(type padvia)
@@ -51016,7 +50927,7 @@
 		(net "Net-(Q2-D)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30257)
+		(priority 30241)
 		(attr
 			(teardrop
 				(type padvia)
@@ -51340,37 +51251,6 @@
 		)
 	)
 	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30197)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 144.606992 103.6524) (xy 144.606992 103.3476) (xy 144.039784 103.197808) (xy 143.996392 103.5)
-				(xy 144.039784 103.802192)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 144.606992 103.6524) (xy 144.606992 103.3476) (xy 144.039784 103.197808) (xy 143.996392 103.5)
-				(xy 144.039784 103.802192)
-			)
-		)
-	)
-	(zone
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -51434,7 +51314,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30178)
+		(priority 30172)
 		(attr
 			(teardrop
 				(type padvia)
@@ -51523,7 +51403,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30242)
+		(priority 30249)
 		(attr
 			(teardrop
 				(type padvia)
@@ -51669,37 +51549,6 @@
 		)
 	)
 	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30271)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 143.496561 103.1484) (xy 143.496561 103.3516) (xy 143.678158 103.321842) (xy 143.697808 103.539784)
-				(xy 144.002551 103.502551) (xy 144.039784 103.197808) (xy 143.821842 103.178158) (xy 143.75 103.1484)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 143.496561 103.1484) (xy 143.496561 103.3516) (xy 143.678158 103.321842) (xy 143.697808 103.539784)
-				(xy 144.002551 103.502551) (xy 144.039784 103.197808) (xy 143.821842 103.178158) (xy 143.75 103.1484)
-			)
-		)
-	)
-	(zone
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -51794,7 +51643,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30097)
+		(priority 30087)
 		(attr
 			(teardrop
 				(type padvia)
@@ -51854,7 +51703,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30184)
+		(priority 30178)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52183,7 +52032,7 @@
 		(net "/TAS_PDN")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30314)
+		(priority 30309)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52390,7 +52239,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30185)
+		(priority 30183)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52448,7 +52297,7 @@
 		(net "Net-(U3-VR_DIG)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30323)
+		(priority 30318)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52508,7 +52357,7 @@
 		(net "/USB PD/CC1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30319)
+		(priority 30314)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52537,7 +52386,7 @@
 		(net "/Audio Amp/TAS_GPIO1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30296)
+		(priority 30276)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52713,7 +52562,7 @@
 		(net "/I2C3_SDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30305)
+		(priority 30300)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52742,7 +52591,7 @@
 		(net "/I2C3_SDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30230)
+		(priority 30211)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52771,7 +52620,7 @@
 		(net "/USB PD/CC2")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30320)
+		(priority 30315)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52976,7 +52825,7 @@
 		(net "/I2C3_SCL")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30321)
+		(priority 30316)
 		(attr
 			(teardrop
 				(type padvia)
@@ -53094,7 +52943,7 @@
 		(net "/USB PD/CC1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30312)
+		(priority 30307)
 		(attr
 			(teardrop
 				(type padvia)
@@ -53187,7 +53036,7 @@
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30231)
+		(priority 30216)
 		(attr
 			(teardrop
 				(type padvia)
@@ -53458,7 +53307,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30186)
+		(priority 30184)
 		(attr
 			(teardrop
 				(type padvia)
@@ -53487,7 +53336,7 @@
 		(net "/USB PD/CC1")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30276)
+		(priority 30269)
 		(attr
 			(teardrop
 				(type padvia)
@@ -53640,7 +53489,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30145)
+		(priority 30141)
 		(attr
 			(teardrop
 				(type padvia)
@@ -53671,7 +53520,7 @@
 		(net "3V3")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30177)
+		(priority 30171)
 		(attr
 			(teardrop
 				(type padvia)
@@ -54576,7 +54425,7 @@
 		(net "VBUS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30199)
+		(priority 30196)
 		(attr
 			(teardrop
 				(type padvia)
@@ -54667,7 +54516,7 @@
 		(net "/I2C3_SCL")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30268)
+		(priority 30252)
 		(attr
 			(teardrop
 				(type padvia)
@@ -54816,7 +54665,7 @@
 		(net "/USB PD/VBUS_EN_SNK")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30085)
+		(priority 30073)
 		(attr
 			(teardrop
 				(type padvia)
@@ -54878,7 +54727,7 @@
 		(net "/Audio Amp/TAS_ADR")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30315)
+		(priority 30310)
 		(attr
 			(teardrop
 				(type padvia)

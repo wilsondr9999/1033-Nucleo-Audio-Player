@@ -2746,7 +2746,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMG2305UX-7"
+		(property "Value" "DMP2045U-7"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2768,7 +2768,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMG2305UX.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP2045U.pdf"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2779,7 +2779,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET P-CH 20V 4.2A SOT23"
+		(property "Description" "MOSFET P-CH 20V 4.3A SOT23"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2801,7 +2801,7 @@
 				)
 			)
 		)
-		(property "Spec" "DMG2305UX-7"
+		(property "Spec" "DMP2045U-7"
 			(at 121.92 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2823,7 +2823,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "DMG2305UX-7"
+		(property "Mfr PN" "DMP2045U-7"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2834,7 +2834,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "621-DMG2305UX-7"
+		(property "Mouser PN" "621-DMP2045U-7"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2845,7 +2845,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "DMG2305UX-7DICT-ND"
+		(property "Digikey PN" "DMP2045U-7DICT-ND"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2856,7 +2856,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C150470"
+		(property "LCSC PN" "C459541"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
