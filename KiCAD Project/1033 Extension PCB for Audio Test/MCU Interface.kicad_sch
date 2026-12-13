@@ -171,7 +171,8 @@
 			(symbol "[C] Murata Electronics GCM188R71H103KA37D_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -183,7 +184,8 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -392,7 +394,8 @@
 			(symbol "[C] Murata Electronics GCM188R71H104KA57D_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -404,7 +407,8 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -1937,7 +1941,8 @@
 			(symbol "[R] Vishay Dale CRCW0603100RFKEA_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1949,7 +1954,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286)
+						(xy 1.016 1.905)
+						(xy 0 1.524)
+						(xy -1.016 1.143)
+						(xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -1961,7 +1970,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+						(xy 0 0.762)
+						(xy 1.016 0.381)
+						(xy 0 0)
+						(xy -1.016 -0.381)
+						(xy 0 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1973,7 +1986,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+						(xy 0 -0.762)
+						(xy 1.016 -1.143)
+						(xy 0 -1.524)
+						(xy -1.016 -1.905)
+						(xy 0 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -1985,7 +2002,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
+						(xy 0 -2.286)
+						(xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -2192,7 +2210,8 @@
 			(symbol "[R] Vishay Dale CRCW060310K0FKEA_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2204,7 +2223,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286)
+						(xy 1.016 1.905)
+						(xy 0 1.524)
+						(xy -1.016 1.143)
+						(xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -2216,7 +2239,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+						(xy 0 0.762)
+						(xy 1.016 0.381)
+						(xy 0 0)
+						(xy -1.016 -0.381)
+						(xy 0 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -2228,7 +2255,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+						(xy 0 -0.762)
+						(xy 1.016 -1.143)
+						(xy 0 -1.524)
+						(xy -1.016 -1.905)
+						(xy 0 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -2240,7 +2271,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
+						(xy 0 -2.286)
+						(xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -2447,7 +2479,8 @@
 			(symbol "[R] Vishay Dale CRCW06031K00FKEA_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2459,7 +2492,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286)
+						(xy 1.016 1.905)
+						(xy 0 1.524)
+						(xy -1.016 1.143)
+						(xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -2471,7 +2508,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+						(xy 0 0.762)
+						(xy 1.016 0.381)
+						(xy 0 0)
+						(xy -1.016 -0.381)
+						(xy 0 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -2483,7 +2524,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+						(xy 0 -0.762)
+						(xy 1.016 -1.143)
+						(xy 0 -1.524)
+						(xy -1.016 -1.905)
+						(xy 0 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -2495,7 +2540,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
+						(xy 0 -2.286)
+						(xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -2702,7 +2748,8 @@
 			(symbol "[R] Vishay Dale CRCW06032K20FKEA_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 0 2.54)
+						(xy 0 2.286)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2714,7 +2761,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+						(xy 0 2.286)
+						(xy 1.016 1.905)
+						(xy 0 1.524)
+						(xy -1.016 1.143)
+						(xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -2726,7 +2777,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+						(xy 0 0.762)
+						(xy 1.016 0.381)
+						(xy 0 0)
+						(xy -1.016 -0.381)
+						(xy 0 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -2738,7 +2793,11 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+						(xy 0 -0.762)
+						(xy 1.016 -1.143)
+						(xy 0 -1.524)
+						(xy -1.016 -1.905)
+						(xy 0 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -2750,7 +2809,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
+						(xy 0 -2.286)
+						(xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -2966,7 +3026,9 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 2.54) (xy -3.81 2.54) (xy -3.81 2.032)
+						(xy -5.08 2.54)
+						(xy -3.81 2.54)
+						(xy -3.81 2.032)
 					)
 					(stroke
 						(width 0)
@@ -2978,7 +3040,10 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -3.81 0) (xy -3.81 -1.016) (xy -3.302 -2.032)
+						(xy -5.08 0)
+						(xy -3.81 0)
+						(xy -3.81 -1.016)
+						(xy -3.302 -2.032)
 					)
 					(stroke
 						(width 0)
@@ -2990,7 +3055,9 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 -2.54) (xy -3.81 -2.54) (xy -3.81 -2.032)
+						(xy -5.08 -2.54)
+						(xy -3.81 -2.54)
+						(xy -3.81 -2.032)
 					)
 					(stroke
 						(width 0)
@@ -3002,7 +3069,10 @@
 				)
 				(polyline
 					(pts
-						(xy -4.318 0) (xy -3.81 0) (xy -3.81 1.016) (xy -3.302 2.032)
+						(xy -4.318 0)
+						(xy -3.81 0)
+						(xy -3.81 1.016)
+						(xy -3.302 2.032)
 					)
 					(stroke
 						(width 0)
@@ -3025,7 +3095,8 @@
 				)
 				(polyline
 					(pts
-						(xy -0.635 -1.778) (xy -0.635 1.778)
+						(xy -0.635 -1.778)
+						(xy -0.635 1.778)
 					)
 					(stroke
 						(width 0.254)
@@ -3048,7 +3119,8 @@
 				)
 				(polyline
 					(pts
-						(xy -0.381 -1.778) (xy -0.381 1.778)
+						(xy -0.381 -1.778)
+						(xy -0.381 1.778)
 					)
 					(stroke
 						(width 0.254)
@@ -3072,7 +3144,8 @@
 				)
 				(polyline
 					(pts
-						(xy -0.127 1.778) (xy -0.127 -1.778)
+						(xy -0.127 1.778)
+						(xy -0.127 -1.778)
 					)
 					(stroke
 						(width 0.254)
@@ -3084,7 +3157,9 @@
 				)
 				(polyline
 					(pts
-						(xy 0.254 2.921) (xy -0.508 2.667) (xy 0.127 2.286)
+						(xy 0.254 2.921)
+						(xy -0.508 2.667)
+						(xy 0.127 2.286)
 					)
 					(stroke
 						(width 0.254)
@@ -3096,7 +3171,9 @@
 				)
 				(polyline
 					(pts
-						(xy 0.254 -3.048) (xy -0.508 -2.794) (xy 0.127 -2.413)
+						(xy 0.254 -3.048)
+						(xy -0.508 -2.794)
+						(xy 0.127 -2.413)
 					)
 					(stroke
 						(width 0.254)
@@ -3108,7 +3185,8 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 1.016) (xy 3.81 -1.016)
+						(xy 3.81 1.016)
+						(xy 3.81 -1.016)
 					)
 					(stroke
 						(width 0.254)
@@ -3120,7 +3198,8 @@
 				)
 				(polyline
 					(pts
-						(xy 3.81 0) (xy 3.429 0)
+						(xy 3.81 0)
+						(xy 3.429 0)
 					)
 					(stroke
 						(width 0.254)
@@ -3154,7 +3233,9 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 2.54) (xy 4.318 2.54) (xy 4.318 1.016)
+						(xy 5.08 2.54)
+						(xy 4.318 2.54)
+						(xy 4.318 1.016)
 					)
 					(stroke
 						(width 0.254)
@@ -3166,7 +3247,9 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 -2.54) (xy 4.318 -2.54) (xy 4.318 -1.016)
+						(xy 5.08 -2.54)
+						(xy 4.318 -2.54)
+						(xy 4.318 -1.016)
 					)
 					(stroke
 						(width 0.254)
@@ -3465,7 +3548,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 3.81) (xy 0 5.588)
+						(xy 0 3.81)
+						(xy 0 5.588)
 					)
 					(stroke
 						(width 0)
@@ -3477,7 +3561,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 3.048) (xy 0 3.556)
+						(xy 0 3.048)
+						(xy 0 3.556)
 					)
 					(stroke
 						(width 0)
@@ -3489,7 +3574,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.032) (xy 0 2.54)
+						(xy 0 2.032)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -3501,7 +3587,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.016) (xy 0 1.524)
+						(xy 0 1.016)
+						(xy 0 1.524)
 					)
 					(stroke
 						(width 0)
@@ -3513,7 +3600,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.508) (xy 0 0)
+						(xy 0 0.508)
+						(xy 0 0)
 					)
 					(stroke
 						(width 0)
@@ -3525,7 +3613,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.508) (xy 0 -1.016)
+						(xy 0 -0.508)
+						(xy 0 -1.016)
 					)
 					(stroke
 						(width 0)
@@ -3559,7 +3648,8 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 3.81) (xy -2.54 3.81)
+						(xy 2.54 3.81)
+						(xy -2.54 3.81)
 					)
 					(stroke
 						(width 0)
@@ -3571,7 +3661,8 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -1.27) (xy -2.54 -1.27)
+						(xy 2.54 -1.27)
+						(xy -2.54 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -3751,7 +3842,12 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -3777,6 +3873,361 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DW_Mechanical:[TP] Test Point SMD"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at -1.27 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "Test Point"
+				(at -4.445 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+				(at 0 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Test Point SMD"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Keystone Electronics"
+				(at 0 -11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Height" "2.5 mm"
+				(at 0 -13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Digikey Part Number" "36-5191TR-ND"
+				(at 0 -17.78 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+				(at 0 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Test Point Designator" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "[TP] Test Point SMD_0_0"
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "TP"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -4115,7 +4566,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 109.22) (xy 200.66 114.3)
+			(xy 200.66 109.22)
+			(xy 200.66 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4125,7 +4577,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 160.02) (xy 60.96 160.02)
+			(xy 58.42 160.02)
+			(xy 60.96 160.02)
 		)
 		(stroke
 			(width 0)
@@ -4135,7 +4588,8 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 50.8) (xy 120.65 38.1)
+			(xy 120.65 50.8)
+			(xy 120.65 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4145,7 +4599,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 99.06) (xy 43.18 99.06)
+			(xy 45.72 99.06)
+			(xy 43.18 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4155,7 +4610,8 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 76.2) (xy 25.4 139.7)
+			(xy 25.4 76.2)
+			(xy 25.4 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4165,7 +4621,8 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 144.78) (xy 127 144.78)
+			(xy 120.65 144.78)
+			(xy 127 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4175,7 +4632,8 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 144.78) (xy 154.94 152.4)
+			(xy 154.94 144.78)
+			(xy 154.94 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4185,7 +4643,8 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 73.66) (xy 200.66 73.66)
+			(xy 208.28 73.66)
+			(xy 200.66 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4195,7 +4654,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 93.98) (xy 60.96 93.98)
+			(xy 58.42 93.98)
+			(xy 60.96 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4205,7 +4665,8 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 101.6) (xy 110.49 101.6)
+			(xy 113.03 101.6)
+			(xy 110.49 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4215,7 +4676,8 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 119.38) (xy 154.94 114.3)
+			(xy 154.94 119.38)
+			(xy 154.94 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4225,7 +4687,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 147.32) (xy 60.96 147.32)
+			(xy 58.42 147.32)
+			(xy 60.96 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4235,7 +4698,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 53.34) (xy 43.18 53.34)
+			(xy 45.72 53.34)
+			(xy 43.18 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4245,7 +4709,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 60.96) (xy 76.2 76.2)
+			(xy 76.2 60.96)
+			(xy 76.2 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4255,7 +4720,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 78.74) (xy 76.2 78.74)
+			(xy 58.42 78.74)
+			(xy 76.2 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4265,7 +4731,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 142.24) (xy 43.18 142.24)
+			(xy 45.72 142.24)
+			(xy 43.18 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4275,7 +4742,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 149.86) (xy 43.18 149.86)
+			(xy 45.72 149.86)
+			(xy 43.18 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4285,7 +4753,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 114.3) (xy 228.6 114.3)
+			(xy 200.66 114.3)
+			(xy 228.6 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4295,7 +4764,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 152.4) (xy 43.18 152.4)
+			(xy 45.72 152.4)
+			(xy 43.18 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4305,7 +4775,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 78.74) (xy 76.2 152.4)
+			(xy 76.2 78.74)
+			(xy 76.2 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4315,7 +4786,8 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 101.6) (xy 200.66 101.6)
+			(xy 195.58 101.6)
+			(xy 200.66 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4325,7 +4797,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 144.78) (xy 144.78 152.4)
+			(xy 144.78 144.78)
+			(xy 144.78 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4335,7 +4808,8 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 38.1) (xy 231.14 62.23)
+			(xy 231.14 38.1)
+			(xy 231.14 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4345,7 +4819,8 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 38.1) (xy 156.21 38.1)
+			(xy 133.35 38.1)
+			(xy 156.21 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4355,7 +4830,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 144.78) (xy 144.78 144.78)
+			(xy 134.62 144.78)
+			(xy 144.78 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4365,7 +4841,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 129.54) (xy 60.96 129.54)
+			(xy 58.42 129.54)
+			(xy 60.96 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4375,7 +4852,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 165.1) (xy 60.96 165.1)
+			(xy 58.42 165.1)
+			(xy 60.96 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4385,7 +4863,8 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 38.1) (xy 200.66 38.1)
+			(xy 177.8 38.1)
+			(xy 200.66 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4395,7 +4874,8 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 101.6) (xy 179.07 101.6)
+			(xy 184.15 101.6)
+			(xy 179.07 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4405,7 +4885,8 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 78.74) (xy 226.06 83.82)
+			(xy 226.06 78.74)
+			(xy 226.06 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4415,7 +4896,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 162.56) (xy 60.96 162.56)
+			(xy 58.42 162.56)
+			(xy 60.96 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4425,7 +4907,8 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 73.66) (xy 231.14 73.66)
+			(xy 223.52 73.66)
+			(xy 231.14 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4435,7 +4918,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 162.56) (xy 154.94 162.56)
+			(xy 144.78 162.56)
+			(xy 154.94 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4445,7 +4929,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 38.1) (xy 120.65 38.1)
+			(xy 114.3 38.1)
+			(xy 120.65 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4455,7 +4940,8 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 73.66) (xy 242.57 73.66)
+			(xy 238.76 73.66)
+			(xy 242.57 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4465,7 +4951,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 101.6) (xy 144.78 109.22)
+			(xy 144.78 101.6)
+			(xy 144.78 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4475,7 +4962,8 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 50.8) (xy 133.35 38.1)
+			(xy 133.35 50.8)
+			(xy 133.35 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4485,7 +4973,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 127) (xy 127 127)
+			(xy 114.3 127)
+			(xy 127 127)
 		)
 		(stroke
 			(width 0)
@@ -4495,7 +4984,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 190.5) (xy 76.2 152.4)
+			(xy 76.2 190.5)
+			(xy 76.2 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4505,7 +4995,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 119.38) (xy 134.62 113.03)
+			(xy 134.62 119.38)
+			(xy 134.62 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4515,7 +5006,8 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 50.8) (xy 200.66 50.8)
+			(xy 195.58 50.8)
+			(xy 200.66 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4525,7 +5017,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 53.34) (xy 60.96 53.34)
+			(xy 58.42 53.34)
+			(xy 60.96 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4535,7 +5028,8 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 144.78) (xy 110.49 144.78)
+			(xy 113.03 144.78)
+			(xy 110.49 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4545,7 +5039,8 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 58.42) (xy 120.65 63.5)
+			(xy 120.65 58.42)
+			(xy 120.65 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4555,7 +5050,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 38.1) (xy 231.14 38.1)
+			(xy 200.66 38.1)
+			(xy 231.14 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4565,7 +5061,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 99.06) (xy 60.96 99.06)
+			(xy 58.42 99.06)
+			(xy 60.96 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4575,7 +5072,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 55.88) (xy 43.18 55.88)
+			(xy 45.72 55.88)
+			(xy 43.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4585,7 +5083,8 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 119.38) (xy 154.94 119.38)
+			(xy 149.86 119.38)
+			(xy 154.94 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4595,7 +5094,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 139.7) (xy 25.4 139.7)
+			(xy 45.72 139.7)
+			(xy 25.4 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4605,7 +5105,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 157.48) (xy 144.78 162.56)
+			(xy 144.78 157.48)
+			(xy 144.78 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4615,7 +5116,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 101.6) (xy 134.62 101.6)
+			(xy 127 101.6)
+			(xy 134.62 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4625,7 +5127,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 105.41) (xy 134.62 101.6)
+			(xy 134.62 105.41)
+			(xy 134.62 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4635,7 +5138,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 60.96) (xy 76.2 60.96)
+			(xy 58.42 60.96)
+			(xy 76.2 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4645,7 +5149,8 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 162.56) (xy 154.94 157.48)
+			(xy 154.94 162.56)
+			(xy 154.94 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4655,7 +5160,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 149.86) (xy 134.62 144.78)
+			(xy 134.62 149.86)
+			(xy 134.62 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4665,7 +5171,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 76.2) (xy 76.2 78.74)
+			(xy 76.2 76.2)
+			(xy 76.2 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4675,7 +5182,8 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 190.5) (xy 76.2 190.5)
+			(xy 50.8 190.5)
+			(xy 76.2 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4685,7 +5193,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 55.88) (xy 60.96 55.88)
+			(xy 58.42 55.88)
+			(xy 60.96 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4695,7 +5204,8 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 78.74) (xy 200.66 78.74)
+			(xy 208.28 78.74)
+			(xy 200.66 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4705,7 +5215,8 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 78.74) (xy 226.06 78.74)
+			(xy 223.52 78.74)
+			(xy 226.06 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4715,7 +5226,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 50.8) (xy 184.15 50.8)
+			(xy 187.96 50.8)
+			(xy 184.15 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4725,7 +5237,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 101.6) (xy 144.78 101.6)
+			(xy 134.62 101.6)
+			(xy 144.78 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4735,7 +5248,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 144.78) (xy 154.94 144.78)
+			(xy 144.78 144.78)
+			(xy 154.94 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4745,7 +5259,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 144.78) (xy 134.62 144.78)
+			(xy 127 144.78)
+			(xy 134.62 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4755,7 +5270,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 144.78) (xy 43.18 144.78)
+			(xy 45.72 144.78)
+			(xy 43.18 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4765,7 +5281,8 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 101.6) (xy 127 101.6)
+			(xy 120.65 101.6)
+			(xy 127 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4775,7 +5292,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 119.38) (xy 149.86 119.38)
+			(xy 144.78 119.38)
+			(xy 149.86 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4785,7 +5303,8 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 58.42) (xy 156.21 60.96)
+			(xy 156.21 58.42)
+			(xy 156.21 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4795,7 +5314,8 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 58.42) (xy 133.35 63.5)
+			(xy 133.35 58.42)
+			(xy 133.35 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4805,7 +5325,8 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 139.7) (xy 25.4 190.5)
+			(xy 25.4 139.7)
+			(xy 25.4 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4815,7 +5336,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 83.82) (xy 127 83.82)
+			(xy 114.3 83.82)
+			(xy 127 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4825,7 +5347,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 114.3) (xy 144.78 119.38)
+			(xy 144.78 114.3)
+			(xy 144.78 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4835,7 +5358,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 170.18) (xy 60.96 170.18)
+			(xy 58.42 170.18)
+			(xy 60.96 170.18)
 		)
 		(stroke
 			(width 0)
@@ -4845,7 +5369,8 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 50.8) (xy 156.21 38.1)
+			(xy 156.21 50.8)
+			(xy 156.21 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4855,7 +5380,8 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 101.6) (xy 184.15 101.6)
+			(xy 187.96 101.6)
+			(xy 184.15 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4865,7 +5391,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 147.32) (xy 43.18 147.32)
+			(xy 45.72 147.32)
+			(xy 43.18 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4875,7 +5402,8 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 101.6) (xy 154.94 101.6)
+			(xy 144.78 101.6)
+			(xy 154.94 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4885,7 +5413,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 88.9) (xy 127 83.82)
+			(xy 127 88.9)
+			(xy 127 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4895,7 +5424,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 76.2) (xy 76.2 76.2)
+			(xy 58.42 76.2)
+			(xy 76.2 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4905,7 +5435,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 86.36) (xy 60.96 86.36)
+			(xy 58.42 86.36)
+			(xy 60.96 86.36)
 		)
 		(stroke
 			(width 0)
@@ -4915,7 +5446,8 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 73.66) (xy 238.76 73.66)
+			(xy 231.14 73.66)
+			(xy 238.76 73.66)
 		)
 		(stroke
 			(width 0)
@@ -4925,7 +5457,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 96.52) (xy 127 101.6)
+			(xy 127 96.52)
+			(xy 127 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4935,7 +5468,8 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 38.1) (xy 133.35 38.1)
+			(xy 120.65 38.1)
+			(xy 133.35 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4945,7 +5479,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 162.56) (xy 134.62 157.48)
+			(xy 134.62 162.56)
+			(xy 134.62 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4955,7 +5490,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 129.54) (xy 43.18 129.54)
+			(xy 45.72 129.54)
+			(xy 43.18 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4965,7 +5501,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 96.52) (xy 43.18 96.52)
+			(xy 45.72 96.52)
+			(xy 43.18 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4975,7 +5512,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 73.66) (xy 200.66 50.8)
+			(xy 200.66 73.66)
+			(xy 200.66 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4985,7 +5523,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 76.2) (xy 25.4 76.2)
+			(xy 45.72 76.2)
+			(xy 25.4 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4995,7 +5534,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 132.08) (xy 127 127)
+			(xy 127 132.08)
+			(xy 127 127)
 		)
 		(stroke
 			(width 0)
@@ -5005,7 +5545,8 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 101.6) (xy 154.94 109.22)
+			(xy 154.94 101.6)
+			(xy 154.94 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5015,7 +5556,8 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 69.85) (xy 231.14 73.66)
+			(xy 231.14 69.85)
+			(xy 231.14 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5025,7 +5567,8 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 73.66) (xy 252.73 73.66)
+			(xy 250.19 73.66)
+			(xy 252.73 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5035,7 +5578,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 88.9) (xy 60.96 88.9)
+			(xy 58.42 88.9)
+			(xy 60.96 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5045,7 +5589,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 152.4) (xy 76.2 152.4)
+			(xy 58.42 152.4)
+			(xy 76.2 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5055,7 +5600,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 165.1) (xy 43.18 165.1)
+			(xy 45.72 165.1)
+			(xy 43.18 165.1)
 		)
 		(stroke
 			(width 0)
@@ -5065,7 +5611,8 @@
 	)
 	(wire
 		(pts
-			(xy 127 139.7) (xy 127 144.78)
+			(xy 127 139.7)
+			(xy 127 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5075,7 +5622,8 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 91.44) (xy 60.96 91.44)
+			(xy 58.42 91.44)
+			(xy 60.96 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5085,7 +5633,8 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 190.5) (xy 50.8 190.5)
+			(xy 25.4 190.5)
+			(xy 50.8 190.5)
 		)
 		(stroke
 			(width 0)
@@ -5095,7 +5644,8 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 50.8) (xy 179.07 50.8)
+			(xy 184.15 50.8)
+			(xy 179.07 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5105,7 +5655,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 78.74) (xy 200.66 101.6)
+			(xy 200.66 78.74)
+			(xy 200.66 101.6)
 		)
 		(stroke
 			(width 0)
@@ -5115,7 +5666,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 38.1) (xy 200.66 43.18)
+			(xy 200.66 38.1)
+			(xy 200.66 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5125,13 +5677,45 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 96.52) (xy 60.96 96.52)
+			(xy 58.42 96.52)
+			(xy 60.96 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ff4fe78a-7ebe-4780-aaaa-4eac588b60c9")
+	)
+	(wire
+		(pts
+			(xy 198.12 27.94)
+			(xy 198.12 30.48)
+		)
+		(uuid "48afd806-b48b-45f6-b088-696830d01b2b")
+	)
+	(wire
+		(pts
+			(xy 223.52 27.94)
+			(xy 223.52 30.48)
+		)
+		(uuid "ebc9a98f-8000-46ad-beb0-8405374d7046")
+	)
+	(wire
+		(pts
+			(xy 248.92 27.94)
+			(xy 248.92 30.48)
+		)
+		(uuid "84112532-742f-4667-8785-0a1287afcfa0")
+	)
+	(text "Mounting holes match the Nucleo-64 holes (UM2505 Rev 7, Fig. 6).\nTop view. Origin: J5 (CN7) outer column, top row (pins 1/2);\n+x toward J6, +y toward pins 37/38. J6 outer column at x = +63.50.\nH1 (+7.62, -3.81)  H2 (+55.88, -2.54)  H3 (+40.64, +48.26) mm"
+		(at 185.42 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5888083-ba47-4eab-bd4f-f4490285dda7")
 	)
 	(label "BTN_PLAY"
 		(at 60.96 99.06 0)
@@ -5362,6 +5946,39 @@
 				)
 			)
 		)
+	)
+	(global_label "20V"
+		(shape input)
+		(at 198.12 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04e41919-f838-48bb-9aa3-27d545af50c0")
+	)
+	(global_label "3V3"
+		(shape input)
+		(at 223.52 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f2103e92-1b03-415e-a775-4a935432811e")
+	)
+	(global_label "VBUS"
+		(shape input)
+		(at 248.92 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff7659d1-f6cc-4b4f-9f73-46a9de398551")
 	)
 	(hierarchical_label "LCD_BL"
 		(shape output)
@@ -5598,11 +6215,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 200.66 46.99 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "057599d8-8918-4f8e-affa-6ca501e8fdd2")
 		(property "Reference" "R21"
@@ -5735,6 +6350,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "2"
 			(uuid "36958e06-33b3-4ad3-9482-1470f55cc3f1")
 		)
@@ -5754,11 +6371,9 @@
 		(lib_id "power:GND")
 		(at 134.62 162.56 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "08dc02e2-7a24-4ada-81ea-3d73a23c4ce5")
 		(property "Reference" "#PWR08"
@@ -5815,6 +6430,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "bc9e6f41-77de-4141-bb00-cd5b2e94dbfb")
 		)
@@ -5831,11 +6448,9 @@
 		(lib_id "power:GND")
 		(at 226.06 83.82 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "0bfa9557-1317-4d62-9662-6cb70b6418d7")
 		(property "Reference" "#PWR010"
@@ -5892,6 +6507,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "857fc5cf-31ce-4397-a49f-e0d27ceaef5e")
 		)
@@ -5908,11 +6525,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 231.14 66.04 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c55f7f2-5721-4f9e-87a8-85e59abd8c61")
 		(property "Reference" "R25"
@@ -6045,6 +6660,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "22781887-1d11-4a8a-b88d-4d67fd6bf8fe")
 		)
@@ -6064,11 +6681,9 @@
 		(lib_id "1033_Parts:[J] Würth Elektronik 61304021821")
 		(at 50.8 76.2 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fda7741-c58b-4de4-9fb3-b853f2d9717c")
 		(property "Reference" "J5"
@@ -6201,6 +6816,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "29"
 			(uuid "10931a23-b08b-4aa2-9092-585c74413174")
 		)
@@ -6334,11 +6951,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW06032K20FKEA")
 		(at 120.65 54.61 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "10b8495e-82de-49da-b563-706ff81fba56")
 		(property "Reference" "R31"
@@ -6471,6 +7086,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "be4aaa2f-d0a9-46fa-9c58-5203d84b6376")
 		)
@@ -6490,11 +7107,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW06031K00FKEA")
 		(at 116.84 144.78 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "12c54eab-8c9b-43f4-96ca-de42777f9b52")
 		(property "Reference" "R37"
@@ -6627,6 +7242,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "36b36bd9-9d13-41d4-a37e-a9d48e687919")
 		)
@@ -6646,11 +7263,9 @@
 		(lib_id "power:GND")
 		(at 184.15 58.42 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "16134d18-ff8d-4370-a0e6-23d3ea982be8")
 		(property "Reference" "#PWR01"
@@ -6707,6 +7322,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "6dd2608b-88d7-42a7-90aa-10f70b3b5afb")
 		)
@@ -6723,11 +7340,9 @@
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71H104KA57D")
 		(at 238.76 77.47 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "172beb27-1296-4053-abcd-9e7dd859efc9")
 		(property "Reference" "C36"
@@ -6862,6 +7477,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "8c7cc0be-1ecd-4df9-9d93-17b9929042e4")
 		)
@@ -6881,11 +7498,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 191.77 101.6 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "19e53dc1-0007-4e57-ad25-7c5560140bdb")
 		(property "Reference" "R24"
@@ -7018,6 +7633,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "2"
 			(uuid "8a57aa15-54d7-478b-b07a-a764e12c6edf")
 		)
@@ -7037,11 +7654,9 @@
 		(lib_id "1033_Parts:[SW] GCT SWT0315-065025GSA")
 		(at 149.86 111.76 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ddd63b2-144e-4e16-ba7e-a8973997387d")
 		(property "Reference" "SW1"
@@ -7174,6 +7789,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "2e09a89d-9943-401f-98b7-cb1df9fe1013")
 		)
@@ -7199,11 +7816,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 200.66 105.41 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "25e7596e-d795-4d2d-b362-a10e5026d539")
 		(property "Reference" "R23"
@@ -7336,6 +7951,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "74b1d635-9375-461e-b1ae-36b2050f78ae")
 		)
@@ -7355,11 +7972,9 @@
 		(lib_id "power:GND")
 		(at 184.15 109.22 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "286329ba-00e7-45a8-ac57-460d61abde6a")
 		(property "Reference" "#PWR02"
@@ -7416,6 +8031,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "422c5174-a643-4374-abef-14c68c202603")
 		)
@@ -7432,11 +8049,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 127 135.89 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "359ddcb4-b189-464d-8273-c21c924cb628")
 		(property "Reference" "R36"
@@ -7569,6 +8184,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "87999ea1-9dcd-49f6-911a-c3d1d0806ea2")
 		)
@@ -7588,11 +8205,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW06031K00FKEA")
 		(at 246.38 73.66 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d9f16a1-c3f2-48dc-917b-a88fc0afb696")
 		(property "Reference" "R26"
@@ -7725,6 +8340,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "2"
 			(uuid "235b8510-c547-481f-9034-7a71b5c7cb38")
 		)
@@ -7744,11 +8361,9 @@
 		(lib_id "power:GND")
 		(at 215.9 83.82 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "61b637d2-0d77-4d1e-bd53-9851dfbe7eac")
 		(property "Reference" "#PWR05"
@@ -7805,6 +8420,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "c4c3b03e-a417-47ee-a17e-e19f53488840")
 		)
@@ -7821,11 +8438,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 127 92.71 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "79061e21-e739-401f-963d-7a5a6e2e773a")
 		(property "Reference" "R34"
@@ -7958,6 +8573,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "ba235b67-b7c8-4299-a0cb-267bf11755b5")
 		)
@@ -7977,11 +8594,9 @@
 		(lib_id "power:GND")
 		(at 149.86 162.56 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b0eda1a-bf2a-4f97-9ed8-1432773f4228")
 		(property "Reference" "#PWR09"
@@ -8038,6 +8653,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "af822a92-f4fc-4e1e-9f05-af160f88da95")
 		)
@@ -8054,11 +8671,9 @@
 		(lib_id "power:GND")
 		(at 134.62 119.38 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "83fcb808-fe18-4ded-a2f7-4fee878730fe")
 		(property "Reference" "#PWR06"
@@ -8115,6 +8730,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "d2ebb487-cf6f-4631-ae8e-39e49a7e94f0")
 		)
@@ -8131,11 +8748,9 @@
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71H103KA37D")
 		(at 184.15 105.41 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a38e86b-ee34-49ca-82f0-a6733a7e8b93")
 		(property "Reference" "C35"
@@ -8270,6 +8885,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "2"
 			(uuid "576b289a-3f29-43d3-9463-07d67a3c1983")
 		)
@@ -8289,11 +8906,9 @@
 		(lib_id "power:GND")
 		(at 238.76 81.28 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "97bfa78b-0d22-49b8-af08-95c2399eeda4")
 		(property "Reference" "#PWR011"
@@ -8350,6 +8965,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "569e8cdb-56d9-4bc1-bb31-5a6c808bb8cf")
 		)
@@ -8366,11 +8983,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW06031K00FKEA")
 		(at 116.84 101.6 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0c025d1-6da0-4f5f-91e7-978f3ec6158a")
 		(property "Reference" "R35"
@@ -8503,6 +9118,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "c0386eb8-fc8e-45c4-b9d9-89059dc53078")
 		)
@@ -8522,11 +9139,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 191.77 50.8 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8d9699a-20ef-4928-90cf-067bf4a05eb7")
 		(property "Reference" "R22"
@@ -8659,6 +9274,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "cc738bd5-78fa-45ff-a111-ae5fea090721")
 		)
@@ -8678,11 +9295,9 @@
 		(lib_id "power:GND")
 		(at 149.86 119.38 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1cab546-7e7c-4260-bbf3-4e968ef720bc")
 		(property "Reference" "#PWR07"
@@ -8739,6 +9354,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "92e7be64-21d6-41a1-8c59-7cd7d02ae6ed")
 		)
@@ -8755,11 +9372,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW06032K20FKEA")
 		(at 133.35 54.61 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb2b05ea-41f4-4f10-958d-2f0aadd371ed")
 		(property "Reference" "R32"
@@ -8892,6 +9507,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "bc49cf90-9a0e-44e1-a660-86b1750c86c6")
 		)
@@ -8911,11 +9528,9 @@
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71H104KA57D")
 		(at 134.62 153.67 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2afbdbf-b295-4693-9700-5a16a52fcd96")
 		(property "Reference" "C33"
@@ -9050,6 +9665,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "2"
 			(uuid "4dc87578-0233-40d5-ad85-e2b9e2847b51")
 		)
@@ -9069,11 +9686,9 @@
 		(lib_id "power:GND")
 		(at 50.8 190.5 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "d841a170-ee61-448c-ae1d-ad8d2340a38d")
 		(property "Reference" "#PWR04"
@@ -9130,6 +9745,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "a5f62cc0-0d05-4925-966e-7e9651bb8d6b")
 		)
@@ -9146,11 +9763,9 @@
 		(lib_id "1033_Parts:[SW] Bourns Inc. PEC11R-4220K-S0024")
 		(at 215.9 76.2 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "da506888-e8c7-45a9-a7ce-0004c0e610ee")
 		(property "Reference" "SW3"
@@ -9283,6 +9898,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "S1"
 			(uuid "f1fe5216-9399-400f-a841-6e17801708fa")
 		)
@@ -9314,11 +9931,9 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 156.21 54.61 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddb53434-e0b3-4e79-b998-871b6355cd88")
 		(property "Reference" "R33"
@@ -9451,6 +10066,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "79f34c7f-e4fa-4822-a42f-0b60b9ead0bb")
 		)
@@ -9470,11 +10087,9 @@
 		(lib_id "1033_Parts:[SW] GCT SWT0315-065025GSA")
 		(at 149.86 154.94 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "e34b3468-fe56-4ec0-abce-6536e6cc0cce")
 		(property "Reference" "SW2"
@@ -9607,6 +10222,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "3"
 			(uuid "e3e87812-f5cf-4e02-8086-bd68e104919d")
 		)
@@ -9632,11 +10249,9 @@
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71H104KA57D")
 		(at 134.62 109.22 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec9bde3c-374b-4819-97e4-d566bc520c87")
 		(property "Reference" "C32"
@@ -9771,6 +10386,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "48b0d774-8ee2-48b8-91c6-6778e25323ac")
 		)
@@ -9790,11 +10407,9 @@
 		(lib_id "1033_Parts:[J] Würth Elektronik 61304021821")
 		(at 50.8 152.4 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "f01674b3-d52a-41a4-a400-d6be65eb49b7")
 		(property "Reference" "J6"
@@ -9927,6 +10542,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "4"
 			(uuid "87029052-afe6-4475-a336-1001044c3e16")
 		)
@@ -10060,11 +10677,9 @@
 		(lib_id "power:GND")
 		(at 208.28 76.2 270)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1716505-a4d4-4d37-8904-48af31c189b1")
 		(property "Reference" "#PWR03"
@@ -10121,6 +10736,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "6af4b97e-bee8-42cf-90bc-e736741ca20b")
 		)
@@ -10137,11 +10754,9 @@
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71H103KA37D")
 		(at 184.15 54.61 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6446907-8977-4506-984d-a8f0250ba6bd")
 		(property "Reference" "C34"
@@ -10276,6 +10891,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "1a3419e2-a94e-4351-b920-5c0440577da8")
 		)
@@ -10286,6 +10903,1056 @@
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
 					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 200.66 132.08 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e9036c38-9e2a-44f8-9d26-e2bd9fc481ee")
+		(property "Reference" "H1"
+			(at 200.66 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 200.66 128.905 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 200.66 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 200.66 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "M3 (Nucleo)"
+			(at 200.66 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 215.9 132.08 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7889595a-db4f-4711-bc33-0599e8b8f0c5")
+		(property "Reference" "H2"
+			(at 215.9 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 215.9 128.905 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 215.9 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 215.9 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "M3 (Nucleo)"
+			(at 215.9 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 231.14 132.08 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4735ab14-bed2-48c6-b30c-a4e38134c5cc")
+		(property "Reference" "H3"
+			(at 231.14 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 231.14 128.905 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 231.14 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 231.14 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "M3 (Nucleo)"
+			(at 231.14 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DW_Mechanical:[TP] Test Point SMD")
+		(at 203.2 20.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "46a0d24c-8f4b-49d4-b68a-a71e62af72a8")
+		(property "Reference" "TP1"
+			(at 208.28 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test Point"
+			(at 198.755 17.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+			(at 203.2 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+			(at 203.2 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point SMD"
+			(at 203.2 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 203.2 31.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Height" "2.5 mm"
+			(at 203.2 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey Part Number" "36-5191TR-ND"
+			(at 203.2 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+			(at 203.2 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Point Designator" "20V"
+			(at 203.2 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DW_Mechanical:[TP] Test Point SMD")
+		(at 203.2 27.94 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5ede6bcd-b40b-4384-aacc-e4cfbbe005f6")
+		(property "Reference" "TP2"
+			(at 208.28 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test Point"
+			(at 198.755 25.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+			(at 203.2 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+			(at 203.2 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point SMD"
+			(at 203.2 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 203.2 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Height" "2.5 mm"
+			(at 203.2 41.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey Part Number" "36-5191TR-ND"
+			(at 203.2 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+			(at 203.2 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Point Designator" "GND"
+			(at 203.2 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DW_Mechanical:[TP] Test Point SMD")
+		(at 228.6 20.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b28293e0-f357-4ddd-b4c2-9c06be8fee87")
+		(property "Reference" "TP3"
+			(at 233.68 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test Point"
+			(at 224.155 17.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+			(at 228.6 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+			(at 228.6 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point SMD"
+			(at 228.6 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 228.6 31.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Height" "2.5 mm"
+			(at 228.6 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey Part Number" "36-5191TR-ND"
+			(at 228.6 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+			(at 228.6 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Point Designator" "3V3"
+			(at 228.6 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DW_Mechanical:[TP] Test Point SMD")
+		(at 228.6 27.94 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bec7e8d5-a042-47d3-86e9-1392c9ac17f9")
+		(property "Reference" "TP4"
+			(at 233.68 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test Point"
+			(at 224.155 25.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+			(at 228.6 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+			(at 228.6 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point SMD"
+			(at 228.6 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 228.6 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Height" "2.5 mm"
+			(at 228.6 41.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey Part Number" "36-5191TR-ND"
+			(at 228.6 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+			(at 228.6 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Point Designator" "GND"
+			(at 228.6 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DW_Mechanical:[TP] Test Point SMD")
+		(at 254 20.32 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18720516-0906-40c1-a281-d4fabfabca33")
+		(property "Reference" "TP5"
+			(at 259.08 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test Point"
+			(at 249.555 17.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+			(at 254 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+			(at 254 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point SMD"
+			(at 254 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 254 31.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Height" "2.5 mm"
+			(at 254 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey Part Number" "36-5191TR-ND"
+			(at 254 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+			(at 254 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Point Designator" "VBUS"
+			(at 254 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DW_Mechanical:[TP] Test Point SMD")
+		(at 254 27.94 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8db1855a-5ec5-4bb4-915d-ef4ace3857dc")
+		(property "Reference" "TP6"
+			(at 259.08 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test Point"
+			(at 249.555 25.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "DW_Mechanical:[TP] Test Point SMD"
+			(at 254 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.keyelco.com/product-pdf.cfm?p=14477"
+			(at 254 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point SMD"
+			(at 254 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone Electronics"
+			(at 254 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Height" "2.5 mm"
+			(at 254 41.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey Part Number" "36-5191TR-ND"
+			(at 254 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Price/Stock" "https://www.digikey.com/en/products/detail/keystone-electronics/5191TR/10209952"
+			(at 254 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Point Designator" "GND"
+			(at 254 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 198.12 30.48 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "541ade35-133d-4c37-817e-324945ab1b2d")
+		(property "Reference" "#PWR012"
+			(at 198.12 36.83 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 223.52 30.48 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7d8463aa-868f-48d9-b36b-de82ebc23795")
+		(property "Reference" "#PWR013"
+			(at 223.52 36.83 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 223.52 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 223.52 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 248.92 30.48 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "93c4dc51-b402-4115-8729-bcc81fbce054")
+		(property "Reference" "#PWR014"
+			(at 248.92 36.83 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.92 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 248.92 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/43570704-aaf6-491c-92fe-cb81f3edf9aa"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
