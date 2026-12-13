@@ -79,6 +79,10 @@ void Error_Handler(void);
 #define PD_Alert_Pin GPIO_PIN_3
 #define PD_Alert_GPIO_Port GPIOC
 #define PD_Alert_EXTI_IRQn EXTI3_IRQn
+#define ENC_A_Pin GPIO_PIN_0
+#define ENC_A_GPIO_Port GPIOA
+#define ENC_B_Pin GPIO_PIN_1
+#define ENC_B_GPIO_Port GPIOA
 #define LPUART1_TX_Pin GPIO_PIN_2
 #define LPUART1_TX_GPIO_Port GPIOA
 #define LPUART1_RX_Pin GPIO_PIN_3
@@ -121,6 +125,9 @@ void Error_Handler(void);
 #define SD_CS_GPIO_Port GPIOD
 #define T_SWO_Pin GPIO_PIN_3
 #define T_SWO_GPIO_Port GPIOB
+#define ENC_SW_Pin GPIO_PIN_5
+#define ENC_SW_GPIO_Port GPIOB
+#define ENC_SW_EXTI_IRQn EXTI9_5_IRQn
 #define LCD_PWM_Pin GPIO_PIN_6
 #define LCD_PWM_GPIO_Port GPIOB
 

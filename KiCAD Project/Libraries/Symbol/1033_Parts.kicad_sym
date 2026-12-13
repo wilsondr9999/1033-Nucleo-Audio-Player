@@ -10874,7 +10874,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "SW"
-			(at 0 7.62 0)
+			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10884,7 +10884,7 @@
 			)
 		)
 		(property "Value" "SWT0315-065025GSA"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10895,7 +10895,7 @@
 			)
 		)
 		(property "Footprint" "1033_Parts:[SW] GCT SWT0315-065025GSA"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10906,7 +10906,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1507/1/swt0315_spec.pdf"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10917,7 +10917,7 @@
 			)
 		)
 		(property "Description" "Tactile Switches Tactile Switch, SPST-NO, 6.0 x 6.0mm, Top act, 6.5mm high, 250g, Gull Wing"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10928,7 +10928,7 @@
 			)
 		)
 		(property "Height" "6.7"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10939,7 +10939,7 @@
 			)
 		)
 		(property "Spec" "SWT0315-065025GSA"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10949,7 +10949,7 @@
 			)
 		)
 		(property "Mfr Name" "GCT"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10960,7 +10960,7 @@
 			)
 		)
 		(property "Mfr PN" "SWT0315-065025GSA"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10971,7 +10971,7 @@
 			)
 		)
 		(property "Mouser PN" "640-SWT0315065025GSA"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10982,7 +10982,7 @@
 			)
 		)
 		(property "Digikey PN" "2073-SWT0315-065025GSACT-ND"
-			(at 0 -6.35 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -10993,18 +10993,7 @@
 			)
 		)
 		(property "LCSC PN" ""
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "SWT0315-065025GSA"
-			(at 0 0 0)
+			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11015,31 +11004,9 @@
 			)
 		)
 		(symbol "[SW] GCT SWT0315-065025GSA_0_1"
-			(circle
-				(center -2.032 2.54)
-				(radius 0.508)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -2.032 -2.54)
-				(radius 0.508)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
-					(xy 0 3.81) (xy 0 5.588)
+					(xy -2.54 2.54) (xy 2.54 2.54)
 				)
 				(stroke
 					(width 0)
@@ -11051,7 +11018,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 3.048) (xy 0 3.556)
+					(xy -2.54 -2.54) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11063,43 +11030,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 2.032) (xy 0 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 1.016) (xy 0 1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 0.508) (xy 0 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -0.508) (xy 0 -1.016)
+					(xy 0 2.54) (xy 0 1.27)
 				)
 				(stroke
 					(width 0)
@@ -11110,8 +11041,8 @@
 				)
 			)
 			(circle
-				(center 2.032 2.54)
-				(radius 0.508)
+				(center 0 1.016)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -11121,8 +11052,8 @@
 				)
 			)
 			(circle
-				(center 2.032 -2.54)
-				(radius 0.508)
+				(center 0 -1.016)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -11133,7 +11064,7 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 3.81) (xy -2.54 3.81)
+					(xy 0 -2.54) (xy 0 -1.27)
 				)
 				(stroke
 					(width 0)
@@ -11145,7 +11076,19 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -1.27) (xy -2.54 -1.27)
+					(xy 0.762 1.27) (xy 0.762 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0) (xy 2.032 0)
 				)
 				(stroke
 					(width 0)
@@ -11230,11 +11173,11 @@
 		)
 		(symbol "[SW] GCT SWT0315-065025GSA_1_1"
 			(rectangle
-				(start -3.175 5.715)
-				(end 3.175 -4.445)
+				(start -2.54 5.08)
+				(end 2.54 -4.445)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
 					(type background)
