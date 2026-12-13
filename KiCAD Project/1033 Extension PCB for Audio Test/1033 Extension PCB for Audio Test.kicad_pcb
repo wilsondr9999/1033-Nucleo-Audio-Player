@@ -4440,35 +4440,31 @@
 			)
 		)
 	)
-	(footprint "1033_Parts:[C] Murata Electronics GRM188R6YA475KE15D"
+	(footprint "1033_Parts:[C] Murata Electronics GRT188R6YA475KE13D"
 		(layer "F.Cu")
 		(uuid "213a0e27-def7-4824-b34c-92ac2833548d")
 		(at 150.75 102.25)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C19"
-			(at -2.5 0 0)
-			(unlocked yes)
+			(at 1 -1.25 0)
 			(layer "F.SilkS")
 			(uuid "347ff058-0921-4329-b94e-cb1f19aee6b6")
 			(effects
 				(font
 					(size 0.762 0.762)
-					(line_spacing 0)
 					(thickness 0.1524)
 				)
 			)
 		)
 		(property "Value" "4u7"
 			(at 0 1.43 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
+			(layer "F.Fab")
 			(uuid "a3b32050-4d8d-4309-bb3d-5b42a5410e13")
 			(effects
 				(font
 					(size 1 1)
-					(line_spacing 0)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4499,7 +4495,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd4972de-b6b4-43ad-b99a-26bb8908d46d")
+			(uuid "55fdb482-3245-40af-883e-aef59e12788c")
 			(effects
 				(font
 					(size 1 1)
@@ -4512,7 +4508,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "61d12d55-7758-4914-943d-f882bde2b5fe")
+			(uuid "f9db0ea1-e8de-4cc9-9e01-02fb1645fda7")
 			(effects
 				(font
 					(size 1 1)
@@ -4525,7 +4521,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d47220e-70ee-4d51-9939-0b920a6d5e8a")
+			(uuid "e02898f2-9a31-40b0-8f0f-f448ce0a705d")
 			(effects
 				(font
 					(size 1 1)
@@ -4538,7 +4534,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "38d71870-7a14-460d-96fb-5cfbdad6cb18")
+			(uuid "bd2af8fd-8772-4db9-9b24-16342a049d41")
 			(effects
 				(font
 					(size 1 1)
@@ -4551,7 +4547,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8480459-9494-4d9b-95dd-de0a829dc57c")
+			(uuid "77e637a6-a848-4ebf-a3c8-97db060df38b")
 			(effects
 				(font
 					(size 1 1)
@@ -4564,7 +4560,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2a4fbf3-3466-4fd0-a5d2-7b293b999a39")
+			(uuid "ef1536e8-e958-4e77-b488-fb5fda820aad")
 			(effects
 				(font
 					(size 1 1)
@@ -4577,7 +4573,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aaf05f16-4a62-4931-bdaa-f84116cdd1d6")
+			(uuid "93413718-8b00-42c2-9eac-91415789b528")
 			(effects
 				(font
 					(size 1 1)
@@ -4601,7 +4597,7 @@
 			(end 0.14058 -0.51)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "2c6307be-b1ed-4616-977f-a03f8b4c1829")
@@ -4611,7 +4607,7 @@
 			(end 0.14058 0.51)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "296c65df-0c44-4de9-bf86-4b5c81450f9a")
@@ -4621,7 +4617,7 @@
 			(end 1.48 0.73)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -4632,7 +4628,7 @@
 			(end 0.8 0.4)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
@@ -4640,7 +4636,6 @@
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5bd8248b-04af-4a58-90cf-67f53de9800b")
 			(effects
@@ -4691,7 +4686,7 @@
 			(uuid "d453d434-fb1f-4601-8acc-7d96df9dfd87")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../Libraries/3D/Murata Electronics GRM188R6YA475KE15D.step"
+		(model "${KIPRJMOD}/../Libraries/3D/Murata Electronics GRT188R6YA475KE13D.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10963,35 +10958,31 @@
 			)
 		)
 	)
-	(footprint "1033_Parts:[Q] Diodes Incorporated DMG2305UX-7"
+	(footprint "1033_Parts:[Q] Diodes Incorporated DMP2045U-7"
 		(layer "F.Cu")
 		(uuid "3a4795fe-bc34-4f1e-b4e9-a0e3e7068fb3")
 		(at 162 118.75 90)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
-			(at -1.5 2.5 0)
-			(unlocked yes)
+			(at 0 -2.4 90)
 			(layer "F.SilkS")
 			(uuid "7d53373c-50ea-4242-b6dd-eff75b85b992")
 			(effects
 				(font
-					(size 0.762 0.762)
-					(line_spacing 0)
-					(thickness 0.1524)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "DMP2045U-7"
 			(at 0 2.4 90)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
+			(layer "F.Fab")
 			(uuid "80840a16-43c9-4af1-a5ca-4eaad96af67c")
 			(effects
 				(font
 					(size 1 1)
-					(line_spacing 0)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11022,7 +11013,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aa53add7-8f89-48f8-a942-36f580431ce7")
+			(uuid "d55d01cc-47e1-46dd-90ad-5585ae72a9e3")
 			(effects
 				(font
 					(size 1 1)
@@ -11035,7 +11026,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "89829839-e914-45e6-a06f-fbdbf9c5eea2")
+			(uuid "b4526e40-3bab-465e-b55c-ecfd1d8a2809")
 			(effects
 				(font
 					(size 1 1)
@@ -11048,7 +11039,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dbeaaaf3-e1a9-4d6b-b4e2-243e9ada6f11")
+			(uuid "64b914d8-effd-424e-9d9e-9637cbeac5ef")
 			(effects
 				(font
 					(size 1 1)
@@ -11061,7 +11052,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78fa055a-2fa0-4e85-b6d4-7c0df9ff957b")
+			(uuid "e1385959-8eec-4d00-95ad-b76198f321ba")
 			(effects
 				(font
 					(size 1 1)
@@ -11074,7 +11065,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a713fae-334e-406b-9ece-ff0c4c2708d9")
+			(uuid "90c18344-52bb-416a-8be9-f29f967f86c8")
 			(effects
 				(font
 					(size 1 1)
@@ -11087,7 +11078,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "470dfea8-e48b-483b-a1e3-f00be07f2dba")
+			(uuid "c88b69f0-f2a4-41ec-af27-e03ef8543ba1")
 			(effects
 				(font
 					(size 1 1)
@@ -11100,7 +11091,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "167004c4-91ee-4efe-8eb4-a315a2ecfdeb")
+			(uuid "3a092c78-79d0-458b-b3ae-10af1f202ba8")
 			(effects
 				(font
 					(size 1 1)
@@ -11124,7 +11115,7 @@
 			(end 0.76 -0.56)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "50e15354-dd28-4f84-b76e-49faa1d33f44")
@@ -11134,7 +11125,7 @@
 			(end 0.76 -1.56)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "5a5e2f97-7017-476b-855f-dee68d6356ca")
@@ -11144,7 +11135,7 @@
 			(end -0.76 -1.56)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "8566223b-b694-4e7c-b8d5-b380137100f8")
@@ -11154,7 +11145,7 @@
 			(end -0.76 -0.39)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "f222ea00-7985-4006-b74e-1c8acce21e3e")
@@ -11164,7 +11155,7 @@
 			(end 0.76 1.56)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "cd795a8c-223c-4170-b668-e37aa18d3355")
@@ -11174,7 +11165,7 @@
 			(end -0.76 1.56)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "843734b4-ba22-4d40-9344-543fd87d63d7")
@@ -11184,7 +11175,7 @@
 			(end -0.76 1.51)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "fcdb1aee-1e9d-4ceb-873d-9074f868c33f")
@@ -11195,7 +11186,7 @@
 			)
 			(stroke
 				(width 0.12)
-				(type default)
+				(type solid)
 			)
 			(fill yes)
 			(layer "F.SilkS")
@@ -11206,7 +11197,7 @@
 			(end 0.9 -0.55)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "91cfd1ac-12c9-4a6f-83f3-9b93f8d7b915")
@@ -11216,7 +11207,7 @@
 			(end 0.9 -1.7)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "026d82d1-67b4-42a6-b11e-cf2fc98db6b8")
@@ -11226,7 +11217,7 @@
 			(end -0.9 -1.7)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "59749087-a18b-4c9c-b39d-b675d4698725")
@@ -11236,7 +11227,7 @@
 			(end -0.9 -1.5)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "1f75bf56-5c8d-46b8-b763-7bdb4ddd7e8b")
@@ -11246,7 +11237,7 @@
 			(end 1.93 0.55)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "159cc294-17df-4edc-ba00-3c2b31e44fc0")
@@ -11256,7 +11247,7 @@
 			(end 1.93 -0.55)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "b4e9e28f-de6c-4514-a320-af4fb2389679")
@@ -11266,7 +11257,7 @@
 			(end -1.93 -0.39)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "c4b76d81-4c86-47fe-a967-a41dd2d67604")
@@ -11276,7 +11267,7 @@
 			(end -1.93 -1.5)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "e9a6057d-3276-4ffa-bb47-58aee4a18f43")
@@ -11286,7 +11277,7 @@
 			(end -0.9 -0.39)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "84055413-6268-4d36-8c5d-02fa4acec133")
@@ -11296,7 +11287,7 @@
 			(end -0.9 0.39)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "905ce330-1e55-46fa-ab6c-23da7e6b7e3d")
@@ -11306,7 +11297,7 @@
 			(end 0.9 0.55)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "7fbed8d8-8556-4cc3-b469-9b5dfbeef896")
@@ -11316,7 +11307,7 @@
 			(end 0.9 1.7)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "5bfb84e9-229c-402e-b82a-c04f8ab92a57")
@@ -11326,7 +11317,7 @@
 			(end -1.93 1.5)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "ef4ee815-20f0-4049-b2e8-8b0da0aff133")
@@ -11336,7 +11327,7 @@
 			(end -1.93 0.39)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "de5f3daa-641c-4f06-9df6-74fba453d330")
@@ -11346,7 +11337,7 @@
 			(end -0.9 1.7)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "320691ec-ee35-4f67-9d9c-d701e810fd79")
@@ -11356,7 +11347,7 @@
 			(end -0.9 1.5)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "0dd84e79-3cfd-4763-bb5e-835a2e433b32")
@@ -11367,15 +11358,14 @@
 			)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
 			(uuid "22d64781-0de4-4b82-9125-4ff0a34c87be")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
-			(unlocked yes)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "2d05aebb-17e4-4647-8950-3ca3f92225c4")
 			(effects
@@ -11449,7 +11439,7 @@
 			(uuid "482dcb78-20a6-4fc7-aac5-d217573b5dec")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../Libraries/3D/Diodes Incorporated DMG2305UX-7.step"
+		(model "${KIPRJMOD}/../Libraries/3D/Diodes Incorporated DMP2045U-7.step"
 			(offset
 				(xyz 0 0 0)
 			)

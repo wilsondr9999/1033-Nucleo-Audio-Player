@@ -1328,227 +1328,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "[C] Murata Electronics GRM188R6YA475KE15D"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.635 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4u7"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "1033_Parts:[C] Murata Electronics GRM188R6YA475KE15D"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R6YA475KE15-01A-EN_PDF_CERAMICCAPACITORSMD"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 4.7UF 35V X5R 0603"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "1.0"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "4.7uF 35V"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Mfr Name" "Murata Electronics"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr PN" "GRM188R6YA475KE15D"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser PN" "81-GRM188R6YA475KE5D"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey PN" "490-7205-1-ND"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" "C162274"
-			(at 0.635 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "GRM188R6YA475KE15D"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "[C] Murata Electronics GRM188R6YA475KE15D_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "[C] Murata Electronics GRM188R6YA475KE15D_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "[C] Murata Electronics GRM31CR71H475MA12L"
 		(pin_numbers
 			(hide yes)
@@ -2173,6 +1952,226 @@
 			)
 		)
 		(symbol "[C] Murata Electronics GRM32EC72A106KE05L_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "[C] Murata Electronics GRT188R6YA475KE13D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4u7"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "1033_Parts:[C] Murata Electronics GRT188R6YA475KE13D"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT188R6YA475KE13-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7UF 35V X5R 0603"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.0"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "4.7uF 35V"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr Name" "Murata Electronics"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "GRT188R6YA475KE13D"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser PN" "81-GRT188R6YA475KE3D"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey PN" "490-12337-1-ND"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C711100"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "GRT188R6YA475KE13D"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "[C] Murata Electronics GRT188R6YA475KE13D_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "[C] Murata Electronics GRT188R6YA475KE13D_1_1"
 			(pin passive line
 				(at 0 3.81 270)
 				(length 2.794)
@@ -6970,7 +6969,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "[Q] Diodes Incorporated DMG2305UX-7"
+	(symbol "[Q] Diodes Incorporated DMP2045U-7"
 		(pin_names
 			(offset 0)
 			(hide yes)
@@ -6991,7 +6990,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMG2305UX-7"
+		(property "Value" "DMP2045U-7"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7002,7 +7001,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1033_Parts:[Q] Diodes Incorporated DMG2305UX-7"
+		(property "Footprint" "1033_Parts:[Q] Diodes Incorporated DMP2045U-7"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7013,7 +7012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMG2305UX.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP2045U.pdf"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7024,7 +7023,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET P-CH 20V 4.2A SOT23"
+		(property "Description" "MOSFET P-CH 20V 4.3A SOT23"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7046,7 +7045,7 @@
 				)
 			)
 		)
-		(property "Spec" "DMG2305UX-7"
+		(property "Spec" "DMP2045U-7"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7054,7 +7053,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Mfr Name" "Diodes Incorporated"
@@ -7068,7 +7066,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "DMG2305UX-7"
+		(property "Mfr PN" "DMP2045U-7"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7079,7 +7077,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "621-DMG2305UX-7"
+		(property "Mouser PN" "621-DMP2045U-7"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7090,7 +7088,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "DMG2305UX-7DICT-ND"
+		(property "Digikey PN" "DMP2045U-7DICT-ND"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7101,7 +7099,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C150470"
+		(property "LCSC PN" "C459541"
 			(at 5.08 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7112,7 +7110,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "DMG2305UX-7"
+		(property "ki_keywords" "DMP2045U-7"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7123,7 +7121,7 @@
 				)
 			)
 		)
-		(symbol "[Q] Diodes Incorporated DMG2305UX-7_0_1"
+		(symbol "[Q] Diodes Incorporated DMP2045U-7_0_1"
 			(polyline
 				(pts
 					(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -7290,7 +7288,7 @@
 				)
 			)
 		)
-		(symbol "[Q] Diodes Incorporated DMG2305UX-7_1_1"
+		(symbol "[Q] Diodes Incorporated DMP2045U-7_1_1"
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
