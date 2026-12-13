@@ -1616,6 +1616,12 @@
 		(uuid "726ebee5-12e2-4e1b-bc72-54bd3e0e1aa5")
 	)
 	(junction
+		(at 198.12 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ceb1989-4788-4fee-a367-8dadf6228186")
+	)
+	(junction
 		(at 96.52 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2219,7 +2225,7 @@
 				)
 			)
 		)
-		(property "Spec" "4u7F 50V"
+		(property "Spec" "4.7uF 50V"
 			(at 102.235 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2684,6 +2690,83 @@
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/4b37e064-cd03-49b2-9b0b-d15032f8a810"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 198.12 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d5f7c5b-5a5b-46da-8952-430b14e7ef80")
+		(property "Reference" "#PWR06"
+			(at 198.12 99.695 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 198.12 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 198.12 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68016a01-edbb-47dd-a7a8-2ba2313f39e8")
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/4b37e064-cd03-49b2-9b0b-d15032f8a810"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)

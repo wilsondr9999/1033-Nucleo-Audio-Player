@@ -9249,7 +9249,7 @@
 				)
 			)
 		)
-		(property "Spec" "4u7F 50V"
+		(property "Spec" "4.7uF 50V"
 			(at 99.695 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
