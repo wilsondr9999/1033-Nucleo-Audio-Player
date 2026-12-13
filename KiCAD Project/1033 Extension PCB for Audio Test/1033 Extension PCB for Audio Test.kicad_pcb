@@ -19920,6 +19920,204 @@
 			)
 		)
 	)
+	(footprint "1033_Parts:[LCD] East Rising ER-TFT0.96-4 Outline"
+		(layer "F.Cu")
+		(uuid "900e84e9-4b2a-4c53-ac63-efbc4cf609f3")
+		(at 6.84 49.22 90)
+		(descr "East Rising ER-TFT0.96-4 display outline (27.95 x 13.50 mm, FPC flat, 23 mm) on F.SilkS for placement reference only; no pads. Origin at FPC tail end centre.")
+		(tags "display outline ER-TFT0.96-4")
+		(property "Reference" "LCD1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "b6fad200-a49a-4716-9230-57b6f2efb774")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "[LCD] East Rising ER-TFT0.96-4 Outline"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "65bd7d11-db1c-418c-b900-a80cbbca624c")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a191ec8-59b7-4161-bad9-a99355237d4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8e14f0f-8a03-426c-8268-2738e4f98937")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -12.66 -4.2)
+			(end -6.84 -2.25)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d6721563-3d40-4cf1-8e95-677151ba2a92")
+		)
+		(fp_line
+			(start -19.05 -4.2)
+			(end -12.66 -4.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "40adedb0-def8-48fb-a198-8c1d53f4572b")
+		)
+		(fp_line
+			(start -23 -4.1)
+			(end -22.13 -3.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "626988fe-498d-400e-ac79-d69e2fb849fa")
+		)
+		(fp_line
+			(start -19.62 -3.2)
+			(end -19.05 -4.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "31a12a2e-2897-4b4b-b812-1ed091fcf135")
+		)
+		(fp_line
+			(start -22.13 -3.2)
+			(end -19.62 -3.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d2ba1cf2-c711-4b09-9a81-1890ff2d05ec")
+		)
+		(fp_line
+			(start 0 -2.25)
+			(end 0 2.25)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "96d2144f-2d40-46d4-80f2-bde61e662f1b")
+		)
+		(fp_line
+			(start -6.84 -2.25)
+			(end 0 -2.25)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "1c48de1e-fef3-4a14-85e6-0f75556d0d0d")
+		)
+		(fp_line
+			(start 0 2.25)
+			(end -6.84 2.25)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "1c832ff8-81f1-4275-a52a-156eee5a723a")
+		)
+		(fp_line
+			(start -6.84 2.25)
+			(end -12.66 4.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "a5f661df-024f-40bb-8ff7-4ecfe132a840")
+		)
+		(fp_line
+			(start -19.62 3.2)
+			(end -22.13 3.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "acba821b-71bb-4ce4-91a4-22cf4e77d0f4")
+		)
+		(fp_line
+			(start -22.13 3.2)
+			(end -23 4.1)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "5a3c5653-feda-40c2-aeb7-fa2dd4b529c9")
+		)
+		(fp_line
+			(start -12.66 4.2)
+			(end -19.05 4.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c7ad5077-dc5c-485f-af44-a84ea4ffc2e9")
+		)
+		(fp_line
+			(start -19.05 4.2)
+			(end -19.62 3.2)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "05c05e4b-c2a2-4d6b-8dff-195e368ac0a3")
+		)
+		(fp_rect
+			(start -23 -6.75)
+			(end -50.95 6.75)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "8adaa6bd-3d27-41e9-b92d-69506669dcdb")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA"
 		(layer "F.Cu")
 		(uuid "91d65f79-5d82-4824-b202-d913773dae8a")
