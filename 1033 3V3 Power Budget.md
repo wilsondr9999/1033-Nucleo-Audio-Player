@@ -10,7 +10,7 @@ Draft 2026-12-12. The 3V3 buck feeds only the extension board; the Nucleo has it
 | ER-TFT0.96-4 display logic (VDD) | 8 mA | 10 mA | East Rising ER-TFT0.96-4 datasheet §4.3: I_DD 8 typ / 10 max (sleep 15 µA) |
 | ER-TFT0.96-4 backlight (1 white LED) | 18 mA | 20 mA | Datasheet §4.4: I_F 18 typ / 20 max, V_F 3.1 typ / 3.3 max at 18 mA |
 | Pull-ups: I2C (2 × 2.2 kΩ), open-drain flags (~6 × 10 kΩ), buttons, card detect | ~2 mA | ~5 mA | Worst case with every line held low |
-| Power-good / status LED (if fitted) | 2 mA | 2 mA | Estimate |
+| 3V3 status LED D4 (Würth 150060GS75000, green) + R38 470 Ω | 1.3 mA | 2 mA | Datasheet I_V vs I_F curve: ~50 mcd at ~1.3 mA, V_F ≈ 2.69 V there; (3.3 − 2.69) / 470 Ω ≈ 1.3 mA. Totals kept at the 2 mA estimate |
 | **Total** | **~105–155 mA** | **~265 mA** | |
 
 ## Buck converter requirements (from this budget and the plan)
