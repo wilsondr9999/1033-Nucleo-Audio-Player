@@ -1582,6 +1582,249 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "1033_Parts:[C] Panasonic Industry 35TQS47MEX"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "47u"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "1033_Parts:[C] Panasonic Industry 35TQS47MEX"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C80.pdf"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CAP TANT POLY 47UF 35V 2917"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1.5"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "47uF 35V"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Mfr Name" "Panasonic Industry"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "35TQS47MEX"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser PN" "667-35TQS47MEX"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey PN" "10-35TQS47MEXCT-ND"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC PN" "C36799600"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "35TQS47MEX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "[C] Panasonic Industry 35TQS47MEX_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "[C] Panasonic Industry 35TQS47MEX_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "1033_Parts:[J] Phoenix Contact 1935187"
 			(pin_names
 				(offset 1.016)
@@ -3931,12 +4174,6 @@
 		(uuid "0aa2aa03-0e8a-48cc-aa78-d7bd32ad1683")
 	)
 	(junction
-		(at 66.04 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "20866027-3321-4ae1-af48-a071addf2903")
-	)
-	(junction
 		(at 40.64 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3995,12 +4232,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "995c371c-46c5-4c44-8ef9-e157d844526a")
-	)
-	(junction
-		(at 78.74 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a5827e51-b666-411c-ae01-9aa47e8c6620")
 	)
 	(junction
 		(at 40.64 63.5)
@@ -4134,16 +4365,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 63.5) (xy 78.74 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "099d9058-c3b3-4088-95b8-1b987a69c39b")
-	)
-	(wire
-		(pts
 			(xy 134.62 130.81) (xy 137.16 130.81)
 		)
 		(stroke
@@ -4261,16 +4482,6 @@
 			(type default)
 		)
 		(uuid "35b12c06-f7c0-4337-b98a-061e684a3bbd")
-	)
-	(wire
-		(pts
-			(xy 78.74 63.5) (xy 78.74 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "375b94a8-c1f4-4832-88fa-0e13e43f67bd")
 	)
 	(wire
 		(pts
@@ -4441,16 +4652,6 @@
 			(type default)
 		)
 		(uuid "611f52cd-a803-4cca-9b14-cb2c3a8a3127")
-	)
-	(wire
-		(pts
-			(xy 66.04 63.5) (xy 66.04 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62944235-9c74-4b95-8ea0-399062d5a747")
 	)
 	(wire
 		(pts
@@ -4674,16 +4875,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 63.5) (xy 66.04 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98d7b6d1-6b7c-434c-a0df-630444344327")
-	)
-	(wire
-		(pts
 			(xy 157.48 96.52) (xy 190.5 96.52)
 		)
 		(stroke
@@ -4784,7 +4975,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 63.5) (xy 53.34 63.5)
+			(xy 53.34 63.5) (xy 91.44 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4841,16 +5032,6 @@
 			(type default)
 		)
 		(uuid "c73f25e3-3c67-44b8-bfd6-344b33693115")
-	)
-	(wire
-		(pts
-			(xy 78.74 74.93) (xy 78.74 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9a3af40-32f5-4960-81c6-f89b8cb20f3b")
 	)
 	(wire
 		(pts
@@ -5114,16 +5295,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 74.93) (xy 66.04 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f89cd462-e8df-4fb1-81ab-6e923f808238")
-	)
-	(wire
-		(pts
 			(xy 55.88 143.51) (xy 55.88 148.59)
 		)
 		(stroke
@@ -5262,7 +5433,7 @@
 		)
 		(uuid "9a255474-f77b-4fbd-aed8-cdc1b2cbdd0e")
 	)
-	(label "SPK_R+"
+	(label "SPK_L+"
 		(at 234.95 101.6 0)
 		(effects
 			(font
@@ -5272,7 +5443,7 @@
 		)
 		(uuid "9de208ac-cfe1-4590-bd89-5f2b7b0faa5b")
 	)
-	(label "SPK_L-"
+	(label "SPK_R-"
 		(at 234.95 99.06 0)
 		(effects
 			(font
@@ -5282,7 +5453,7 @@
 		)
 		(uuid "9e3a5e87-c974-4efc-bf37-94f65353b33b")
 	)
-	(label "SPK_R-"
+	(label "SPK_L-"
 		(at 234.95 104.14 0)
 		(effects
 			(font
@@ -5352,7 +5523,7 @@
 		)
 		(uuid "d849778d-d4eb-42ef-a4ca-906308f0da46")
 	)
-	(label "SPK_L+"
+	(label "SPK_R+"
 		(at 234.95 96.52 0)
 		(effects
 			(font
@@ -5602,7 +5773,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1033_Parts:[C] KEMET A767EB226M1VLAE050")
+		(lib_id "1033_Parts:[C] Panasonic Industry 35TQS47MEX")
 		(at 40.64 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -5623,7 +5794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "47u"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5634,7 +5805,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1033_Parts:[C] KEMET A767EB226M1VLAE050"
+		(property "Footprint" "1033_Parts:[C] Panasonic Industry 35TQS47MEX"
 			(at 40.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5645,7 +5816,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4071_A767"
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C80.pdf"
 			(at 40.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5656,7 +5827,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 22UF 20% 35V SMD"
+		(property "Description" "CAP TANT POLY 47UF 35V 2917"
 			(at 40.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5667,7 +5838,7 @@
 				)
 			)
 		)
-		(property "Height" "6.0"
+		(property "Height" "1.5"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5678,7 +5849,7 @@
 				)
 			)
 		)
-		(property "Spec" "22uF 35V"
+		(property "Spec" "47uF 35V"
 			(at 41.275 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5689,7 +5860,7 @@
 				(justify left)
 			)
 		)
-		(property "Mfr Name" "KEMET"
+		(property "Mfr Name" "Panasonic Industry"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5700,7 +5871,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "A767EB226M1VLAE050"
+		(property "Mfr PN" "35TQS47MEX"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5711,7 +5882,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "80-A767EB226M1VLAE50"
+		(property "Mouser PN" "667-35TQS47MEX"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5722,7 +5893,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "399-A767EB226M1VLAE050CT-ND"
+		(property "Digikey PN" "10-35TQS47MEXCT-ND"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5733,7 +5904,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C1852234"
+		(property "LCSC PN" "C36799600"
 			(at 41.275 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6937,164 +7108,6 @@
 		)
 	)
 	(symbol
-		(lib_id "1033_Parts:[C] KEMET A767EB226M1VLAE050")
-		(at 66.04 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48e39dc7-7b41-4724-924b-42a800d9cddf")
-		(property "Reference" "C15"
-			(at 66.675 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "1033_Parts:[C] KEMET A767EB226M1VLAE050"
-			(at 66.04 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4071_A767"
-			(at 66.04 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP ALUM POLY 22UF 20% 35V SMD"
-			(at 66.04 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "6.0"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "22uF 35V"
-			(at 66.675 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Mfr Name" "KEMET"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr PN" "A767EB226M1VLAE050"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser PN" "80-A767EB226M1VLAE50"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey PN" "399-A767EB226M1VLAE050CT-ND"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" "C1852234"
-			(at 66.675 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52624180-f923-4e00-b34b-803d64a58065")
-		)
-		(pin "2"
-			(uuid "0cb031e2-88bf-42e4-9097-6d879b5cc426")
-		)
-		(instances
-			(project "1033 Extension PCB for Audio Test"
-				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/ddb97f9f-d738-41e7-8fe3-922a5534fadb"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71E105KA64J")
 		(at 180.34 130.81 0)
 		(unit 1)
@@ -7254,7 +7267,8 @@
 	)
 	(symbol
 		(lib_id "1033_Parts:[J] Phoenix Contact 1935187")
-		(at 252.73 99.06 0)
+		(at 252.73 101.6 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7264,7 +7278,7 @@
 		(dnp no)
 		(uuid "4ee79835-0b09-42a8-9562-3826310b201c")
 		(property "Reference" "J4"
-			(at 252.73 93.98 0)
+			(at 252.73 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7274,7 +7288,7 @@
 			)
 		)
 		(property "Value" "1935187"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7285,7 +7299,7 @@
 			)
 		)
 		(property "Footprint" "1033_Parts:[J] Phoenix Contact 1935187"
-			(at 252.73 99.06 0)
+			(at 252.73 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7296,7 +7310,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1080/1935187.pdf"
-			(at 252.73 99.06 0)
+			(at 252.73 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7307,7 +7321,7 @@
 			)
 		)
 		(property "Description" "TERM BLK 4POS SIDE ENTRY 5MM PCB"
-			(at 252.73 99.06 0)
+			(at 252.73 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7318,7 +7332,7 @@
 			)
 		)
 		(property "Height" "11.3"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7329,7 +7343,7 @@
 			)
 		)
 		(property "Spec" "1935187"
-			(at 252.73 106.68 0)
+			(at 252.73 108.585 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7339,7 +7353,7 @@
 			)
 		)
 		(property "Mfr Name" "Phoenix Contact"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,7 +7364,7 @@
 			)
 		)
 		(property "Mfr PN" "1935187"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7361,7 +7375,7 @@
 			)
 		)
 		(property "Mouser PN" "651-1935187"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7386,7 @@
 			)
 		)
 		(property "Digikey PN" "277-1579-ND"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7383,7 +7397,7 @@
 			)
 		)
 		(property "LCSC PN" "C3817931"
-			(at 252.73 106.68 0)
+			(at 252.73 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7958,83 +7972,6 @@
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/ddb97f9f-d738-41e7-8fe3-922a5534fadb"
 					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 78.74 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6cb902cc-3d9c-453e-89bd-add502abbd59")
-		(property "Reference" "#PWR04"
-			(at 78.74 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6b74481-0eab-4e8d-bd74-14bcf9404948")
-		)
-		(instances
-			(project "1033 Extension PCB for Audio Test"
-				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/ddb97f9f-d738-41e7-8fe3-922a5534fadb"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -9364,164 +9301,6 @@
 		)
 	)
 	(symbol
-		(lib_id "1033_Parts:[C] KEMET A767EB226M1VLAE050")
-		(at 78.74 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce798a59-6b7c-4a97-a194-c9c5150a072a")
-		(property "Reference" "C16"
-			(at 79.375 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "1033_Parts:[C] KEMET A767EB226M1VLAE050"
-			(at 78.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4071_A767"
-			(at 78.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP ALUM POLY 22UF 20% 35V SMD"
-			(at 78.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "6.0"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "22uF 35V"
-			(at 79.375 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Mfr Name" "KEMET"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr PN" "A767EB226M1VLAE050"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser PN" "80-A767EB226M1VLAE50"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey PN" "399-A767EB226M1VLAE050CT-ND"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" "C1852234"
-			(at 79.375 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3526c9ee-62e5-4c74-b4e3-17948dc569fd")
-		)
-		(pin "1"
-			(uuid "841d4fb7-3204-47d1-9664-84cc0d25b78a")
-		)
-		(instances
-			(project "1033 Extension PCB for Audio Test"
-				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/ddb97f9f-d738-41e7-8fe3-922a5534fadb"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "1033_Parts:[L] Murata Electronics 1274AS-H-100M=P3")
 		(at 195.58 121.92 0)
 		(unit 1)
@@ -9836,7 +9615,7 @@
 		)
 	)
 	(symbol
-		(lib_id "1033_Parts:[C] KEMET A767EB226M1VLAE050")
+		(lib_id "1033_Parts:[C] Panasonic Industry 35TQS47MEX")
 		(at 53.34 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -9857,7 +9636,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "47u"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9868,7 +9647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1033_Parts:[C] KEMET A767EB226M1VLAE050"
+		(property "Footprint" "1033_Parts:[C] Panasonic Industry 35TQS47MEX"
 			(at 53.34 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9879,7 +9658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_A4071_A767"
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/AAA8000/AAA8000C80.pdf"
 			(at 53.34 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9890,7 +9669,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM POLY 22UF 20% 35V SMD"
+		(property "Description" "CAP TANT POLY 47UF 35V 2917"
 			(at 53.34 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9901,7 +9680,7 @@
 				)
 			)
 		)
-		(property "Height" "6.0"
+		(property "Height" "1.5"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9912,7 +9691,7 @@
 				)
 			)
 		)
-		(property "Spec" "22uF 35V"
+		(property "Spec" "47uF 35V"
 			(at 53.975 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9923,7 +9702,7 @@
 				(justify left)
 			)
 		)
-		(property "Mfr Name" "KEMET"
+		(property "Mfr Name" "Panasonic Industry"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9934,7 +9713,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "A767EB226M1VLAE050"
+		(property "Mfr PN" "35TQS47MEX"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9945,7 +9724,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "80-A767EB226M1VLAE50"
+		(property "Mouser PN" "667-35TQS47MEX"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9956,7 +9735,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "399-A767EB226M1VLAE050CT-ND"
+		(property "Digikey PN" "10-35TQS47MEXCT-ND"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9967,7 +9746,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C1852234"
+		(property "LCSC PN" "C36799600"
 			(at 53.975 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10539,83 +10318,6 @@
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/ddb97f9f-d738-41e7-8fe3-922a5534fadb"
 					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 66.04 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e859b876-bbd6-4038-8e79-0f6ee584c07c")
-		(property "Reference" "#PWR03"
-			(at 66.04 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 66.04 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 66.04 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8bdab49-2f54-40d2-8acc-172fcec5cc78")
-		)
-		(instances
-			(project "1033 Extension PCB for Audio Test"
-				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/ddb97f9f-d738-41e7-8fe3-922a5534fadb"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)

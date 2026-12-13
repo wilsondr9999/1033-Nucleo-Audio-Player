@@ -7418,7 +7418,7 @@
 				)
 			)
 		)
-		(property "Test Point Designator" ""
+		(property "Test Point Designator" "VBUS"
 			(at 254 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -8262,7 +8262,7 @@
 				)
 			)
 		)
-		(property "Test Point Designator" ""
+		(property "Test Point Designator" "20V"
 			(at 203.2 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -8716,7 +8716,7 @@
 				)
 			)
 		)
-		(property "Test Point Designator" ""
+		(property "Test Point Designator" "GND"
 			(at 203.2 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9559,7 +9559,7 @@
 				)
 			)
 		)
-		(property "Test Point Designator" ""
+		(property "Test Point Designator" "GND"
 			(at 254 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10006,7 +10006,7 @@
 				)
 			)
 		)
-		(property "Test Point Designator" ""
+		(property "Test Point Designator" "3V3"
 			(at 228.6 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -10299,7 +10299,7 @@
 				)
 			)
 		)
-		(property "Test Point Designator" ""
+		(property "Test Point Designator" "GND"
 			(at 228.6 27.94 0)
 			(hide yes)
 			(show_name no)
