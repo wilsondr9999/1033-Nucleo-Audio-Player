@@ -52,21 +52,21 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.0762,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
-          "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_clearance": 0.254,
+          "min_island_area": 9.99999999996,
+          "min_thickness": 0.1524,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.2032,
+          "thermal_relief_spoke_width": 0.1524
         }
       },
       "diff_pair_dimensions": [
@@ -76,7 +76,124 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|125200000|66505000|5cf6dbd8-6430-4e58-af35-05589133ad2e|66b5aed2-8f00-4c10-8cc0-fbad80995811",
+          ""
+        ],
+        [
+          "hole_clearance|125200000|66505000|c8d0b582-6654-4936-b7c4-1ba180008dfb|66b5aed2-8f00-4c10-8cc0-fbad80995811",
+          ""
+        ],
+        [
+          "hole_clearance|131300000|66505000|505ee216-b2fc-4fc2-aeb5-23c5f46015e9|6498a59a-58df-4486-9626-cdc9f6be14dc",
+          ""
+        ],
+        [
+          "hole_clearance|131300000|66505000|559f3f1d-c197-4d67-a751-27730546c34d|6498a59a-58df-4486-9626-cdc9f6be14dc",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|144000000|136617500|c8f1b6f2-6b6b-489f-842f-78e09819a898|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_over_copper|132691695|79782285|426f859b-d7bb-45a3-82c8-673919cd96a4|d5f239dc-036e-4f8d-b46e-675fc233c22a",
+          ""
+        ],
+        [
+          "silk_over_copper|140025000|62562500|24cb77da-cfc8-4e5d-b1e8-5651c963bf57|2d863459-ef5d-4ec3-bbd4-b787ff0f5fa1",
+          ""
+        ],
+        [
+          "silk_overlap|125437571|77344590|2e6377f2-2c9e-4aa9-af3f-8e6c49dbca7e|f9463892-d785-4109-8d43-e2d3deeba189",
+          ""
+        ],
+        [
+          "silk_overlap|125640000|76360000|14c2a347-e134-4c3a-98cd-0b6090176b46|2e6377f2-2c9e-4aa9-af3f-8e6c49dbca7e",
+          ""
+        ],
+        [
+          "silk_overlap|126149143|76582590|2e6377f2-2c9e-4aa9-af3f-8e6c49dbca7e|69aab26f-9800-4178-a6af-bb1c41275851",
+          ""
+        ],
+        [
+          "silk_overlap|129382590|70312428|2836df35-9465-47d5-86c9-9e8e4626e6c4|6f14722e-9f38-4463-912d-8b6abab6fc3a",
+          ""
+        ],
+        [
+          "silk_overlap|134139000|104808305|29c24c7e-cd07-4a74-b397-81a125447da8|dfbe947b-9577-4218-82fe-073d70e4e81c",
+          ""
+        ],
+        [
+          "silk_overlap|142764266|83985000|0f5b76f5-4e90-4266-970b-76b2e972feb5|76417986-26c2-4266-ab7c-ca9415b45b1a",
+          ""
+        ],
+        [
+          "silk_overlap|145082590|93111000|0ba47942-7f62-4430-b69a-865c212c555d|eac6ce7b-5bea-4edf-930b-46065559784b",
+          ""
+        ],
+        [
+          "silk_overlap|165750000|108325000|1c832ff8-81f1-4275-a52a-156eee5a723a|cd158971-2b80-48fc-968e-99f1179a0bbd",
+          ""
+        ],
+        [
+          "silk_overlap|170250000|108325000|1c48de1e-fef3-4a14-85e6-0f75556d0d0d|cd158971-2b80-48fc-968e-99f1179a0bbd",
+          ""
+        ],
+        [
+          "starved_thermal|125050000|66930000|39bc2096-6a93-4d3c-ada9-50ac2434a808|5cf6dbd8-6430-4e58-af35-05589133ad2e|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|125050000|66930000|39bc2096-6a93-4d3c-ada9-50ac2434a808|c8d0b582-6654-4936-b7c4-1ba180008dfb|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|131450000|66930000|39bc2096-6a93-4d3c-ada9-50ac2434a808|505ee216-b2fc-4fc2-aeb5-23c5f46015e9|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|131450000|66930000|39bc2096-6a93-4d3c-ada9-50ac2434a808|559f3f1d-c197-4d67-a751-27730546c34d|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|141562500|104750000|7c8f7d36-1b09-4dbd-97b0-513ee1282850|cb0970d8-15a2-415b-a6af-4d12d5e9116b|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|143250000|105937500|a04bcbfd-bc42-4f07-875c-0c76c5d95430|51cc9b87-f7d0-4f6d-aa9c-f47e3fdae977|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|144750000|105937500|e551c89f-8da8-44b9-bb8b-5495003049d6|b7fb6789-882e-4936-a2d1-9fccd624b0ed|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|146437500|104750000|1f88773f-9d95-490a-9471-40e92ebbfa06|e41666ed-8ec8-4208-91b8-fc66c1de4b3e|F.Cu",
+          ""
+        ],
+        [
+          "text_thickness|124250000|79500000|8caa34d6-1618-4991-bd47-86155a5140ce|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_thickness|159500000|88250000|2def14ad-d109-4818-8478-6abdae167b64|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_thickness|160250000|64000000|13a4d833-85bc-42ff-a62a-827a414d9c50|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_thickness|176250000|82250000|9aa3161e-d2b3-422f-907a-4665b54c5c64|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_thickness|181250000|115250000|f68120e6-9baa-41fa-8bfd-7369be51d9d7|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -547,38 +664,39 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.1524,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.3048,
-        "tuning_profile": "",
-        "via_diameter": 0.8128,
-        "via_drill": 0.4064
-      },
-      {
+        "clearance": 0.1905,
         "name": "Pwr_20V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgb(255, 153, 0)",
+        "track_width": 0.3048,
         "tuning_profile": "",
+        "via_diameter": 0.8128,
+        "via_drill": 0.4064,
         "wire_width": 12
       },
       {
+        "clearance": 0.1905,
         "name": "Pwr_3V3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgb(255, 0, 0)",
+        "track_width": 0.254,
         "tuning_profile": "",
+        "via_diameter": 0.6096,
+        "via_drill": 0.3048,
         "wire_width": 12
       },
       {
+        "clearance": 0.1905,
         "name": "Pwr_Gnd",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgb(0, 0, 0)",
+        "track_width": 0.3048,
         "tuning_profile": "",
+        "via_diameter": 0.8128,
+        "via_drill": 0.4064,
         "wire_width": 12
       }
     ],
@@ -599,6 +717,10 @@
       {
         "netclass": "Pwr_Gnd",
         "pattern": "*GND"
+      },
+      {
+        "netclass": "Pwr_20V",
+        "pattern": "*VBUS"
       }
     ]
   },

@@ -5286,6 +5286,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 114.3) (xy 234.95 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736de8ca-85cd-4df8-a54e-bffe1a82fe16")
+	)
+	(wire
+		(pts
 			(xy 107.95 139.7) (xy 107.95 153.67)
 		)
 		(stroke
@@ -5810,7 +5820,7 @@
 	)
 	(global_label "3V3"
 		(shape input)
-		(at 234.95 121.92 90)
+		(at 234.95 114.3 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5819,7 +5829,7 @@
 		)
 		(uuid "b401b654-df06-431a-8919-2f5115ec6ac6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 121.92 0)
+			(at 234.95 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
