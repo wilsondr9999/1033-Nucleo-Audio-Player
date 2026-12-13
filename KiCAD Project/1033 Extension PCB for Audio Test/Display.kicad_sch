@@ -1608,23 +1608,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "J2 pin numbering is reversed from the display's:\ndisplay pin N mates with J2 pin 9-N\n(LEDA = display 1 = J2 8 ... CS = display 8 = J2 1).\nMolex 52745 numbers circuit 1 on the left looking\ninto the slot; the ER-TFT0.96-4 FPC (contacts on the\ndisplay-face side, inserted face up) has pin 1 on the right."
+		(exclude_from_sim no)
+		(at 189.23 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d2518d6c-3fa1-46ec-85c8-7f839f8dede8")
+	)
 	(junction
-		(at 172.72 135.89)
+		(at 175.26 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1baf4bf7-9290-4c8a-9713-a4862f10491d")
+		(uuid "2426dafa-0b51-457a-9d94-57de48933cf3")
 	)
 	(junction
 		(at 114.3 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26ef4019-0548-4b7a-a0bc-870b4b52a94c")
-	)
-	(junction
-		(at 170.18 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ee1a5b6-4a92-42a1-9c95-1ff32e34b0eb")
 	)
 	(junction
 		(at 139.7 116.84)
@@ -1639,10 +1644,22 @@
 		(uuid "72a8032e-66d2-48c3-8235-80ed5ce4f418")
 	)
 	(junction
-		(at 139.7 135.89)
+		(at 139.7 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73f45bb8-9a97-472d-9e97-81a3022034f0")
+	)
+	(junction
+		(at 172.72 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "839e0bff-c74b-462a-93d1-33c1d9c1df82")
+	)
+	(junction
+		(at 170.18 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "964a69fe-4299-4cb6-a895-61cd7ec04b6d")
 	)
 	(wire
 		(pts
@@ -1653,6 +1670,16 @@
 			(type default)
 		)
 		(uuid "0d00afea-c24a-4fb1-aac7-aafbd0697d78")
+	)
+	(wire
+		(pts
+			(xy 167.64 95.25) (xy 167.64 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f208837-b461-4310-a988-53f21e665e84")
 	)
 	(wire
 		(pts
@@ -1696,16 +1723,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 135.89) (xy 175.26 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46f18bae-049f-4bcb-9392-01011e4350cd")
-	)
-	(wire
-		(pts
 			(xy 144.78 93.98) (xy 144.78 101.6)
 		)
 		(stroke
@@ -1736,13 +1753,13 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 135.89) (xy 175.26 125.73)
+			(xy 170.18 88.9) (xy 172.72 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "59b9e0ce-b4e5-4d91-8b45-37ad0ac904b8")
+		(uuid "5ed1bd28-3b56-42d6-8206-92ce98db2d62")
 	)
 	(wire
 		(pts
@@ -1766,17 +1783,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 135.89) (xy 172.72 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6deb81ce-d472-4b2d-bba8-87af224837ba")
-	)
-	(wire
-		(pts
-			(xy 144.78 104.14) (xy 144.78 135.89)
+			(xy 144.78 104.14) (xy 144.78 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1786,7 +1793,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 135.89) (xy 139.7 135.89)
+			(xy 144.78 134.62) (xy 139.7 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1796,13 +1803,13 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 135.89) (xy 170.18 125.73)
+			(xy 175.26 88.9) (xy 184.15 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "75f13e9a-4000-484a-83cf-395135cd7e49")
+		(uuid "79322541-d440-46f5-984f-fa3bcb929bf1")
 	)
 	(wire
 		(pts
@@ -1822,7 +1829,17 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9662c594-ce0a-4fcd-9a61-341a90440ff9")
+		(uuid "8f5d9e77-112b-4228-b9d7-af3e977dfc59")
+	)
+	(wire
+		(pts
+			(xy 172.72 88.9) (xy 175.26 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94064e40-5f8b-426f-9d3b-62da97dd083f")
 	)
 	(wire
 		(pts
@@ -1846,6 +1863,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 88.9) (xy 170.18 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af84f767-8143-4be6-93e1-3b7ae6bf4f10")
+	)
+	(wire
+		(pts
 			(xy 162.56 106.68) (xy 132.08 106.68)
 		)
 		(stroke
@@ -1863,26 +1890,6 @@
 			(type default)
 		)
 		(uuid "c496c0aa-6284-4526-825f-5f13071299e0")
-	)
-	(wire
-		(pts
-			(xy 167.64 135.89) (xy 172.72 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6104aef-841f-4b65-b9c9-3f28e70ebf88")
-	)
-	(wire
-		(pts
-			(xy 167.64 135.89) (xy 167.64 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c68e778e-782f-4908-afe1-f1b15fd841be")
 	)
 	(wire
 		(pts
@@ -1916,6 +1923,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 95.25) (xy 175.26 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5d5fb6-bf81-43a3-80f7-ab3f634e2707")
+	)
+	(wire
+		(pts
 			(xy 114.3 77.47) (xy 106.68 77.47)
 		)
 		(stroke
@@ -1926,6 +1943,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 88.9) (xy 170.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff53c40-667d-47b9-a0f7-102323eb4c23")
+	)
+	(wire
+		(pts
 			(xy 139.7 93.98) (xy 144.78 93.98)
 		)
 		(stroke
@@ -1933,6 +1960,26 @@
 			(type default)
 		)
 		(uuid "e15015bb-75b2-4f5b-920b-424b9e76d5d1")
+	)
+	(wire
+		(pts
+			(xy 172.72 88.9) (xy 172.72 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2ab6b20-7108-4ba2-b431-8734fd2a8db0")
+	)
+	(wire
+		(pts
+			(xy 184.15 88.9) (xy 184.15 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd510c58-3673-4873-a94b-4cf04140d11d")
 	)
 	(global_label "3V3"
 		(shape input)
@@ -2024,7 +2071,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 135.89 0)
+		(at 184.15 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2033,8 +2080,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c9f5a53-d229-461b-b57c-e5c3707fb615")
-		(property "Reference" "#PWR02"
-			(at 170.18 142.24 0)
+		(property "Reference" "#PWR040"
+			(at 184.15 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2045,7 +2092,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 139.7 0)
+			(at 184.15 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2055,7 +2102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 135.89 0)
+			(at 184.15 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2066,7 +2113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 135.89 0)
+			(at 184.15 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2077,7 +2124,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 135.89 0)
+			(at 184.15 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2093,7 +2140,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/eda5812a-00e3-4a9a-b3f2-690f950d7372"
-					(reference "#PWR02")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -2424,7 +2471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70328b9f-5896-4b20-b922-5d3eb7a9ff6d")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR041"
 			(at 139.7 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -2484,7 +2531,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/eda5812a-00e3-4a9a-b3f2-690f950d7372"
-					(reference "#PWR03")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -2493,6 +2540,7 @@
 	(symbol
 		(lib_id "1033_Parts:[J] Molex 0527450897")
 		(at 170.18 110.49 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2502,7 +2550,7 @@
 		(dnp no)
 		(uuid "755ea4a1-76a8-4dfa-b13d-1d9ebbdc333a")
 		(property "Reference" "J2"
-			(at 170.18 95.25 0)
+			(at 170.18 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2512,7 +2560,7 @@
 			)
 		)
 		(property "Value" "0527450897"
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2556,7 +2604,7 @@
 			)
 		)
 		(property "Height" "2.2"
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2567,7 +2615,7 @@
 			)
 		)
 		(property "Spec" "0527450897"
-			(at 170.18 97.79 0)
+			(at 170.18 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2577,7 +2625,7 @@
 			)
 		)
 		(property "Mfr Name" "Molex"
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2636,7 @@
 			)
 		)
 		(property "Mfr PN" "0527450897"
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2647,7 @@
 			)
 		)
 		(property "Mouser PN" ""
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2610,7 +2658,7 @@
 			)
 		)
 		(property "Digikey PN" "WM3772CT-ND"
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2669,7 @@
 			)
 		)
 		(property "LCSC PN" "C277391"
-			(at 170.18 125.73 0)
+			(at 170.18 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

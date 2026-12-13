@@ -5874,7 +5874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03d2d6dd-d568-445c-8615-6dc0d75bcd7b")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR031"
 			(at 161.29 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -5934,7 +5934,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR09")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -6280,7 +6280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "325a6750-83fc-49e6-b738-218416ceacf9")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR029"
 			(at 138.43 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6340,7 +6340,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR07")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6357,7 +6357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "333947e9-e7a5-4171-b503-7afaed7e0952")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR034"
 			(at 82.55 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6417,7 +6417,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR012")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6749,7 +6749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "568f0c99-55a7-4140-818f-cc4ba0af1f5f")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR030"
 			(at 156.21 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6809,7 +6809,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR08")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7381,7 +7381,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "686d157e-f667-480d-b387-bad2b7a94da8")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR035"
 			(at 72.39 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7441,7 +7441,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR013")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -8386,7 +8386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4bc89ef-0792-4616-99be-1823a81f3cb7")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR032"
 			(at 213.36 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8446,7 +8446,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR010")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -8822,7 +8822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1bf425e-49ed-44fd-a10f-30d614c89df3")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR026"
 			(at 95.25 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8882,7 +8882,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR03")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8899,7 +8899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7c65f6c-9daf-43f6-9d18-7ad7b833f139")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR033"
 			(at 200.66 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8959,7 +8959,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR011")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -8976,7 +8976,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be2a4269-f4e3-4198-890e-4316d138a937")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR028"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9036,7 +9036,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR06")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -9369,7 +9369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d81f5abf-09a8-4e4d-bff6-5229033e9097")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR024"
 			(at 44.45 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9429,7 +9429,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR01")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -9446,7 +9446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbef60cf-5d19-4070-a935-7e45cdcc232a")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR025"
 			(at 36.83 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9506,7 +9506,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR02")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -9835,7 +9835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecc603fb-89bd-46b6-b744-d5c569341b2b")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR027"
 			(at 107.95 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9895,7 +9895,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR04")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9912,7 +9912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f207318f-2dbd-44b3-9389-a3ea23e6138d")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR036"
 			(at 224.79 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9972,7 +9972,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/1759cc07-0eb3-4c8d-88e1-2b058a89d668"
-					(reference "#PWR014")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)

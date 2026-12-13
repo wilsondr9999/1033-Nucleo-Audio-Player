@@ -2494,7 +2494,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7392fe01-bf4f-407e-a4de-20c3a26505b1")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR038"
 			(at 134.62 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2554,7 +2554,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/b80beb90-cae9-4902-be63-0f0b8e3561f9"
-					(reference "#PWR02")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -2727,7 +2727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d12d2ad-3c8e-401b-ac42-dc778d68d0a6")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR039"
 			(at 167.64 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2787,7 +2787,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/b80beb90-cae9-4902-be63-0f0b8e3561f9"
-					(reference "#PWR04")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -2960,7 +2960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "def19eb1-a5dd-4eb9-8866-e36dbb69d2d2")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR037"
 			(at 119.38 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3020,7 +3020,7 @@
 		(instances
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/b80beb90-cae9-4902-be63-0f0b8e3561f9"
-					(reference "#PWR01")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
