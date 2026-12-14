@@ -1,7 +1,11 @@
 /**
  * @file    app.c
- * @brief   Application main loop: extension power, display, USB PD start-up, debug log on
- *          LPUART1 (ST-LINK virtual COM port, 115200 8N1).
+ * @brief   Application main loop: extension power, display, USB PD start-up, SD card,
+ *          WAV playback and buttons. Debug log on LPUART1 (ST-LINK virtual COM port,
+ *          115200 8N1).
+ *
+ * Playback runs only while the extension 3V3 is up, the USB PD contract is 20 V / 2.5 A
+ * and the SD card holds audio files; TAS_PDN stays low otherwise.
  */
 #include "app.h"
 #include <stdbool.h>
@@ -9,26 +13,20 @@
 #include "main.h"
 #include "ext_power.h"
 #include "media.h"
+#include "player.h"
 #include "st7735.h"
 #include "ui.h"
 #include "usbpd.h"
 
-/* 1: after a good supply check and with audio files on the SD card, show the playback
-   screen with the first file's name and a dummy 3-minute track counting up, to check the
-   display before the audio code exists. Set to 0 once playback is in place. */
-#ifndef APP_DISPLAY_DEMO
-#define APP_DISPLAY_DEMO 1
-#endif
-
-#define DEMO_START_DELAY_MS 2000u
-#define DEMO_TRACK_S        180u
+#define BUTTON_LOCKOUT_MS 250u   /* ignore further presses this long (RC debounce is on the board) */
 
 extern UART_HandleTypeDef hlpuart1;
 
 static usbpd_result_t s_last_result;
-static uint32_t       s_result_tick;
-static bool           s_demo_running;
-static uint32_t       s_demo_shown_s;
+static volatile bool  s_btn_play;
+static volatile bool  s_btn_next;
+static volatile bool  s_amp_fault;
+static uint32_t       s_btn_tick;
 
 /* printf goes to LPUART1 through syscalls.c _write() */
 int __io_putchar(int ch)
@@ -40,54 +38,64 @@ int __io_putchar(int ch)
 
 void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 {
+  if (!ext_power_is_on() && GPIO_Pin != PWR_Sense_Pin)
+  {
+    return;   /* inputs from an unpowered extension board mean nothing */
+  }
   switch (GPIO_Pin)
   {
-    case PWR_Sense_Pin:
-      ext_power_on_edge();
-      break;
-    case SD_CardDet_Pin:
-      media_on_card_detect();
-      break;
-    case PD_Alert_Pin:
-      if (ext_power_is_on())
-      {
-        usbpd_on_alert();
-      }
-      break;
+    case PWR_Sense_Pin:  ext_power_on_edge();    break;
+    case SD_CardDet_Pin: media_on_card_detect(); break;
+    case PD_Alert_Pin:   usbpd_on_alert();       break;
+    case BTN_Play_Pin:   s_btn_play = true;      break;
+    case BTN_Next_Pin:   s_btn_next = true;      break;
+    case Aud_FAULT_Pin:  s_amp_fault = true;     break;
     default:
-      /* Buttons, encoder switch and amplifier fault: handled in later steps */
+      /* ENC_SW (PB5): volume/brightness control comes with the encoder step */
       break;
   }
 }
 
-static void demo_poll(uint32_t now)
+static bool playback_allowed(void)
 {
-#if APP_DISPLAY_DEMO
-  if (s_last_result != USBPD_RESULT_OK_20V || !lcd_ready() ||
-      media_state() != MEDIA_READY || media_track_count() == 0u)
+  return ext_power_is_on() && s_last_result == USBPD_RESULT_OK_20V &&
+         media_state() == MEDIA_READY && media_track_count() > 0u;
+}
+
+static void show_status(void)
+{
+  ui_show_supply(s_last_result, usbpd_contract());
+  if (s_last_result == USBPD_RESULT_OK_20V)
+  {
+    ui_sd_status(media_state(), media_track_count());
+  }
+}
+
+static void buttons_poll(uint32_t now)
+{
+  if (!s_btn_play && !s_btn_next)
   {
     return;
   }
-  const uint32_t since = now - s_result_tick;
-  if (since < DEMO_START_DELAY_MS)
+  const bool play = s_btn_play, next = s_btn_next;
+  s_btn_play = s_btn_next = false;
+  if (now - s_btn_tick < BUTTON_LOCKOUT_MS)
   {
     return;
   }
-  const uint32_t t = ((since - DEMO_START_DELAY_MS) / 1000u) % (DEMO_TRACK_S + 1u);
-  if (!s_demo_running)
+  s_btn_tick = now;
+  if (!playback_allowed())
   {
-    s_demo_running = true;
-    s_demo_shown_s = t;
-    ui_now_playing(media_first_track(), t, DEMO_TRACK_S);
+    return;
   }
-  else if (t != s_demo_shown_s)
+  if (play)
   {
-    s_demo_shown_s = t;
-    ui_progress(t, DEMO_TRACK_S);
+    player_toggle_pause();
   }
-#else
-  (void)now;
-#endif
+  else if (next)
+  {
+    player_next();
+  }
 }
 
 void app_init(void)
@@ -110,9 +118,11 @@ void app_poll(void)
       break;
     case EXT_EVT_OFF:
       printf("[pwr] extension 3V3 off: all extension signals idle\r\n");
+      player_power_lost();
       lcd_off();
       usbpd_stop();
       media_power_off();
+      s_btn_play = s_btn_next = s_amp_fault = false;
       break;
     default:
       break;
@@ -122,38 +132,42 @@ void app_poll(void)
   media_poll();
 
   const uint32_t now = HAL_GetTick();
-  usbpd_result_t r = usbpd_result();
-  if (r != s_last_result)
+  const usbpd_result_t r = usbpd_result();
+  const bool media_change = media_changed();
+  if (r != s_last_result || media_change)
   {
+    const bool was_allowed = (player_state() == PLAYER_PLAYING || player_state() == PLAYER_PAUSED);
     s_last_result = r;
-    s_result_tick = now;
-    s_demo_running = false;
-    if (r != USBPD_RESULT_NONE)
+    if (!playback_allowed())
     {
-      ui_show_supply(r, usbpd_contract());
-      if (r == USBPD_RESULT_OK_20V)
+      if (was_allowed)
       {
-        ui_sd_status(media_state(), media_track_count());
+        if (ext_power_is_on() && media_state() != MEDIA_READY)
+        {
+          player_card_removed();  /* no file to close; amplifier shut down properly */
+        }
+        else
+        {
+          player_stop();
+        }
+      }
+      if (r != USBPD_RESULT_NONE)
+      {
+        show_status();
       }
     }
-    /* TAS_PDN stays low until the amplifier set-up step; it will be released only
-       when r == USBPD_RESULT_OK_20V. */
+    else if (!was_allowed)
+    {
+      show_status();
+      player_start();
+    }
   }
 
-  if (media_changed())
+  if (s_amp_fault)
   {
-    if (s_last_result == USBPD_RESULT_OK_20V)
-    {
-      if (s_demo_running)
-      {
-        /* back to the supply screen; the demo restarts if files are still there */
-        s_demo_running = false;
-        s_result_tick = now;
-        ui_show_supply(s_last_result, usbpd_contract());
-      }
-      ui_sd_status(media_state(), media_track_count());
-    }
+    s_amp_fault = false;
+    player_on_fault();
   }
-
-  demo_poll(now);
+  buttons_poll(now);
+  player_poll();
 }

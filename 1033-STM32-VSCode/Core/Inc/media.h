@@ -24,5 +24,8 @@ media_state_t media_state(void);
 bool          media_changed(void);     /* true once after each state change */
 uint32_t      media_track_count(void); /* .wav and .mp3 files in the root folder */
 const char   *media_first_track(void); /* name of the first one, or "" */
+/* Name of audio file number 'index' (0-based, in directory order) in the root folder,
+   as a path FatFs can open. False if there is no such file. */
+bool          media_track_path(uint32_t index, char *path, uint32_t size);
 
 #endif /* MEDIA_H */
