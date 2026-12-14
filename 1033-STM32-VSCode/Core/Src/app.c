@@ -8,13 +8,14 @@
 #include <stdio.h>
 #include "main.h"
 #include "ext_power.h"
+#include "media.h"
 #include "st7735.h"
 #include "ui.h"
 #include "usbpd.h"
 
-/* 1: after a good supply check, show the playback screen with a dummy title and a
-   3-minute track counting up, to check the display before the SD card and audio code
-   exist. Set to 0 once playback is in place. */
+/* 1: after a good supply check and with audio files on the SD card, show the playback
+   screen with the first file's name and a dummy 3-minute track counting up, to check the
+   display before the audio code exists. Set to 0 once playback is in place. */
 #ifndef APP_DISPLAY_DEMO
 #define APP_DISPLAY_DEMO 1
 #endif
@@ -44,6 +45,9 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
     case PWR_Sense_Pin:
       ext_power_on_edge();
       break;
+    case SD_CardDet_Pin:
+      media_on_card_detect();
+      break;
     case PD_Alert_Pin:
       if (ext_power_is_on())
       {
@@ -51,7 +55,7 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
       }
       break;
     default:
-      /* Buttons, encoder switch, card detect and amplifier fault: handled in later steps */
+      /* Buttons, encoder switch and amplifier fault: handled in later steps */
       break;
   }
 }
@@ -59,7 +63,8 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 static void demo_poll(uint32_t now)
 {
 #if APP_DISPLAY_DEMO
-  if (s_last_result != USBPD_RESULT_OK_20V || !lcd_ready())
+  if (s_last_result != USBPD_RESULT_OK_20V || !lcd_ready() ||
+      media_state() != MEDIA_READY || media_track_count() == 0u)
   {
     return;
   }
@@ -73,7 +78,7 @@ static void demo_poll(uint32_t now)
   {
     s_demo_running = true;
     s_demo_shown_s = t;
-    ui_now_playing("Display test - a long file name that wraps onto two lines.mp3", t, DEMO_TRACK_S);
+    ui_now_playing(media_first_track(), t, DEMO_TRACK_S);
   }
   else if (t != s_demo_shown_s)
   {
@@ -101,17 +106,20 @@ void app_poll(void)
       ui_power_up();
       printf("[lcd] %s\r\n", lcd_ready() ? "display ready" : "display init failed (3V3 lost)");
       usbpd_start();
+      media_power_on();
       break;
     case EXT_EVT_OFF:
       printf("[pwr] extension 3V3 off: all extension signals idle\r\n");
       lcd_off();
       usbpd_stop();
+      media_power_off();
       break;
     default:
       break;
   }
 
   usbpd_poll();
+  media_poll();
 
   const uint32_t now = HAL_GetTick();
   usbpd_result_t r = usbpd_result();
@@ -123,9 +131,28 @@ void app_poll(void)
     if (r != USBPD_RESULT_NONE)
     {
       ui_show_supply(r, usbpd_contract());
+      if (r == USBPD_RESULT_OK_20V)
+      {
+        ui_sd_status(media_state(), media_track_count());
+      }
     }
     /* TAS_PDN stays low until the amplifier set-up step; it will be released only
        when r == USBPD_RESULT_OK_20V. */
+  }
+
+  if (media_changed())
+  {
+    if (s_last_result == USBPD_RESULT_OK_20V)
+    {
+      if (s_demo_running)
+      {
+        /* back to the supply screen; the demo restarts if files are still there */
+        s_demo_running = false;
+        s_result_tick = now;
+        ui_show_supply(s_last_result, usbpd_contract());
+      }
+      ui_sd_status(media_state(), media_track_count());
+    }
   }
 
   demo_poll(now);

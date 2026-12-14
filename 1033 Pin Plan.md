@@ -107,6 +107,19 @@ No series resistors on the Morpho signal lines (decided 2026-12-12, after checki
 - Every display transfer checks EXT_3V3_SENSE first and stops if the 3V3 is gone.
 - Backlight capped at 80 % duty (`LCD_BL_MAX_PCT`), start-up brightness 50 %.
 
+## SD card (firmware)
+- Driver `Core/Src/sd_spi.c` (SPI mode per the SD Physical Layer Simplified Specification): 80 clocks with
+  CS high, CMD0, CMD8 (2.7–3.6 V, pattern 0xAA), ACMD41 with HCS (1 s limit), CMD58 for SDHC/SDXC block
+  addressing, CMD16 for standard-capacity cards, CMD9 for the capacity. Single and multi-block read and
+  write (CMD17/18, CMD24/25). Start-up at 332 kHz, then 21.25 MHz. Transfers are blocking for now (SPI3 DMA
+  channels are configured in CubeMX for later).
+- FatFs glue in the USER CODE sections of `FATFS/Target/user_diskio.c`. FatFs R0.12c with exFAT and long
+  file names (code page 850).
+- `Core/Src/media.c`: card detect on PC7 (high = inserted) with 200 ms debounce, mount on insertion,
+  unmount on removal or when the extension 3V3 goes, and a scan of the root folder for `.wav` and `.mp3`
+  files (hidden and system files skipped). The list goes to the serial port; the Power OK screen shows the
+  number of audio files, or "Insert SD card".
+
 ## Clock notes
 - SYSCLK 170 MHz: HSE 24 MHz, PLLM /6, PLLN ×85, PLLR /2. AHB 170 MHz, APB2 170 MHz.
 - **APB1 /2 = 85 MHz**, so SPI3 can reach the SD card's ≤400 kHz start-up clock (85 MHz /256 = 332 kHz).

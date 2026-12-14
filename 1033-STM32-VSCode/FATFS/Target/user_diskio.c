@@ -35,6 +35,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include <string.h>
 #include "ff_gen_drv.h"
+#include "sd_spi.h"
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
@@ -81,7 +82,12 @@ DSTATUS USER_initialize (
 )
 {
   /* USER CODE BEGIN INIT */
-    Stat = STA_NOINIT;
+    (void)pdrv;
+    Stat = (sd_init() == SD_OK) ? 0 : STA_NOINIT;
+    if (!sd_card_present())
+    {
+      Stat |= STA_NODISK;
+    }
     return Stat;
   /* USER CODE END INIT */
 }
@@ -96,7 +102,15 @@ DSTATUS USER_status (
 )
 {
   /* USER CODE BEGIN STATUS */
-    Stat = STA_NOINIT;
+    (void)pdrv;
+    if (!sd_card_present())
+    {
+      Stat = STA_NOINIT | STA_NODISK;
+    }
+    else if (!sd_is_ready())
+    {
+      Stat = STA_NOINIT;
+    }
     return Stat;
   /* USER CODE END STATUS */
 }
@@ -117,7 +131,12 @@ DRESULT USER_read (
 )
 {
   /* USER CODE BEGIN READ */
-    return RES_OK;
+    (void)pdrv;
+    if (Stat & STA_NOINIT)
+    {
+      return RES_NOTRDY;
+    }
+    return (sd_read(buff, sector, count) == SD_OK) ? RES_OK : RES_ERROR;
   /* USER CODE END READ */
 }
 
@@ -138,8 +157,12 @@ DRESULT USER_write (
 )
 {
   /* USER CODE BEGIN WRITE */
-  /* USER CODE HERE */
-    return RES_OK;
+    (void)pdrv;
+    if (Stat & STA_NOINIT)
+    {
+      return RES_NOTRDY;
+    }
+    return (sd_write(buff, sector, count) == SD_OK) ? RES_OK : RES_ERROR;
   /* USER CODE END WRITE */
 }
 #endif /* _USE_WRITE == 1 */
@@ -159,8 +182,27 @@ DRESULT USER_ioctl (
 )
 {
   /* USER CODE BEGIN IOCTL */
-    DRESULT res = RES_ERROR;
-    return res;
+    (void)pdrv;
+    if (Stat & STA_NOINIT)
+    {
+      return RES_NOTRDY;
+    }
+    switch (cmd)
+    {
+      case CTRL_SYNC:
+        return (sd_sync() == SD_OK) ? RES_OK : RES_ERROR;
+      case GET_SECTOR_COUNT:
+        *(DWORD *)buff = sd_sector_count();
+        return RES_OK;
+      case GET_SECTOR_SIZE:
+        *(WORD *)buff = 512;
+        return RES_OK;
+      case GET_BLOCK_SIZE:
+        *(DWORD *)buff = 1;   /* erase block size unknown (only f_mkfs uses it) */
+        return RES_OK;
+      default:
+        return RES_PARERR;
+    }
   /* USER CODE END IOCTL */
 }
 #endif /* _USE_IOCTL == 1 */
