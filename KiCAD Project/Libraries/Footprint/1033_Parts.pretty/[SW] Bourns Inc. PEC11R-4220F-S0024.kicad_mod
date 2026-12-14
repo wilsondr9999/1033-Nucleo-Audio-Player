@@ -1,4 +1,4 @@
-(footprint "[SW] Bourns Inc. PEC11R-4220K-S0024"
+(footprint "[SW] Bourns Inc. PEC11R-4220F-S0024"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at -3.075 -9.385 0)
 		(layer "F.SilkS")
-		(uuid "6e535ce8-ec32-459b-bc5e-bbd5829b4b38")
+		(uuid "a2a32379-62b2-44a9-b680-acd20e33246a")
 		(effects
 			(font
 				(size 1 1)
@@ -15,10 +15,10 @@
 			)
 		)
 	)
-	(property "Value" "PEC11R-4220K-S0024"
+	(property "Value" "PEC11R-4220F-S0024"
 		(at 8.355 9.365 0)
 		(layer "F.Fab")
-		(uuid "23b9cf5a-2a60-44ee-a0fe-be7562598e1c")
+		(uuid "9401ff4f-6fe0-4006-ac77-e4de5097d877")
 		(effects
 			(font
 				(size 1 1)
@@ -30,18 +30,18 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "11e78e06-d3fd-43d2-ab0b-bd0e7b9e4771")
+		(uuid "70548c3e-157b-4eb1-9830-d115a2beb3bb")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(property "Description" "ENCODER INCREM QUAD VERT PC PIN"
+	(property "Description" "ENCODER MECH QUAD VERT PC PIN"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fafb453f-c9e7-4a32-be82-9302d5e3df5e")
+		(uuid "02d0948d-1ba0-4cb0-b236-9f682c6a2c0b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "50e878cd-a1ed-418b-b370-635e58a0a1ec")
+		(uuid "429a0649-e07f-429b-b21c-fc74bac40d9b")
 	)
 	(fp_line
 		(start -6.25 -3.4)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3fd07abd-b9a9-459c-8571-77f716151a93")
+		(uuid "1d669e85-abcd-43af-b421-fbfedc4ebe68")
 	)
 	(fp_line
 		(start -6.25 3.4)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a4333578-db01-4b91-a4d8-c0e87dd19fe4")
+		(uuid "2ec4f530-afd2-4329-83fa-cc6ae10a48c4")
 	)
 	(fp_line
 		(start -6.25 6.7)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "35437e8e-b8f7-4e89-af82-dd48286be56a")
+		(uuid "cca7b18e-b502-428b-9e63-b8ce9406cc41")
 	)
 	(fp_line
 		(start 3.7 -6.7)
@@ -98,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "af0d7ac7-f990-428e-bc59-e040afdd7579")
+		(uuid "bdb8842f-a068-4e33-80e8-af28236d154c")
 	)
 	(fp_line
 		(start 3.7 6.7)
@@ -108,7 +108,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "13af545e-2f2e-4986-9eb0-d8a7cdf68858")
+		(uuid "edf3b853-e7cb-4c90-8f93-45dcea6464da")
 	)
 	(fp_line
 		(start 6.25 -6.7)
@@ -118,7 +118,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "faa89840-afd4-451a-92f7-4da56539c77b")
+		(uuid "31019986-abd4-4851-81b9-5f1c8f203408")
 	)
 	(fp_line
 		(start 6.25 6.7)
@@ -128,7 +128,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3c0b2b62-7ee5-4370-b38f-66080775f2cc")
+		(uuid "b70abe6d-8168-40ba-9346-31c93c39aee3")
 	)
 	(fp_circle
 		(center -2.5 -8.35)
@@ -139,7 +139,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "5b94343e-769c-4825-95de-816596540ddd")
+		(uuid "f3961aa3-1471-4fa1-8ab8-be4765509262")
 	)
 	(fp_rect
 		(start -7.7 -8.35)
@@ -150,7 +150,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "069ea7a3-8368-4392-ad83-673d1baa3adf")
+		(uuid "da50587a-27d0-4dac-9734-9901686dd39b")
 	)
 	(fp_line
 		(start -6.25 -6.7)
@@ -160,7 +160,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "f749a113-5e33-47dc-bd01-e3af5e9793a3")
+		(uuid "0dd63eb2-3c0a-4daa-a38b-269aed069257")
 	)
 	(fp_line
 		(start -6.25 6.7)
@@ -170,7 +170,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "4bbe08db-401f-46ef-93df-51c38ebe68ba")
+		(uuid "26c2d47e-2d9d-40f8-a789-2fcb3630ceb5")
 	)
 	(fp_line
 		(start 6.25 -6.7)
@@ -180,7 +180,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "b2a36cdf-ce21-43aa-b116-4dd6c6763d3d")
+		(uuid "ccb29a8d-92c3-439a-b121-cb6aac85a7da")
 	)
 	(fp_line
 		(start 6.25 6.7)
@@ -190,7 +190,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "b86d7fdc-ed02-4eee-b82e-89a151f7f34f")
+		(uuid "433b71ab-35ad-4a82-8a8e-0dfa9bebaf1e")
 	)
 	(fp_circle
 		(center -2.5 -8.35)
@@ -201,7 +201,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "114e7899-2cef-4392-b3be-530b25e416c5")
+		(uuid "87e49123-5d26-483e-9119-df6e5a2f01cd")
 	)
 	(pad "A" thru_hole circle
 		(at -2.5 7.5)
@@ -209,7 +209,7 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "69fb9879-84af-4826-ac21-db40e68fab83")
+		(uuid "32f795b2-8b6d-4e42-ad7d-84fb53107b4a")
 	)
 	(pad "B" thru_hole circle
 		(at 2.5 7.5)
@@ -217,7 +217,7 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "73b639b9-d656-4e51-b5cc-1c0124ee8c51")
+		(uuid "9fc3d963-b447-46c8-b0c9-9f4aa3c8ec32")
 	)
 	(pad "C" thru_hole circle
 		(at 0 7.5)
@@ -225,7 +225,7 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "63066182-bfeb-406d-94d7-700ea686c8c1")
+		(uuid "244363cc-96ed-4ad8-a5a4-1b2340b023cb")
 	)
 	(pad "MP" thru_hole oval
 		(at -5.7 0)
@@ -233,7 +233,7 @@
 		(drill oval 2 2.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "07d767df-38d5-4c24-a8ed-cf75174cc6e5")
+		(uuid "5893cd8d-49f5-4328-a7fa-125908206011")
 	)
 	(pad "MP" thru_hole oval
 		(at 5.7 0)
@@ -241,7 +241,7 @@
 		(drill oval 2 2.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "61e2e911-8908-47e7-a433-9d7018632797")
+		(uuid "60a487dd-b592-45e8-be81-505cda10576d")
 	)
 	(pad "S1" thru_hole rect
 		(at -2.5 -7)
@@ -249,7 +249,7 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8ce9910c-2d7d-405f-bf8a-faf6bac74d02")
+		(uuid "09157e60-4acd-4b19-bef0-fd06171827a7")
 	)
 	(pad "S2" thru_hole circle
 		(at 2.5 -7)
@@ -257,18 +257,29 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "69e71a23-1534-4001-9f92-169609335214")
+		(uuid "f0b5cc26-d5de-4250-9b74-a6d39f7a0aca")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../Libraries/3D/Bourns Inc. PEC11R-4220K-S0024.step"
+	(model "${KIPRJMOD}/../Libraries/3D/Bourns Inc. PEC11R-4220F-S0024.stp"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0 0 5.5)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -0)
+			(xyz -90 0 180)
+		)
+	)
+	(model "${KIPRJMOD}/../Libraries/3D/Same Sky SAK-007.step"
+		(offset
+			(xyz 0 -9 21)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -180)
 		)
 	)
 )

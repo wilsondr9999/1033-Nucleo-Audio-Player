@@ -10373,7 +10373,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "[SW] Bourns Inc. PEC11R-4220K-S0024"
+	(symbol "[SW] Bourns Inc. PEC11R-4220F-S0024"
 		(pin_names
 			(offset 0.254)
 			(hide yes)
@@ -10393,7 +10393,7 @@
 				)
 			)
 		)
-		(property "Value" "PEC11R-4220K-S0024"
+		(property "Value" "PEC11R-4220F-S0024"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10404,7 +10404,7 @@
 				)
 			)
 		)
-		(property "Footprint" "1033_Parts:[SW] Bourns Inc. PEC11R-4220K-S0024"
+		(property "Footprint" "1033_Parts:[SW] Bourns Inc. PEC11R-4220F-S0024"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10426,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Description" "ENCODER INCREM QUAD VERT PC PIN"
+		(property "Description" "ENCODER MECH QUAD VERT PC PIN"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10448,7 +10448,7 @@
 				)
 			)
 		)
-		(property "Spec" "PEC11R-4220K-S0024"
+		(property "Spec" "PEC11R-4220F-S0024"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10469,7 +10469,7 @@
 				)
 			)
 		)
-		(property "Mfr PN" "PEC11R-4220K-S0024"
+		(property "Mfr PN" "PEC11R-4220F-S0024"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10480,7 +10480,7 @@
 				)
 			)
 		)
-		(property "Mouser PN" "652-PEC11R-4220K-S24"
+		(property "Mouser PN" "652-PEC11R-4220F-S24"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,7 +10491,7 @@
 				)
 			)
 		)
-		(property "Digikey PN" "PEC11R-4220K-S0024-ND"
+		(property "Digikey PN" "PEC11R-4220F-S0024-ND"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10502,7 +10502,7 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C462143"
+		(property "LCSC PN" "C143797"
 			(at 0 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10513,7 +10513,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "PEC11R-4220K-S0024"
+		(property "ki_keywords" "PEC11R-4220F-S0024"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10524,7 +10524,7 @@
 				)
 			)
 		)
-		(symbol "[SW] Bourns Inc. PEC11R-4220K-S0024_0_1"
+		(symbol "[SW] Bourns Inc. PEC11R-4220F-S0024_0_1"
 			(rectangle
 				(start -5.08 5.08)
 				(end 5.08 -5.08)
@@ -10749,7 +10749,7 @@
 				)
 			)
 		)
-		(symbol "[SW] Bourns Inc. PEC11R-4220K-S0024_1_1"
+		(symbol "[SW] Bourns Inc. PEC11R-4220F-S0024_1_1"
 			(pin passive line
 				(at -7.62 2.54 0)
 				(length 2.54)

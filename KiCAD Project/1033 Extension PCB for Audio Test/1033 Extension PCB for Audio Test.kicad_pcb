@@ -124,7 +124,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 120 140)
 		(grid_origin 120 140)
 		(pcbplotparams
@@ -13174,34 +13173,30 @@
 			)
 		)
 	)
-	(footprint "1033_Parts:[SW] Bourns Inc. PEC11R-4220K-S0024"
+	(footprint "1033_Parts:[SW] Bourns Inc. PEC11R-4220F-S0024"
 		(layer "F.Cu")
 		(uuid "4c5a274b-495c-46bd-93a2-fc1ed7fc220c")
 		(at 174.25 127 -90)
 		(descr "Bourns PEC11R-4xxxx-Sxxxx 12 mm rotary encoder with push switch, vertical. SnapEDA footprint (matches PEC11R datasheet land pattern, plated mounting-tab slots 2.0x2.8 mm), pads renamed to S1/S2/MP for Device:RotaryEncoder_Switch_MP, courtyard 0.5 mm.")
 		(property "Reference" "SW3"
 			(at 8.5 7.5 0)
-			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "45b3fac8-ec07-48ed-b270-c8cd4fcc930d")
 			(effects
 				(font
 					(size 0.762 0.762)
-					(line_spacing 0)
 					(thickness 0.1524)
 				)
 			)
 		)
-		(property "Value" "PEC11R-4220K-S0024"
-			(at 8.355 9.365 270)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
+		(property "Value" "PEC11R-4220F-S0024"
+			(at 8.355 9.365 90)
+			(layer "F.Fab")
 			(uuid "9b8a463a-70e2-496f-824d-d30fc81828bc")
 			(effects
 				(font
 					(size 1 1)
-					(line_spacing 0)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13216,7 +13211,7 @@
 				)
 			)
 		)
-		(property "Description" "ENCODER INCREM QUAD VERT PC PIN"
+		(property "Description" "ENCODER MECH QUAD VERT PC PIN"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13232,7 +13227,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1895d3f9-8717-47d5-b8ee-f15d2a699e56")
+			(uuid "6da73a11-b3ec-4581-8ea9-6a3b087c7051")
 			(effects
 				(font
 					(size 1 1)
@@ -13240,12 +13235,12 @@
 				)
 			)
 		)
-		(property "Spec" "PEC11R-4220K-S0024"
+		(property "Spec" "PEC11R-4220F-S0024"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1e5b6e38-3b15-4c51-ba76-cba15d694648")
+			(uuid "24f6a7d1-a00c-4858-ae1b-f5c844223d9f")
 			(effects
 				(font
 					(size 1 1)
@@ -13258,7 +13253,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0dad1645-6cb8-45e4-89c2-74fb20136286")
+			(uuid "3344cbed-fe29-43e3-ac1d-f1457c49240e")
 			(effects
 				(font
 					(size 1 1)
@@ -13266,12 +13261,12 @@
 				)
 			)
 		)
-		(property "Mfr PN" "PEC11R-4220K-S0024"
+		(property "Mfr PN" "PEC11R-4220F-S0024"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "332cbb9a-3f30-4ed6-a40f-fcbc581e1d2d")
+			(uuid "ce961502-4a87-4ad2-809b-700c9fd71f77")
 			(effects
 				(font
 					(size 1 1)
@@ -13279,12 +13274,12 @@
 				)
 			)
 		)
-		(property "Mouser PN" "652-PEC11R-4220K-S24"
+		(property "Mouser PN" "652-PEC11R-4220F-S24"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "16fd3998-3091-449c-974e-dca46892f065")
+			(uuid "60acc2e1-3630-47fd-91c4-1bb9e92cd981")
 			(effects
 				(font
 					(size 1 1)
@@ -13292,12 +13287,12 @@
 				)
 			)
 		)
-		(property "Digikey PN" "PEC11R-4220K-S0024-ND"
+		(property "Digikey PN" "PEC11R-4220F-S0024-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "33c0a060-1469-416d-8db9-ee8b5aac3687")
+			(uuid "773002fc-ef32-41fa-8ee2-aac5100aad5d")
 			(effects
 				(font
 					(size 1 1)
@@ -13305,12 +13300,12 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C462143"
+		(property "LCSC PN" "C143797"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b62bcfaf-2ba0-43b6-ab1a-29363e8b4602")
+			(uuid "066c130a-77de-46ed-b79c-6094bc7871fc")
 			(effects
 				(font
 					(size 1 1)
@@ -13321,12 +13316,6 @@
 		(path "/43570704-aaf6-491c-92fe-cb81f3edf9aa/da506888-e8c7-45a9-a7ce-0004c0e610ee")
 		(sheetname "/MCU Interface/")
 		(sheetfile "MCU Interface.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "A" "C" "B" "MP" "S1" "S2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13334,7 +13323,7 @@
 			(end -3.7 6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "f2d17276-b8c8-4d5f-958e-3d83974fb185")
@@ -13344,7 +13333,7 @@
 			(end 6.25 6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "268dff14-018c-41fe-9831-dcba131bc80e")
@@ -13354,7 +13343,7 @@
 			(end 6.25 3.4)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "5543e449-a671-4dd6-aea9-bb2e96a3724a")
@@ -13364,7 +13353,7 @@
 			(end -6.25 6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "886a8406-1b49-44f4-8298-b1d825e7cfcf")
@@ -13374,7 +13363,7 @@
 			(end -6.25 -6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "052f0d7c-fdf8-4158-b2a6-acc79d496f4e")
@@ -13384,7 +13373,7 @@
 			(end -3.7 -6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "295f275b-7313-4176-a83b-be5e99261f66")
@@ -13394,7 +13383,7 @@
 			(end 6.25 -6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "a00a5361-f0aa-40b7-be68-96869ad4e048")
@@ -13404,7 +13393,7 @@
 			(end 6.25 -3.4)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "7a1e50b0-9318-4d39-8efc-dbc0d025ff43")
@@ -13414,7 +13403,7 @@
 			(end -2.4 -8.35)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.SilkS")
@@ -13425,7 +13414,7 @@
 			(end 7.7 8.85)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -13436,7 +13425,7 @@
 			(end -6.25 -6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "2d7b3ba9-adb2-4b6e-bb35-f2b8c4620953")
@@ -13446,7 +13435,7 @@
 			(end -6.25 6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "266c5f83-cb8b-4b75-8f80-c9d3407bd908")
@@ -13456,7 +13445,7 @@
 			(end 6.25 -6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "3600ab62-3d2c-45d8-aeac-378126b5c511")
@@ -13466,7 +13455,7 @@
 			(end 6.25 6.7)
 			(stroke
 				(width 0.127)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "49d755bc-fa18-4921-86ee-da33d3fd33f1")
@@ -13476,7 +13465,7 @@
 			(end -2.4 -8.35)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
@@ -13637,15 +13626,26 @@
 			(uuid "12f9efe2-9498-4923-9b04-21857eda4230")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../Libraries/3D/Bourns Inc. PEC11R-4220K-S0024.step"
+		(model "${KIPRJMOD}/../Libraries/3D/Bourns Inc. PEC11R-4220F-S0024.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 5.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 0 180)
+			)
+		)
+		(model "${KIPRJMOD}/../Libraries/3D/Same Sky SAK-007.step"
+			(offset
+				(xyz 0 -9 21)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
 			)
 		)
 	)
