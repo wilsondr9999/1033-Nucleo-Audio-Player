@@ -72,6 +72,15 @@ brightness mode) was the user's decision:
 The firmware keeps every extension-board signal idle (outputs low or high-impedance) until EXT_3V3_SENSE
 is high, and returns them to idle when it goes low.
 
+Implemented in `Core/Src/ext_power.c` (2026-12-13):
+- 3V3 counts as present after 50 ms stable high on PC2, and as gone after 1 ms low.
+- Idle: LCD_CS, LCD_DC, LCD_RST, SD_CS, TAS_PDN low; PB6 (LCD_BL) a GPIO output low with TIM4 stopped;
+  the **internal pull-ups on PC0, PC1, PC3, PC4, PC7 and PB5 are switched off**, since each of those lines
+  has its own pull-up to the extension 3V3 and the internal one would feed the unpowered board.
+- Active: pull-ups back on, LCD_CS and SD_CS high, I2C3 re-initialised, PB6 back on TIM4_CH1 at 0 % duty
+  (pin high with the inverted polarity, so the backlight is off). LCD_RST and TAS_PDN stay low until their
+  drivers release them.
+
 No series resistors on the Morpho signal lines (decided 2026-12-12, after checking DS12288 Rev 6):
 - Every MCU pin used is FT or TT (PA0, PA1, PA4–PA7, PB0, PB12–PB15, PC1, PC3: TT_a; PC0, PC2: FT_a; PC4: FT_fa;
   PB5, PC7–PC9, PC11: FT_f; PC10, PC12, PD2: FT; PB6: FT_c). Table 15 note 3: positive injection (VIN > VDD)
@@ -102,9 +111,20 @@ a 15 V or a 20 V / 1 A contract, so on **every power-up** the firmware must:
 2. Write PDO2 and PDO3 = **20 V, 2.5 A** into the STUSB4500's working registers over I2C3
    (7-bit address 0x28; ADDR0 and ADDR1 are grounded). The NVM is left at its factory values.
 3. Restart the PD negotiation (soft reset) so the source is asked again with the new PDOs.
-4. Wait until that negotiation has finished (ALERT on PD_ALERT, with a timeout).
+4. Wait until that negotiation has finished: the STUSB4500's policy engine (PE_FSM register 0x29) leaves
+   and returns to PE_SNK_READY, with a 2 s timeout. ALERT on PD_ALERT is cleared as it comes and, after the
+   contract is settled, triggers a re-check.
 5. Read the negotiated contract. If it is 20 V at 2.5 A, release TAS_PDN and allow playback;
    otherwise show "incompatible supply" on the display and keep TAS_PDN low.
+
+The RDO (register 0x91) gives the source PDO position, the requested current and the capability-mismatch
+flag, but not the voltage. The source's PDO1 is always 5 V (USB PD rule) and the only sink PDOs above 5 V
+are PDO2/PDO3 at 20 V / 2.5 A, so the firmware accepts **position ≥ 2, no mismatch, 2.5 A requested** as
+the 20 V / 2.5 A contract. If the PDOs are already set and that contract is in place (e.g. after a
+debugger reset), no renegotiation is sent. If power is lost during renegotiation three times in a row
+(a source answering with a Hard Reset), the firmware stops renegotiating and only reports the contract.
+Implemented in `Core/Src/usbpd.c` and `Core/Src/stusb4500.c`; register addresses from ST UM2650 Rev 2 and
+ST's STSW-STUSB003 driver (github.com/usb-c/STUSB4500).
 
 With no 20 V / 2.5 A match the STUSB4500 settles on a 5 V contract with the capability-mismatch flag
 set. The "20V" rail carries whatever was negotiated (5 V at first, every time), and POWER_OK2 / POWER_OK3

@@ -45,6 +45,10 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
+    Core/Src/app.c
+    Core/Src/ext_power.c
+    Core/Src/stusb4500.c
+    Core/Src/usbpd.c
 )
 
 # Add include paths
