@@ -6,12 +6,14 @@
 #define UI_H
 
 #include <stdint.h>
+#include "media.h"
 #include "usbpd.h"
 
 #define UI_BACKLIGHT_DEFAULT_PCT 50u
 
 void ui_power_up(void);                    /* display init + "checking supply" screen + backlight */
 void ui_show_supply(usbpd_result_t r, const usbpd_contract_t *c);
+void ui_sd_status(media_state_t st, uint32_t tracks);   /* bottom line of the Power OK screen */
 
 /* Playback screen for the later steps: title (file name, up to 2 lines), progress bar,
    elapsed time and time remaining. ui_now_playing draws it all; ui_progress redraws

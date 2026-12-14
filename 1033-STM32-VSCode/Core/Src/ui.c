@@ -72,6 +72,36 @@ void ui_show_supply(usbpd_result_t r, const usbpd_contract_t *c)
   }
 }
 
+void ui_sd_status(media_state_t st, uint32_t tracks)
+{
+  char line[CHARS_PER_LINE + 1u];
+  lcd_color_t colour = LCD_YELLOW;
+
+  if (!lcd_ready())
+  {
+    return;
+  }
+  switch (st)
+  {
+    case MEDIA_NO_CARD:
+      snprintf(line, sizeof line, "Insert SD card");
+      break;
+    case MEDIA_ERROR:
+      snprintf(line, sizeof line, "SD card error");
+      colour = LCD_RED;
+      break;
+    case MEDIA_READY:
+      snprintf(line, sizeof line, "SD: %lu audio file%s", (unsigned long)tracks, tracks == 1u ? "" : "s");
+      colour = (tracks > 0u) ? LCD_GREEN : LCD_YELLOW;
+      break;
+    default:
+      line[0] = '\0';
+      break;
+  }
+  lcd_fill_rect(0, 64, LCD_W, 12, LCD_BLACK);
+  lcd_text_centered(64, line, colour, LCD_BLACK, 1);
+}
+
 void ui_progress(uint32_t elapsed_s, uint32_t total_s)
 {
   char t[12];

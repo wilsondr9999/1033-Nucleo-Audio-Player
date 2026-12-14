@@ -48,6 +48,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/app.c
     Core/Src/ext_power.c
     Core/Src/font6x12.c
+    Core/Src/media.c
+    Core/Src/sd_spi.c
     Core/Src/st7735.c
     Core/Src/stusb4500.c
     Core/Src/ui.c
