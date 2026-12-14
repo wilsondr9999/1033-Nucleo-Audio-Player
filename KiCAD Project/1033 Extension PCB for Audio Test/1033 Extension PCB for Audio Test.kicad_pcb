@@ -17453,6 +17453,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "${KIPRJMOD}/../Libraries/3D/East Rising ER-TFT0.96-4.step"
+			(offset
+				(xyz 0 -37.25 1.2)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "1033_Parts:[SW] GCT SWT0315-065025GSA"
 		(layer "F.Cu")
@@ -71329,7 +71340,7 @@
 		)
 	)
 	(group ""
-		(uuid "f6d602b7-45af-41c8-8ece-6d2002243812")
+		(uuid "508c5493-7f55-4a00-a84a-e3b0a3ddd7a1")
 		(members "6769c41b-40c1-4a22-858b-39dea68bf3ab" "900e84e9-4b2a-4c53-ac63-efbc4cf609f3")
 	)
 	(group ""
