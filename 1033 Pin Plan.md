@@ -75,9 +75,12 @@ is high, and returns them to idle when it goes low.
 Implemented in `Core/Src/ext_power.c` (2026-12-13):
 - 3V3 counts as present after 50 ms stable high on PC2, and as gone after 1 ms low.
 - Idle: LCD_CS, LCD_DC, LCD_RST, SD_CS, TAS_PDN low; PB6 (LCD_BL) a GPIO output low with TIM4 stopped;
+  the SPI1, SPI3 and I2S2 outputs (PA5, PA7, PC10, PC12, PB12, PB13, PB15) switched to GPIO outputs, low,
+  because an SPI data line keeps the level of the last bit sent;
   the **internal pull-ups on PC0, PC1, PC3, PC4, PC7 and PB5 are switched off**, since each of those lines
   has its own pull-up to the extension 3V3 and the internal one would feed the unpowered board.
-- Active: pull-ups back on, LCD_CS and SD_CS high, I2C3 re-initialised, PB6 back on TIM4_CH1 at 0 % duty
+- Active: pull-ups back on, LCD_CS and SD_CS high, SPI/I2S pins back on their peripherals, I2C3
+  re-initialised, PB6 back on TIM4_CH1 at 0 % duty
   (pin high with the inverted polarity, so the backlight is off). LCD_RST and TAS_PDN stay low until their
   drivers release them.
 
@@ -93,6 +96,16 @@ No series resistors on the Morpho signal lines (decided 2026-12-12, after checki
   25 MHz at 50 pF (Table 56), enough for SPI3 at 21.25 MHz, SPI1 at 10.6 MHz and I2S2.
 - PB6 (LCD_BL) is a UCPD1_CC1 pin: a 5.1 kΩ dead-battery pull-down turns on if PA9 is high. Set
   PWR_CR3.UCPD1_DBDIS = 1 at start-up (pin-table note 6).
+
+## Display (firmware)
+- Driver `Core/Src/st7735.c`, screens `Core/Src/ui.c`. Landscape 160 × 80 (MADCTL 0x68, RAM offsets x + 1,
+  y + 26, from East Rising's example); set `LCD_ROTATE_180` to 1 if the picture is upside down as mounted.
+- Init sequence copied from East Rising's `ST7735_Initial` (Extras zip), including INVON for the IPS panel.
+  Font: East Rising's 6 × 12 ASCII table, so 26 characters × 6 lines at scale 1.
+- SPI1 at 10.6 MHz, inside the ST7735S's 66 ns minimum write cycle (15 MHz). Transfers are blocking for now
+  (full-screen clear ≈ 20 ms); add SPI1 DMA if redraws ever disturb audio.
+- Every display transfer checks EXT_3V3_SENSE first and stops if the 3V3 is gone.
+- Backlight capped at 80 % duty (`LCD_BL_MAX_PCT`), start-up brightness 50 %.
 
 ## Clock notes
 - SYSCLK 170 MHz: HSE 24 MHz, PLLM /6, PLLN ×85, PLLR /2. AHB 170 MHz, APB2 170 MHz.

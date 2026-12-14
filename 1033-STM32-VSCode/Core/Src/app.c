@@ -1,17 +1,33 @@
 /**
  * @file    app.c
- * @brief   Application main loop: extension power, USB PD start-up, debug log on LPUART1
- *          (ST-LINK virtual COM port, 115200 8N1).
+ * @brief   Application main loop: extension power, display, USB PD start-up, debug log on
+ *          LPUART1 (ST-LINK virtual COM port, 115200 8N1).
  */
 #include "app.h"
+#include <stdbool.h>
 #include <stdio.h>
 #include "main.h"
 #include "ext_power.h"
+#include "st7735.h"
+#include "ui.h"
 #include "usbpd.h"
+
+/* 1: after a good supply check, show the playback screen with a dummy title and a
+   3-minute track counting up, to check the display before the SD card and audio code
+   exist. Set to 0 once playback is in place. */
+#ifndef APP_DISPLAY_DEMO
+#define APP_DISPLAY_DEMO 1
+#endif
+
+#define DEMO_START_DELAY_MS 2000u
+#define DEMO_TRACK_S        180u
 
 extern UART_HandleTypeDef hlpuart1;
 
 static usbpd_result_t s_last_result;
+static uint32_t       s_result_tick;
+static bool           s_demo_running;
+static uint32_t       s_demo_shown_s;
 
 /* printf goes to LPUART1 through syscalls.c _write() */
 int __io_putchar(int ch)
@@ -40,6 +56,35 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
   }
 }
 
+static void demo_poll(uint32_t now)
+{
+#if APP_DISPLAY_DEMO
+  if (s_last_result != USBPD_RESULT_OK_20V || !lcd_ready())
+  {
+    return;
+  }
+  const uint32_t since = now - s_result_tick;
+  if (since < DEMO_START_DELAY_MS)
+  {
+    return;
+  }
+  const uint32_t t = ((since - DEMO_START_DELAY_MS) / 1000u) % (DEMO_TRACK_S + 1u);
+  if (!s_demo_running)
+  {
+    s_demo_running = true;
+    s_demo_shown_s = t;
+    ui_now_playing("Display test - a long file name that wraps onto two lines.mp3", t, DEMO_TRACK_S);
+  }
+  else if (t != s_demo_shown_s)
+  {
+    s_demo_shown_s = t;
+    ui_progress(t, DEMO_TRACK_S);
+  }
+#else
+  (void)now;
+#endif
+}
+
 void app_init(void)
 {
   ext_power_init();
@@ -53,10 +98,13 @@ void app_poll(void)
   {
     case EXT_EVT_ON:
       printf("[pwr] extension 3V3 on\r\n");
+      ui_power_up();
+      printf("[lcd] %s\r\n", lcd_ready() ? "display ready" : "display init failed (3V3 lost)");
       usbpd_start();
       break;
     case EXT_EVT_OFF:
       printf("[pwr] extension 3V3 off: all extension signals idle\r\n");
+      lcd_off();
       usbpd_stop();
       break;
     default:
@@ -65,11 +113,20 @@ void app_poll(void)
 
   usbpd_poll();
 
+  const uint32_t now = HAL_GetTick();
   usbpd_result_t r = usbpd_result();
   if (r != s_last_result)
   {
     s_last_result = r;
-    /* Next steps: show "incompatible supply" on the display, and release TAS_PDN
-       (amplifier set-up) only when r == USBPD_RESULT_OK_20V. TAS_PDN stays low for now. */
+    s_result_tick = now;
+    s_demo_running = false;
+    if (r != USBPD_RESULT_NONE)
+    {
+      ui_show_supply(r, usbpd_contract());
+    }
+    /* TAS_PDN stays low until the amplifier set-up step; it will be released only
+       when r == USBPD_RESULT_OK_20V. */
   }
+
+  demo_poll(now);
 }

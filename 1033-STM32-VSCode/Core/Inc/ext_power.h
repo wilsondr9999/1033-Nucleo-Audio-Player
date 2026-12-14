@@ -22,6 +22,7 @@ typedef enum
 void        ext_power_init(void);       /* puts every extension signal in its idle state */
 ext_event_t ext_power_poll(void);       /* call from the main loop */
 bool        ext_power_is_on(void);
+bool        ext_power_sense_high(void);  /* raw pin level, for drivers to stop writing at once */
 void        ext_power_on_edge(void);    /* call from the PC2 EXTI callback */
 
 #endif /* EXT_POWER_H */

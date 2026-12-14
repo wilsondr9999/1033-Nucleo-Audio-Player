@@ -4,15 +4,19 @@
  *
  * Idle (extension 3V3 absent):
  *  - GPIO outputs LCD_CS, LCD_DC, LCD_RST, SD_CS, Aud_PDN driven low.
+ *  - SPI1 (LCD_SCK, LCD_MOSI), SPI3 (SD_SCK, SD_MOSI) and I2S2 (Aud_CK, Aud_LRCLK, Aud_SD)
+ *    outputs switched from their peripheral to GPIO outputs, low: an SPI data line keeps
+ *    the level of the last bit sent, which can be high.
  *  - LCD_PWM (PB6) as a GPIO output, low; TIM4 stopped.
  *  - Internal pull-ups off on the inputs that have an external pull-up to the
  *    extension 3V3 (BTN_Play, BTN_Next, PD_Alert, Aud_FAULT, SD_CardDet, ENC_SW), so the
  *    Nucleo's 3V3 cannot feed the unpowered board through them.
- *  - SPI1/SPI3/I2S2 are not enabled (no transfers), I2C3 is open-drain.
+ *  - I2C3 is open-drain and never drives high.
  *
  * Active (extension 3V3 present):
- *  - LCD_CS and SD_CS high (deselected). LCD_RST stays low and Aud_PDN stays low until
- *    their drivers release them.
+ *  - LCD_CS and SD_CS high (deselected). LCD_RST and Aud_PDN stay low until their
+ *    drivers release them.
+ *  - SPI1, SPI3 and I2S2 outputs back on their peripherals (same settings as CubeMX).
  *  - Pull-ups back on, as configured in CubeMX.
  *  - I2C3 re-initialised (clears any bus state left from a power loss).
  *  - LCD_PWM back on TIM4_CH1 at 0 % duty: with the inverted polarity the pin sits high,
@@ -51,29 +55,37 @@ static void set_input_pulls(uint32_t pull)
   set_pull(ENC_SW_GPIO_Port, ENC_SW_Pin, pull);
 }
 
-static void lcd_pwm_pin(bool timer)
+static void pins_low(GPIO_TypeDef *port, uint16_t pins)
 {
   GPIO_InitTypeDef g = { 0 };
-  g.Pin = LCD_PWM_Pin;
+  HAL_GPIO_WritePin(port, pins, GPIO_PIN_RESET);
+  g.Pin = pins;
+  g.Mode = GPIO_MODE_OUTPUT_PP;
   g.Pull = GPIO_NOPULL;
   g.Speed = GPIO_SPEED_FREQ_LOW;
-  if (timer)
-  {
-    g.Mode = GPIO_MODE_AF_PP;
-    g.Alternate = GPIO_AF2_TIM4;
-  }
-  else
-  {
-    HAL_GPIO_WritePin(LCD_PWM_GPIO_Port, LCD_PWM_Pin, GPIO_PIN_RESET);
-    g.Mode = GPIO_MODE_OUTPUT_PP;
-  }
-  HAL_GPIO_Init(LCD_PWM_GPIO_Port, &g);
+  HAL_GPIO_Init(port, &g);
+}
+
+static void pins_af(GPIO_TypeDef *port, uint16_t pins, uint32_t af, uint32_t speed)
+{
+  GPIO_InitTypeDef g = { 0 };
+  g.Pin = pins;
+  g.Mode = GPIO_MODE_AF_PP;
+  g.Pull = GPIO_NOPULL;
+  g.Speed = speed;
+  g.Alternate = af;
+  HAL_GPIO_Init(port, &g);
 }
 
 static void set_idle(void)
 {
   HAL_TIM_PWM_Stop(&htim4, TIM_CHANNEL_1);
-  lcd_pwm_pin(false);
+  pins_low(LCD_PWM_GPIO_Port, LCD_PWM_Pin);
+
+  /* SPI1 (PA5, PA7), SPI3 (PC10, PC12), I2S2 (PB12, PB13, PB15) */
+  pins_low(LCD_SCK_GPIO_Port, LCD_SCK_Pin | LCD_MOSI_Pin);
+  pins_low(SD_SCK_GPIO_Port, SD_SCK_Pin | SD_MOSI_Pin);
+  pins_low(Aud_CK_GPIO_Port, Aud_CK_Pin | Aud_LRCLK_Pin | Aud_SD_Pin);
 
   HAL_GPIO_WritePin(Aud_PDN_GPIO_Port, Aud_PDN_Pin, GPIO_PIN_RESET);
   HAL_GPIO_WritePin(LCD_RST_GPIO_Port, LCD_RST_Pin, GPIO_PIN_RESET);
@@ -91,11 +103,15 @@ static void set_active(void)
   HAL_GPIO_WritePin(LCD_CS_GPIO_Port, LCD_CS_Pin, GPIO_PIN_SET);
   HAL_GPIO_WritePin(SD_CS_GPIO_Port, SD_CS_Pin, GPIO_PIN_SET);
 
+  pins_af(LCD_SCK_GPIO_Port, LCD_SCK_Pin | LCD_MOSI_Pin, GPIO_AF5_SPI1, GPIO_SPEED_FREQ_MEDIUM);
+  pins_af(SD_SCK_GPIO_Port, SD_SCK_Pin | SD_MOSI_Pin, GPIO_AF6_SPI3, GPIO_SPEED_FREQ_MEDIUM);
+  pins_af(Aud_CK_GPIO_Port, Aud_CK_Pin | Aud_LRCLK_Pin | Aud_SD_Pin, GPIO_AF5_SPI2, GPIO_SPEED_FREQ_MEDIUM);
+
   HAL_I2C_DeInit(&hi2c3);
   HAL_I2C_Init(&hi2c3);
 
   __HAL_TIM_SET_COMPARE(&htim4, TIM_CHANNEL_1, 0u);
-  lcd_pwm_pin(true);
+  pins_af(LCD_PWM_GPIO_Port, LCD_PWM_Pin, GPIO_AF2_TIM4, GPIO_SPEED_FREQ_LOW);
   HAL_TIM_PWM_Start(&htim4, TIM_CHANNEL_1);
 }
 
@@ -120,6 +136,11 @@ void ext_power_on_edge(void)
 bool ext_power_is_on(void)
 {
   return s_on;
+}
+
+bool ext_power_sense_high(void)
+{
+  return read_sense();
 }
 
 ext_event_t ext_power_poll(void)
