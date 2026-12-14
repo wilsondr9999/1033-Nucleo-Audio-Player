@@ -5,6 +5,7 @@
 #ifndef UI_H
 #define UI_H
 
+#include <stdbool.h>
 #include <stdint.h>
 #include "media.h"
 #include "usbpd.h"
@@ -20,5 +21,7 @@ void ui_sd_status(media_state_t st, uint32_t tracks);   /* bottom line of the Po
    only the bar and the times. */
 void ui_now_playing(const char *title, uint32_t elapsed_s, uint32_t total_s);
 void ui_progress(uint32_t elapsed_s, uint32_t total_s);
+void ui_paused(bool paused);                 /* "PAUSED" marker on the playback screen */
+void ui_message(const char *title, const char *line, bool error);  /* full-screen message */
 
 #endif /* UI_H */

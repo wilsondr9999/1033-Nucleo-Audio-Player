@@ -131,6 +131,35 @@ void ui_progress(uint32_t elapsed_s, uint32_t total_s)
   lcd_text((uint16_t)(LCD_W - lcd_text_width(r, 1)), TIME_Y, r, LCD_WHITE, LCD_BLACK, 1);
 }
 
+void ui_paused(bool paused)
+{
+  if (!lcd_ready())
+  {
+    return;
+  }
+  const char *txt = "PAUSED";
+  const uint16_t w = lcd_text_width(txt, 1);
+  if (paused)
+  {
+    lcd_text((uint16_t)(LCD_W - w), 2, txt, LCD_YELLOW, LCD_BLACK, 1);
+  }
+  else
+  {
+    lcd_fill_rect((uint16_t)(LCD_W - w), 2, w, 12, LCD_BLACK);
+  }
+}
+
+void ui_message(const char *title, const char *line, bool error)
+{
+  if (!lcd_ready())
+  {
+    return;
+  }
+  lcd_fill(LCD_BLACK);
+  lcd_text_centered(20, title, error ? LCD_RED : LCD_YELLOW, LCD_BLACK, 1);
+  lcd_text_centered(44, line, LCD_WHITE, LCD_BLACK, 1);
+}
+
 void ui_now_playing(const char *title, uint32_t elapsed_s, uint32_t total_s)
 {
   char line[CHARS_PER_LINE + 1u];

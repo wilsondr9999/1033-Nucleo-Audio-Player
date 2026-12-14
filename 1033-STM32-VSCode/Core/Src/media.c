@@ -169,6 +169,33 @@ void media_poll(void)
   }
 }
 
+bool media_track_path(uint32_t index, char *path, uint32_t size)
+{
+  static DIR     dir;
+  static FILINFO fi;
+  uint32_t n = 0;
+  bool found = false;
+
+  if (s_state != MEDIA_READY || f_opendir(&dir, USERPath) != FR_OK)
+  {
+    return false;
+  }
+  while (!found && f_readdir(&dir, &fi) == FR_OK && fi.fname[0] != '\0')
+  {
+    if ((fi.fattrib & (AM_DIR | AM_HID | AM_SYS)) == 0u && is_audio(fi.fname))
+    {
+      if (n == index)
+      {
+        snprintf(path, size, "%s%s", USERPath, fi.fname);
+        found = true;
+      }
+      n++;
+    }
+  }
+  f_closedir(&dir);
+  return found;
+}
+
 media_state_t media_state(void)
 {
   return s_state;

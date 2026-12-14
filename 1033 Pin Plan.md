@@ -128,6 +128,33 @@ No series resistors on the Morpho signal lines (decided 2026-12-12, after checki
   files (hidden and system files skipped). The list goes to the serial port; the Power OK screen shows the
   number of audio files, or "Insert SD card".
 
+## Audio playback (firmware)
+- **TAS5825P** (`Core/Src/tas5825p.c`, TI SLASET9A): I2C address **0x4C** (ADR to GND through R20, 0 Ω),
+  die ID 0x97 checked at start-up. Sequence from section 9.5.3: I2S clocks running → PDN high → Hi-Z with
+  the DSP enabled → 5 ms → settings → Play. Shutdown: Hi-Z → 6 ms → PDN low.
+- **FAULTZ is on the TAS5825P's GPIO0** (pin 9 → PC4), so the firmware sets GPIO0_SEL = 1011 (FAULTZ) and
+  GPIO0 as an output. Before that the line only sees R16's pull-up.
+- Settings (my choices, to review): AGAIN −3.5 dB, because 0 dB means a 29.5 V peak output, above the
+  20 V PVDD (−3.5 dB → 19.7 V peak); digital volume −20 dB until volume control exists (max 0 dB);
+  switching frequency, modulation and BTL left at reset (384 kHz, BD, BTL); FS mode set by hand
+  (44.1 kHz needs it), I2S format.
+- **DSP configuration:** TI's documented flow loads a configuration from their PPC3 tool between Hi-Z and
+  Play. The firmware writes only book 0 / page 0 registers and leaves the DSP at its power-up defaults;
+  `tas_apply_ppc3_config()` is the place for a PPC3 export if the default does not pass audio, or for
+  speaker EQ. **First thing to check on hardware.**
+- **I2S2 output** (`Core/Src/audio_out.c`): circular DMA over two halves of 2048 stereo frames (46 ms at
+  44.1 kHz); the main loop refills the half just played and counts late refills as underruns. Rates
+  16, 22.05, 32, 44.1 and 48 kHz (actual rates within 0.4 %, see clock notes).
+- **WAV** (`Core/Src/wav.c`, `Core/Src/player.c`): PCM and WAVE_FORMAT_EXTENSIBLE/PCM, mono or stereo,
+  16 or 24-bit (24-bit cut to 16). 16-bit stereo is read straight into the DMA buffer. Files play in
+  directory order and loop; MP3 and unsupported WAV files are skipped (logged).
+- **Playback runs only** with the extension 3V3 on, a 20 V / 2.5 A contract and audio files on the card;
+  TAS_PDN stays low otherwise. Losing the contract or pulling the card shuts the amplifier down properly;
+  losing the 3V3 drops PDN at once.
+- **Buttons:** Play/Pause (PC0) mutes with the TAS5825P's volume ramp and feeds silence; Next (PC1) skips
+  to the next file. 250 ms lock-out on top of the board's RC debounce.
+- **FAULTZ** (PC4 falling): fault registers 0x70–0x73 logged to the serial port, then cleared.
+
 ## Clock notes
 - SYSCLK 170 MHz: HSE 24 MHz, PLLM /6, PLLN ×85, PLLR /2. AHB 170 MHz, APB2 170 MHz.
 - **APB1 /2 = 85 MHz**, so SPI3 can reach the SD card's ≤400 kHz start-up clock (85 MHz /256 = 332 kHz).
