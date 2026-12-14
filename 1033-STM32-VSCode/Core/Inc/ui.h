@@ -1,0 +1,22 @@
+/**
+ * @file    ui.h
+ * @brief   Screens on the 160 x 80 display.
+ */
+#ifndef UI_H
+#define UI_H
+
+#include <stdint.h>
+#include "usbpd.h"
+
+#define UI_BACKLIGHT_DEFAULT_PCT 50u
+
+void ui_power_up(void);                    /* display init + "checking supply" screen + backlight */
+void ui_show_supply(usbpd_result_t r, const usbpd_contract_t *c);
+
+/* Playback screen for the later steps: title (file name, up to 2 lines), progress bar,
+   elapsed time and time remaining. ui_now_playing draws it all; ui_progress redraws
+   only the bar and the times. */
+void ui_now_playing(const char *title, uint32_t elapsed_s, uint32_t total_s);
+void ui_progress(uint32_t elapsed_s, uint32_t total_s);
+
+#endif /* UI_H */
