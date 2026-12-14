@@ -271,15 +271,4 @@
 			(xyz -90 0 180)
 		)
 	)
-	(model "${KIPRJMOD}/../Libraries/3D/Same Sky SAK-007.step"
-		(offset
-			(xyz 0 -9 21)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 0 -180)
-		)
-	)
 )

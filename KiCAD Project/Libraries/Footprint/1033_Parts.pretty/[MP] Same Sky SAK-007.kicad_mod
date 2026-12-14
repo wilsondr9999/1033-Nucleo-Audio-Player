@@ -1,0 +1,75 @@
+(footprint "[MP] Same Sky SAK-007"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Same Sky SAK-007 aluminium knob, 10.8 mm dia x 13.5 mm, for a 6 mm D-shaft. No pads: 7 mm silkscreen circle (inside the encoder mounting tabs) and 3D model only. Origin on the shaft axis: place coincident with the PEC11R encoder footprint origin, same rotation.")
+	(tags "knob encoder SAK-007 mechanical")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "19e75c01-1b2c-4df9-8b30-34dc6aa6ed92")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "SAK-007"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "168300a3-2884-4fec-aa9d-64955763d4c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/sak-007.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63ed915d-bc03-4af1-a4e2-0e1db8174745")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "KNOB, 13.5X10.8MM OUTER, 6X4.5MM"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a06c7e3a-36f7-479d-937f-c755ed53b1b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 3.5 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d850abba-a66d-4a73-a454-08ac8c2b5fee")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../Libraries/3D/Same Sky SAK-007.step"
+		(offset
+			(xyz 0 -9 21)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -180)
+		)
+	)
+)

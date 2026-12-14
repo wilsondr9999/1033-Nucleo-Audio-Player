@@ -15,22 +15,23 @@
     "ref_range_delimiter": "",
     "exclude_dnp": false
   },
-  "waivers": [
-    {
-      "check": "drc",
-      "type": "silk_overlap",
-      "match": "^(Reference field of (U1|R5)|Segment of U1 on F\\.Silkscreen)$",
-      "max": 2,
-      "reason": "U1 reference text 0.087-0.089 mm from R5 reference and U1 outline; excluded in the KiCad GUI, but kicad-cli computes different marker positions",
-      "accepted": "2026-12-13"
-    }
-  ],
+  "waivers": [],
   "accepted_warnings": [
     {
       "check": "teardrops",
       "match": "^3 junction\\(s\\) without a teardrop$",
       "reason": "U3.26, C28.2, C30.2 GND tracks into a GND fill that thermal-relief rules keep from completing; teardrops not generated there. Bypassed for this order.",
       "accepted": "2026-12-13"
+    }
+  ],
+  "direct_purchase": [
+    {
+      "mfr": "East Rising",
+      "mpn": "ER-TFT0.96-4",
+      "vendor": "BuyDisplay",
+      "url": "https://www.buydisplay.com/0-96-inch-mini-color-tft-lcd-display-module-80x160-ips-tft-st7735",
+      "reason": "display sold only by its maker (BuyDisplay / East Rising); not at Mouser, DigiKey or LCSC",
+      "accepted": "2026-12-14"
     }
   ]
 }

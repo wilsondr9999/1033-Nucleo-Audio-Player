@@ -13316,6 +13316,12 @@
 		(path "/43570704-aaf6-491c-92fe-cb81f3edf9aa/da506888-e8c7-45a9-a7ce-0004c0e610ee")
 		(sheetname "/MCU Interface/")
 		(sheetfile "MCU Interface.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "A" "C" "B" "MP" "S1" "S2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13635,17 +13641,6 @@
 			)
 			(rotate
 				(xyz -90 0 180)
-			)
-		)
-		(model "${KIPRJMOD}/../Libraries/3D/Same Sky SAK-007.step"
-			(offset
-				(xyz 0 -9 21)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -90 -0 -180)
 			)
 		)
 	)
@@ -16891,7 +16886,7 @@
 			(at 0 -0.525 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "277546b8-61f5-4640-ad5e-631ea6c1f0c6")
+			(uuid "346a4904-d90e-4aa5-b4d3-e48ec236cb5f")
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -16905,7 +16900,7 @@
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8a13de3d-84dd-4772-b802-1bdf1525ce5d")
+			(uuid "eadb955e-e69c-449c-bbff-130c07c1ad56")
 			(effects
 				(font
 					(size 1 1)
@@ -16917,7 +16912,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66a1574c-2851-4fd8-b152-a1f0637527f9")
+			(uuid "f4fc98e3-19ee-485a-aa42-493dd52958d1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16928,7 +16923,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6451b8c1-377d-41a5-9732-ebf6e9309eac")
+			(uuid "a46beed9-a6f7-4b38-adba-24d14d394a92")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17042,7 +17037,7 @@
 			(end 5.05 0)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "cb12dbb7-842d-4457-992d-afa14ddb43b5")
@@ -17052,7 +17047,7 @@
 			(end -1.75 -4)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "66552204-db97-4e94-a503-0ff49b9b092b")
@@ -17062,7 +17057,7 @@
 			(end -1.75 -4.2)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "5c0c93e8-df4f-4c15-b2ca-68185000d686")
@@ -17072,7 +17067,7 @@
 			(end 5.05 3.15)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "cd158971-2b80-48fc-968e-99f1179a0bbd")
@@ -17082,7 +17077,7 @@
 			(end -5.05 3.15)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "51dbf62d-311f-4809-930a-6ef0ea095d2b")
@@ -17093,7 +17088,7 @@
 			(end -1.75 -4.2)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "a3b1abba-6159-41be-a016-e36912d02131")
@@ -17104,7 +17099,7 @@
 			(end -1.75 -4)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.SilkS")
 			(uuid "06d0bfde-4bdb-454d-bf7e-163d756416a9")
@@ -17114,7 +17109,7 @@
 			(end -6.4 4.15)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "4c4636a2-0808-4317-bdaf-89e9b9fc3613")
@@ -17124,7 +17119,7 @@
 			(end 6.4 4.15)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "9ac2763a-8ae3-4c44-9ff9-28278cdfcaec")
@@ -17134,7 +17129,7 @@
 			(end -6.4 -5.2)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "2a975b35-96ef-41d5-98b4-bda6cad782fa")
@@ -17144,7 +17139,7 @@
 			(end 6.4 -5.2)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(layer "F.CrtYd")
 			(uuid "43e8e342-f5fc-42b4-9d1b-b5dc42b87af7")
@@ -17154,7 +17149,7 @@
 			(end -5.05 3.15)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "0ea3ba0a-7885-415e-9359-9c5f3a94215c")
@@ -17164,7 +17159,7 @@
 			(end 5.05 3.15)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "92289895-fed5-4c2b-bc9c-ac9769ee88e2")
@@ -17174,7 +17169,7 @@
 			(end -5.05 -2.55)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "7a01eaf7-f1f0-42c3-adce-5875e086e17e")
@@ -17184,7 +17179,7 @@
 			(end 5.05 -2.55)
 			(stroke
 				(width 0.2)
-				(type default)
+				(type solid)
 			)
 			(layer "F.Fab")
 			(uuid "87ea6baa-f29d-45d2-a127-6e13848820d2")
@@ -17451,17 +17446,6 @@
 			)
 			(rotate
 				(xyz 0 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/../Libraries/3D/East Rising ER-TFT0.96-4.step"
-			(offset
-				(xyz 0 -37.25 1.2)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -21940,205 +21924,6 @@
 			)
 		)
 	)
-	(footprint "1033_Parts:[LCD] East Rising ER-TFT0.96-4 Outline"
-		(layer "F.Cu")
-		(uuid "900e84e9-4b2a-4c53-ac63-efbc4cf609f3")
-		(at 168 111.225 -90)
-		(descr "East Rising ER-TFT0.96-4 display outline (27.95 x 13.50 mm, FPC flat, 23 mm) on F.SilkS for placement reference only; no pads. Origin at FPC tail end centre.")
-		(tags "display outline ER-TFT0.96-4")
-		(property "Reference" "LCD1"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2822609a-8f64-4b07-b140-874a08434e5e")
-			(effects
-				(font
-					(size 1 1)
-					(line_spacing 0)
-				)
-			)
-		)
-		(property "Value" "[LCD] East Rising ER-TFT0.96-4 Outline"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c73de6ac-5ad8-4a5c-82e5-9e7b84b16e3b")
-			(effects
-				(font
-					(size 1 1)
-					(line_spacing 0)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e19686a2-36b1-4b7b-9eb0-9214982d8c36")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "52e734a9-e59c-4532-a233-dfb6643ca9bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -19.05 4.2)
-			(end -19.62 3.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "05c05e4b-c2a2-4d6b-8dff-195e368ac0a3")
-		)
-		(fp_line
-			(start -12.66 4.2)
-			(end -19.05 4.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "c7ad5077-dc5c-485f-af44-a84ea4ffc2e9")
-		)
-		(fp_line
-			(start -22.13 3.2)
-			(end -23 4.1)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "5a3c5653-feda-40c2-aeb7-fa2dd4b529c9")
-		)
-		(fp_line
-			(start -19.62 3.2)
-			(end -22.13 3.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "acba821b-71bb-4ce4-91a4-22cf4e77d0f4")
-		)
-		(fp_line
-			(start -6.84 2.25)
-			(end -12.66 4.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "a5f661df-024f-40bb-8ff7-4ecfe132a840")
-		)
-		(fp_line
-			(start 0 2.25)
-			(end -6.84 2.25)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "1c832ff8-81f1-4275-a52a-156eee5a723a")
-		)
-		(fp_line
-			(start -6.84 -2.25)
-			(end 0 -2.25)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "1c48de1e-fef3-4a14-85e6-0f75556d0d0d")
-		)
-		(fp_line
-			(start 0 -2.25)
-			(end 0 2.25)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "96d2144f-2d40-46d4-80f2-bde61e662f1b")
-		)
-		(fp_line
-			(start -22.13 -3.2)
-			(end -19.62 -3.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "d2ba1cf2-c711-4b09-9a81-1890ff2d05ec")
-		)
-		(fp_line
-			(start -19.62 -3.2)
-			(end -19.05 -4.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "31a12a2e-2897-4b4b-b812-1ed091fcf135")
-		)
-		(fp_line
-			(start -23 -4.1)
-			(end -22.13 -3.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "626988fe-498d-400e-ac79-d69e2fb849fa")
-		)
-		(fp_line
-			(start -19.05 -4.2)
-			(end -12.66 -4.2)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "40adedb0-def8-48fb-a198-8c1d53f4572b")
-		)
-		(fp_line
-			(start -12.66 -4.2)
-			(end -6.84 -2.25)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "d6721563-3d40-4cf1-8e95-677151ba2a92")
-		)
-		(fp_rect
-			(start -23 -6.75)
-			(end -50.95 6.75)
-			(stroke
-				(width 0.15)
-				(type default)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "8adaa6bd-3d27-41e9-b92d-69506669dcdb")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA"
 		(layer "F.Cu")
 		(uuid "91d65f79-5d82-4824-b202-d913773dae8a")
@@ -22399,6 +22184,311 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
+		(layer "F.Cu")
+		(uuid "923636d6-2cdb-48d7-8204-f6067741ab11")
+		(at 168 111.225 -90)
+		(descr "East Rising ER-TFT0.96-4 0.96in 80x160 IPS TFT display, 13.50 x 27.95 x 1.5 mm, FPC flat 23 mm. No pads: silkscreen outline and 3D model only; the FPC plugs into J2. Origin at the FPC tail end centre.")
+		(tags "display TFT LCD ST7735S ER-TFT0.96-4")
+		(property "Reference" "LCD1"
+			(at -37.225 0 90)
+			(layer "F.SilkS")
+			(uuid "43655815-9ecc-4ca5-87ce-9e07f676cb0a")
+			(effects
+				(font
+					(size 0.762 0.762)
+					(thickness 0.1524)
+				)
+			)
+		)
+		(property "Value" "ER-TFT0.96-4"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "36d591d5-a6a2-41ae-809c-06c4d597b160")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT0.96-4_Datasheet.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d215f21-3c7d-4491-9284-f19ec6e9ce89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.96in 80x160 IPS TFT LCD module, ST7735S, 4-wire SPI, 8-pin 0.5mm FPC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28ab8449-4e79-4382-ac01-97f2b665b904")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.5"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b14c2ca-aabe-44af-aec3-6c27f91aa1ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Spec" "ER-TFT0.96-4"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9736a4a-1bbd-4a8d-bb27-5d11651d6655")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mfr Name" "East Rising"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "649479c1-f164-4630-9fde-b762cddb6b6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mfr PN" "ER-TFT0.96-4"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cc40b60-7200-4ecc-87ef-92ac17c39f2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser PN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2047777-770e-4130-8e17-c428a661ccb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84910a5b-4fbb-41f0-8714-37b19442e3d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC PN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6b4a016-c5e1-4aec-9c7c-14d398738849")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/eda5812a-00e3-4a9a-b3f2-690f950d7372/15290b29-9c50-4179-b952-1dba0fed9614")
+		(sheetname "/Display/")
+		(sheetfile "Display.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -19.05 4.2)
+			(end -19.62 3.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "da6afc4b-1295-49c1-bbfd-5fd0416fa69b")
+		)
+		(fp_line
+			(start -12.66 4.2)
+			(end -19.05 4.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a547a5dd-16b0-41fd-90c4-8396f14b9f28")
+		)
+		(fp_line
+			(start -22.13 3.2)
+			(end -23 4.1)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "df0a2fcc-f381-44e0-b210-642bf1016ea1")
+		)
+		(fp_line
+			(start -19.62 3.2)
+			(end -22.13 3.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a18eb9f3-0c5f-48d5-82f4-073df520321e")
+		)
+		(fp_line
+			(start -6.84 2.25)
+			(end -12.66 4.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0a18a7c5-0397-4392-9f94-015196745e5c")
+		)
+		(fp_line
+			(start 0 2.25)
+			(end -6.84 2.25)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "742df471-deff-4be3-8bbe-ad59cda0fb97")
+		)
+		(fp_line
+			(start -6.84 -2.25)
+			(end 0 -2.25)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "48b79afa-3109-497b-bf47-c35e88b68e43")
+		)
+		(fp_line
+			(start 0 -2.25)
+			(end 0 2.25)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "43f65913-7854-4cd8-a0a2-a89dcbc9c923")
+		)
+		(fp_line
+			(start -22.13 -3.2)
+			(end -19.62 -3.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d4c72177-c0a5-4a60-9276-768cdfe92ae8")
+		)
+		(fp_line
+			(start -19.62 -3.2)
+			(end -19.05 -4.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fa71e239-dc3d-4d47-9e3c-359635d0efd7")
+		)
+		(fp_line
+			(start -23 -4.1)
+			(end -22.13 -3.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "48d048cf-989c-46be-9017-1ec4aa909a4f")
+		)
+		(fp_line
+			(start -19.05 -4.2)
+			(end -12.66 -4.2)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2b97af05-870c-428e-a40e-e347d2759f13")
+		)
+		(fp_line
+			(start -12.66 -4.2)
+			(end -6.84 -2.25)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5c171cd4-0577-4c0e-b584-26b3b77fe62b")
+		)
+		(fp_rect
+			(start -50.95 -6.75)
+			(end -23 6.75)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "ae973fdc-f9a6-4333-99f2-6882041bb0f0")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../Libraries/3D/East Rising ER-TFT0.96-4.step"
+			(offset
+				(xyz -36.975 0 1.2)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -28408,6 +28498,175 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "1033_Parts:[MP] Same Sky SAK-007"
+		(layer "F.Cu")
+		(uuid "e7e94444-ac34-45ae-88a2-445ae15f3a3d")
+		(at 174.25 127 -90)
+		(descr "Same Sky SAK-007 aluminium knob, 10.8 mm dia x 13.5 mm, for a 6 mm D-shaft. No pads: 7 mm silkscreen circle (inside the encoder mounting tabs) and 3D model only. Origin on the shaft axis: place coincident with the PEC11R encoder footprint origin, same rotation.")
+		(tags "knob encoder SAK-007 mechanical")
+		(property "Reference" "MP1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "f7375e23-3e64-4e9e-9159-b2dcc7fa07d3")
+			(effects
+				(font
+					(size 0.762 0.762)
+					(thickness 0.1524)
+				)
+			)
+		)
+		(property "Value" "SAK-007"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "119aeffc-9519-44de-a248-1314682ebd9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/digikeypdf/sak-007.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a4c52b7-3561-4ae1-b74d-1e00afa54614")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "KNOB, 13.5X10.8MM OUTER, 6X4.5MM"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb677575-0d11-4434-b20e-5e42d7b38c30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "13.5"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4eb92de-a1a2-4cfb-bfdb-eee0e547deac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Spec" "SAK-007"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "041be7f2-ae8b-4894-8480-4ddb4e4d6552")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mfr Name" "Same Sky"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2ba6741-66b2-482f-b680-55ab819b86bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mfr PN" "SAK-007"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39d9aa70-e960-4eac-9b70-18b480378124")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser PN" "179-SAK-007"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "773512be-c17f-48d3-b8a5-bc64cb7cfc6f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "2223-SAK-007-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7fd53f1-ee05-49c8-8f98-0fb3f27c9442")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC PN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b53991d-74f1-453a-b368-6e991af0ccb2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/43570704-aaf6-491c-92fe-cb81f3edf9aa/96d1f22d-d6c9-4723-a7c7-2cf5c46f2482")
+		(sheetname "/MCU Interface/")
+		(sheetfile "MCU Interface.kicad_sch")
+		(attr allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.5 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "557c0e90-2e60-4397-92b5-fdfdd9774b5f")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../Libraries/3D/Same Sky SAK-007.step"
+			(offset
+				(xyz 0 -9 21)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 -180)
 			)
 		)
 	)
@@ -71338,10 +71597,6 @@
 				(xy 187.994609 59.8815)
 			)
 		)
-	)
-	(group ""
-		(uuid "508c5493-7f55-4a00-a84a-e3b0a3ddd7a1")
-		(members "6769c41b-40c1-4a22-858b-39dea68bf3ab" "900e84e9-4b2a-4c53-ac63-efbc4cf609f3")
 	)
 	(group ""
 		(uuid "d4febd91-02c3-4b46-8a58-5e72f4fd5757")
