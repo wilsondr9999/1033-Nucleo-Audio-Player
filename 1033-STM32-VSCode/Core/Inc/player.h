@@ -1,6 +1,6 @@
 /**
  * @file    player.h
- * @brief   Plays the audio files in the SD card's root folder in order, looping: WAV now,
+ * @brief   Plays the audio files in the SD card's root folder in name order, looping: WAV now,
  *          MP3 skipped until the decoder is added.
  */
 #ifndef PLAYER_H

@@ -2,9 +2,14 @@
  * @file    media.c
  * @brief   SD card handling: card detect (PC7, high = inserted), FatFs mount (exFAT, FAT32,
  *          FAT16), and a scan of the root folder for .wav and .mp3 files.
+ *
+ * The scan keeps the names in a pool and sorts them by name, so tracks play in name order
+ * whatever order they were copied to the card. The sort is the one Windows Explorer shows:
+ * case-insensitive, with runs of digits compared as numbers ("2 x" before "10 x").
  */
 #include "media.h"
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 #include <ctype.h>
 #include "app_fatfs.h"
@@ -19,6 +24,8 @@
 extern Disk_drvTypeDef disk;
 
 #define CARD_DEBOUNCE_MS 200u   /* card must be in (or out) this long */
+#define MEDIA_MAX_TRACKS 512u   /* audio files listed from the root folder */
+#define MEDIA_NAME_POOL  16384u /* bytes for their names (about 40 bytes each typical) */
 
 static media_state_t s_state;
 static bool          s_changed;
@@ -27,7 +34,8 @@ static bool          s_card_level;
 static uint32_t      s_card_since;
 static bool          s_card_handled;
 static uint32_t      s_tracks;
-static char          s_first[_MAX_LFN + 1];
+static char          s_names[MEDIA_NAME_POOL];      /* names, each '\0'-terminated */
+static uint16_t      s_order[MEDIA_MAX_TRACKS];     /* offsets into s_names, sorted by name */
 
 static void set_state(media_state_t st)
 {
@@ -53,6 +61,50 @@ static bool is_audio(const char *name)
   return strcmp(ext, "wav") == 0 || strcmp(ext, "mp3") == 0;
 }
 
+/* Explorer-style name order: case-insensitive, digit runs compared by value. */
+static int name_cmp(const char *a, const char *b)
+{
+  while (*a != '\0' && *b != '\0')
+  {
+    if (isdigit((unsigned char)*a) && isdigit((unsigned char)*b))
+    {
+      while (*a == '0' && isdigit((unsigned char)a[1])) { a++; }
+      while (*b == '0' && isdigit((unsigned char)b[1])) { b++; }
+      size_t la = 0, lb = 0;
+      while (isdigit((unsigned char)a[la])) { la++; }
+      while (isdigit((unsigned char)b[lb])) { lb++; }
+      if (la != lb)
+      {
+        return la < lb ? -1 : 1;                 /* fewer digits: smaller number */
+      }
+      const int c = strncmp(a, b, la);
+      if (c != 0)
+      {
+        return c;
+      }
+      a += la;
+      b += lb;
+    }
+    else
+    {
+      const int ca = tolower((unsigned char)*a);
+      const int cb = tolower((unsigned char)*b);
+      if (ca != cb)
+      {
+        return ca - cb;
+      }
+      a++;
+      b++;
+    }
+  }
+  return (int)(unsigned char)*a - (int)(unsigned char)*b;
+}
+
+static int order_cmp(const void *x, const void *y)
+{
+  return name_cmp(&s_names[*(const uint16_t *)x], &s_names[*(const uint16_t *)y]);
+}
+
 static void unmount(void)
 {
   f_mount(NULL, USERPath, 0);
@@ -63,7 +115,6 @@ static void unmount(void)
     disk.is_initialized[drv] = 0;
   }
   s_tracks = 0;
-  s_first[0] = '\0';
 }
 
 static void mount_and_scan(void)
@@ -86,6 +137,7 @@ static void mount_and_scan(void)
                    (USERFatFs.fs_type == FS_FAT16) ? "FAT16" : "FAT12";
   printf("[sd] %s card, %lu MB, %s\r\n", sd_type_name(sd_type()), (unsigned long)mb, fs);
 
+  uint32_t used = 0, dropped = 0;
   fr = f_opendir(&dir, USERPath);
   while (fr == FR_OK)
   {
@@ -98,12 +150,15 @@ static void mount_and_scan(void)
     {
       continue;
     }
-    if (s_tracks == 0u)
+    const size_t len = strlen(fi.fname) + 1u;
+    if (s_tracks >= MEDIA_MAX_TRACKS || used + len > MEDIA_NAME_POOL)
     {
-      strncpy(s_first, fi.fname, sizeof s_first - 1u);
+      dropped++;
+      continue;
     }
-    s_tracks++;
-    printf("[sd]   %s (%lu bytes)\r\n", fi.fname, (unsigned long)fi.fsize);
+    memcpy(&s_names[used], fi.fname, len);
+    s_order[s_tracks++] = (uint16_t)used;
+    used += (uint32_t)len;
   }
   f_closedir(&dir);
   if (fr != FR_OK)
@@ -112,7 +167,16 @@ static void mount_and_scan(void)
     set_state(MEDIA_ERROR);
     return;
   }
-  printf("[sd] %lu audio file(s) in the root folder\r\n", (unsigned long)s_tracks);
+  if (dropped != 0u)
+  {
+    printf("[sd] track list full: %lu file(s) left out\r\n", (unsigned long)dropped);
+  }
+  qsort(s_order, s_tracks, sizeof s_order[0], order_cmp);
+  for (uint32_t i = 0; i < s_tracks; i++)
+  {
+    printf("[sd]   %3lu %s\r\n", (unsigned long)i + 1u, &s_names[s_order[i]]);
+  }
+  printf("[sd] %lu audio file(s) in the root folder, in name order\r\n", (unsigned long)s_tracks);
   set_state(MEDIA_READY);
 }
 
@@ -171,29 +235,12 @@ void media_poll(void)
 
 bool media_track_path(uint32_t index, char *path, uint32_t size)
 {
-  static DIR     dir;
-  static FILINFO fi;
-  uint32_t n = 0;
-  bool found = false;
-
-  if (s_state != MEDIA_READY || f_opendir(&dir, USERPath) != FR_OK)
+  if (s_state != MEDIA_READY || index >= s_tracks)
   {
     return false;
   }
-  while (!found && f_readdir(&dir, &fi) == FR_OK && fi.fname[0] != '\0')
-  {
-    if ((fi.fattrib & (AM_DIR | AM_HID | AM_SYS)) == 0u && is_audio(fi.fname))
-    {
-      if (n == index)
-      {
-        snprintf(path, size, "%s%s", USERPath, fi.fname);
-        found = true;
-      }
-      n++;
-    }
-  }
-  f_closedir(&dir);
-  return found;
+  const int n = snprintf(path, size, "%s%s", USERPath, &s_names[s_order[index]]);
+  return n > 0 && (uint32_t)n < size;
 }
 
 media_state_t media_state(void)
@@ -215,5 +262,5 @@ uint32_t media_track_count(void)
 
 const char *media_first_track(void)
 {
-  return s_first;
+  return s_tracks != 0u ? &s_names[s_order[0]] : "";
 }
