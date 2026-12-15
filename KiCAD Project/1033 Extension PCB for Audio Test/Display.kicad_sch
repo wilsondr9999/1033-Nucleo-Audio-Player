@@ -171,8 +171,7 @@
 			(symbol "[C] Murata Electronics GCM188R71H104KA57D_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762)
-						(xy 2.032 0.762)
+						(xy -2.032 0.762) (xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -184,8 +183,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762)
-						(xy 2.032 -0.762)
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -606,6 +604,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LCD"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ER-TFT0.96-4"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT0.96-4_Datasheet.pdf"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "0.96in 80x160 IPS TFT LCD module, ST7735S, 4-wire SPI, 8-pin 0.5mm FPC"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1.5"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "ER-TFT0.96-4"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr Name" "East Rising"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "ER-TFT0.96-4"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser PN" ""
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey PN" ""
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC PN" ""
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "[LCD] East Rising ER-TFT0.96-4_0_1"
+				(rectangle
+					(start -12.7 6.35)
+					(end 12.7 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "LCD Display 160x80"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "1033_Parts:[Q] Diodes Incorporated DMG2305UX-7"
 			(pin_names
 				(offset 0)
@@ -762,8 +926,7 @@
 			(symbol "[Q] Diodes Incorporated DMG2305UX-7_0_1"
 				(polyline
 					(pts
-						(xy 0.254 1.905)
-						(xy 0.254 -1.905)
+						(xy 0.254 1.905) (xy 0.254 -1.905)
 					)
 					(stroke
 						(width 0.254)
@@ -775,8 +938,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.254 0)
-						(xy -2.54 0)
+						(xy 0.254 0) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -788,8 +950,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 2.286)
-						(xy 0.762 1.27)
+						(xy 0.762 2.286) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -801,10 +962,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 1.778)
-						(xy 3.302 1.778)
-						(xy 3.302 -1.778)
-						(xy 0.762 -1.778)
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -816,8 +974,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 0.508)
-						(xy 0.762 -0.508)
+						(xy 0.762 0.508) (xy 0.762 -0.508)
 					)
 					(stroke
 						(width 0.254)
@@ -829,8 +986,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 -1.27)
-						(xy 0.762 -2.286)
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
 					)
 					(stroke
 						(width 0.254)
@@ -853,10 +1009,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.286 0)
-						(xy 1.27 0.381)
-						(xy 1.27 -0.381)
-						(xy 2.286 0)
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
 					)
 					(stroke
 						(width 0)
@@ -868,8 +1021,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 2.54)
-						(xy 2.54 1.778)
+						(xy 2.54 2.54) (xy 2.54 1.778)
 					)
 					(stroke
 						(width 0)
@@ -903,9 +1055,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -2.54)
-						(xy 2.54 0)
-						(xy 0.762 0)
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
 					)
 					(stroke
 						(width 0)
@@ -917,8 +1067,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.921 -0.381)
-						(xy 3.683 -0.381)
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
 					)
 					(stroke
 						(width 0)
@@ -930,10 +1079,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.302 -0.381)
-						(xy 2.921 0.254)
-						(xy 3.683 0.254)
-						(xy 3.302 -0.381)
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
 					)
 					(stroke
 						(width 0)
@@ -945,6 +1091,383 @@
 				)
 			)
 			(symbol "[Q] Diodes Incorporated DMG2305UX-7_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "1033_Parts:[Q] Diodes Incorporated DMP2045U-7"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DMP2045U-7"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "1033_Parts:[Q] Diodes Incorporated DMP2045U-7"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP2045U.pdf"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "MOSFET P-CH 20V 4.3A SOT23"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1.15"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "DMP2045U-7"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr Name" "Diodes Incorporated"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "DMP2045U-7"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser PN" "621-DMP2045U-7"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey PN" "DMP2045U-7DICT-ND"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC PN" "C459541"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "DMP2045U-7"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "[Q] Diodes Incorporated DMP2045U-7_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "[Q] Diodes Incorporated DMP2045U-7_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -1158,8 +1681,7 @@
 			(symbol "[R] Vishay Dale CRCW060310K0FKEA_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286)
-						(xy 0 2.54)
+						(xy 0 2.286) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1171,11 +1693,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286)
-						(xy 1.016 1.905)
-						(xy 0 1.524)
-						(xy -1.016 1.143)
-						(xy 0 0.762)
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -1187,11 +1705,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762)
-						(xy 1.016 0.381)
-						(xy 0 0)
-						(xy -1.016 -0.381)
-						(xy 0 -0.762)
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1203,11 +1717,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762)
-						(xy 1.016 -1.143)
-						(xy 0 -1.524)
-						(xy -1.016 -1.905)
-						(xy 0 -2.286)
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -1219,8 +1729,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.286)
-						(xy 0 -2.54)
+						(xy 0 -2.286) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1427,8 +1936,7 @@
 			(symbol "[R] Vishay Dale CRCW060315R0FKEA_0_1"
 				(polyline
 					(pts
-						(xy 0 2.286)
-						(xy 0 2.54)
+						(xy 0 2.286) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1440,11 +1948,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.286)
-						(xy 1.016 1.905)
-						(xy 0 1.524)
-						(xy -1.016 1.143)
-						(xy 0 0.762)
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
 					)
 					(stroke
 						(width 0)
@@ -1456,11 +1960,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762)
-						(xy 1.016 0.381)
-						(xy 0 0)
-						(xy -1.016 -0.381)
-						(xy 0 -0.762)
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1472,11 +1972,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762)
-						(xy 1.016 -1.143)
-						(xy 0 -1.524)
-						(xy -1.016 -1.905)
-						(xy 0 -2.286)
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -1488,8 +1984,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.286)
-						(xy 0 -2.54)
+						(xy 0 -2.286) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1622,12 +2117,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -1660,567 +2150,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "1033_Parts:[Q] Diodes Incorporated DMP2045U-7"
-			(pin_names
-				(offset 0)
-				(hide yes)
+	)
+	(text "J2 pin numbering is reversed from the display's:\ndisplay pin N mates with J2 pin 9-N\n(LEDA = display 1 = J2 8 ... CS = display 8 = J2 1).\nMolex 52745 numbers circuit 1 on the left looking\ninto the slot; the ER-TFT0.96-4 FPC (contacts on the\ndisplay-face side, inserted face up) has pin 1 on the right."
+		(exclude_from_sim no)
+		(at 189.23 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "DMP2045U-7"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "1033_Parts:[Q] Diodes Incorporated DMP2045U-7"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP2045U.pdf"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "MOSFET P-CH 20V 4.3A SOT23"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "1.15"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Spec" "DMP2045U-7"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr Name" "Diodes Incorporated"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr PN" "DMP2045U-7"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser PN" "621-DMP2045U-7"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Digikey PN" "DMP2045U-7DICT-ND"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC PN" "C459541"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "DMP2045U-7"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "[Q] Diodes Incorporated DMP2045U-7_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905)
-						(xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0)
-						(xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286)
-						(xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.778)
-						(xy 3.302 1.778)
-						(xy 3.302 -1.778)
-						(xy 0.762 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508)
-						(xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27)
-						(xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0)
-						(xy 1.27 0.381)
-						(xy 1.27 -0.381)
-						(xy 2.286 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54)
-						(xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54)
-						(xy 2.54 0)
-						(xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 -0.381)
-						(xy 3.683 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -0.381)
-						(xy 2.921 0.254)
-						(xy 3.683 0.254)
-						(xy 3.302 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "[Q] Diodes Incorporated DMP2045U-7_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+			(justify left top)
 		)
-		(symbol "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LCD"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ER-TFT0.96-4"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT0.96-4_Datasheet.pdf"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "0.96in 80x160 IPS TFT LCD module, ST7735S, 4-wire SPI, 8-pin 0.5mm FPC"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "1.5"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Spec" "ER-TFT0.96-4"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr Name" "East Rising"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfr PN" "ER-TFT0.96-4"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mouser PN" ""
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Digikey PN" ""
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC PN" ""
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "[LCD] East Rising ER-TFT0.96-4_0_1"
-				(rectangle
-					(start -12.7 6.35)
-					(end 12.7 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "LCD Display 160x80"
-					(at 0 0 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(uuid "d2518d6c-3fa1-46ec-85c8-7f839f8dede8")
 	)
 	(junction
 		(at 175.26 88.9)
@@ -2266,8 +2206,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 104.14)
-			(xy 162.56 104.14)
+			(xy 144.78 104.14) (xy 162.56 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2277,8 +2216,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 95.25)
-			(xy 167.64 88.9)
+			(xy 167.64 95.25) (xy 167.64 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2288,8 +2226,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 114.3)
-			(xy 132.08 114.3)
+			(xy 162.56 114.3) (xy 132.08 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2299,8 +2236,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 81.28)
-			(xy 114.3 77.47)
+			(xy 114.3 81.28) (xy 114.3 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2310,8 +2246,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 109.22)
-			(xy 132.08 109.22)
+			(xy 162.56 109.22) (xy 132.08 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2321,8 +2256,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 119.38)
-			(xy 132.08 119.38)
+			(xy 162.56 119.38) (xy 132.08 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2332,8 +2266,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 93.98)
-			(xy 144.78 101.6)
+			(xy 144.78 93.98) (xy 144.78 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2343,8 +2276,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 116.84)
-			(xy 162.56 116.84)
+			(xy 114.3 116.84) (xy 162.56 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2354,8 +2286,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 93.98)
-			(xy 114.3 93.98)
+			(xy 106.68 93.98) (xy 114.3 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2365,8 +2296,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 88.9)
-			(xy 172.72 88.9)
+			(xy 170.18 88.9) (xy 172.72 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2376,8 +2306,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 77.47)
-			(xy 114.3 77.47)
+			(xy 121.92 77.47) (xy 114.3 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2387,8 +2316,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 88.9)
-			(xy 114.3 93.98)
+			(xy 114.3 88.9) (xy 114.3 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2398,8 +2326,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 104.14)
-			(xy 144.78 134.62)
+			(xy 144.78 104.14) (xy 144.78 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2409,8 +2336,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 134.62)
-			(xy 139.7 134.62)
+			(xy 144.78 134.62) (xy 139.7 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2420,8 +2346,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 88.9)
-			(xy 184.15 88.9)
+			(xy 175.26 88.9) (xy 184.15 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2431,8 +2356,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 116.84)
-			(xy 114.3 93.98)
+			(xy 114.3 116.84) (xy 114.3 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2442,8 +2366,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 132.08)
-			(xy 139.7 135.89)
+			(xy 139.7 132.08) (xy 139.7 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2453,8 +2376,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 88.9)
-			(xy 175.26 88.9)
+			(xy 172.72 88.9) (xy 175.26 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2464,8 +2386,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 86.36)
-			(xy 121.92 77.47)
+			(xy 121.92 86.36) (xy 121.92 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2475,8 +2396,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 101.6)
-			(xy 162.56 101.6)
+			(xy 144.78 101.6) (xy 162.56 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2486,8 +2406,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 88.9)
-			(xy 170.18 95.25)
+			(xy 170.18 88.9) (xy 170.18 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2497,8 +2416,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 106.68)
-			(xy 132.08 106.68)
+			(xy 162.56 106.68) (xy 132.08 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2508,8 +2426,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 93.98)
-			(xy 116.84 93.98)
+			(xy 114.3 93.98) (xy 116.84 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2519,8 +2436,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 111.76)
-			(xy 132.08 111.76)
+			(xy 162.56 111.76) (xy 132.08 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2530,8 +2446,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 116.84)
-			(xy 139.7 124.46)
+			(xy 139.7 116.84) (xy 139.7 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2541,8 +2456,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 93.98)
-			(xy 132.08 93.98)
+			(xy 127 93.98) (xy 132.08 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2552,8 +2466,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 95.25)
-			(xy 175.26 88.9)
+			(xy 175.26 95.25) (xy 175.26 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2563,8 +2476,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 77.47)
-			(xy 106.68 77.47)
+			(xy 114.3 77.47) (xy 106.68 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2574,8 +2486,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 88.9)
-			(xy 170.18 88.9)
+			(xy 167.64 88.9) (xy 170.18 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2585,8 +2496,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 93.98)
-			(xy 144.78 93.98)
+			(xy 139.7 93.98) (xy 144.78 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2596,8 +2506,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 88.9)
-			(xy 172.72 95.25)
+			(xy 172.72 88.9) (xy 172.72 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2607,24 +2516,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 88.9)
-			(xy 184.15 135.89)
+			(xy 184.15 88.9) (xy 184.15 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fd510c58-3673-4873-a94b-4cf04140d11d")
-	)
-	(text "J2 pin numbering is reversed from the display's:\ndisplay pin N mates with J2 pin 9-N\n(LEDA = display 1 = J2 8 ... CS = display 8 = J2 1).\nMolex 52745 numbers circuit 1 on the left looking\ninto the slot; the ER-TFT0.96-4 FPC (contacts on the\ndisplay-face side, inserted face up) has pin 1 on the right."
-		(at 189.23 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "d2518d6c-3fa1-46ec-85c8-7f839f8dede8")
 	)
 	(global_label "3V3"
 		(shape input)
@@ -2715,12 +2613,164 @@
 		(uuid "dc6cf3a6-ab98-4440-8b6d-9e65d38a808d")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 184.15 135.89 0)
+		(lib_id "1033_Parts:[LCD] East Rising ER-TFT0.96-4")
+		(at 212.09 133.35 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15290b29-9c50-4179-b952-1dba0fed9614")
+		(property "Reference" "LCD1"
+			(at 212.09 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ER-TFT0.96-4"
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
+			(at 212.09 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT0.96-4_Datasheet.pdf"
+			(at 212.09 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.96in 80x160 IPS TFT LCD module, ST7735S, 4-wire SPI, 8-pin 0.5mm FPC"
+			(at 212.09 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.5"
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "ER-TFT0.96-4"
+			(at 212.09 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr Name" "East Rising"
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "ER-TFT0.96-4"
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser PN" ""
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey PN" ""
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" ""
+			(at 212.09 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "1033 Extension PCB for Audio Test"
+				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/eda5812a-00e3-4a9a-b3f2-690f950d7372"
+					(reference "LCD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 184.15 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c9f5a53-d229-461b-b57c-e5c3707fb615")
 		(property "Reference" "#PWR040"
@@ -2777,8 +2827,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "3050f6a1-0230-4a58-a94b-5d03202e73e7")
 		)
@@ -2795,9 +2843,11 @@
 		(lib_id "1033_Parts:[C] Murata Electronics GCM188R71H104KA57D")
 		(at 139.7 128.27 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "593be1c6-1985-4c52-ac94-495b1ed8ea5d")
 		(property "Reference" "C10"
@@ -2932,8 +2982,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "dc35b875-cb81-4032-9f0f-f989e1bcf9d2")
 		)
@@ -2953,9 +3001,11 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060315R0FKEA")
 		(at 135.89 93.98 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c6bef75-c441-433c-a2c7-4cb986c55607")
 		(property "Reference" "R8"
@@ -3088,8 +3138,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "120c517f-a938-43e1-9ef7-be4c69255919")
 		)
@@ -3109,9 +3157,11 @@
 		(lib_id "power:GND")
 		(at 139.7 135.89 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "70328b9f-5896-4b20-b922-5d3eb7a9ff6d")
 		(property "Reference" "#PWR041"
@@ -3168,8 +3218,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "ceffc48c-a6b8-4769-8bf4-83bd7b5e8b09")
 		)
@@ -3187,9 +3235,11 @@
 		(at 170.18 110.49 0)
 		(mirror x)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "755ea4a1-76a8-4dfa-b13d-1d9ebbdc333a")
 		(property "Reference" "J2"
@@ -3322,8 +3372,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "3"
 			(uuid "282b24d4-8319-43bb-8071-4aeea5690e69")
 		)
@@ -3373,9 +3421,11 @@
 		(lib_id "1033_Parts:[Q] Diodes Incorporated DMP2045U-7")
 		(at 121.92 91.44 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "79719302-a5a4-4a79-afa1-2bd4c24b70b6")
 		(property "Reference" "Q2"
@@ -3510,8 +3560,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "2"
 			(uuid "81fd5ec0-fa55-42d1-8a1b-8d7ebc4ba4a3")
 		)
@@ -3534,9 +3582,11 @@
 		(lib_id "1033_Parts:[R] Vishay Dale CRCW060310K0FKEA")
 		(at 114.3 85.09 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1b0ce63-15d9-4540-8f7c-7a2ae71ed640")
 		(property "Reference" "R9"
@@ -3669,8 +3719,6 @@
 				)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
 		(pin "1"
 			(uuid "319b6082-1f3d-4491-becc-8b5abf122848")
 		)
@@ -3681,143 +3729,6 @@
 			(project "1033 Extension PCB for Audio Test"
 				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/eda5812a-00e3-4a9a-b3f2-690f950d7372"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "1033_Parts:[LCD] East Rising ER-TFT0.96-4")
-		(at 212.09 133.35 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "15290b29-9c50-4179-b952-1dba0fed9614")
-		(property "Reference" "LCD1"
-			(at 212.09 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ER-TFT0.96-4"
-			(at 212.09 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "1033_Parts:[LCD] East Rising ER-TFT0.96-4"
-			(at 212.09 133.35 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT0.96-4_Datasheet.pdf"
-			(at 212.09 133.35 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.96in 80x160 IPS TFT LCD module, ST7735S, 4-wire SPI, 8-pin 0.5mm FPC"
-			(at 212.09 133.35 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "1.5"
-			(at 212.09 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "ER-TFT0.96-4"
-			(at 212.09 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr Name" "East Rising"
-			(at 212.09 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr PN" "ER-TFT0.96-4"
-			(at 212.09 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser PN" ""
-			(at 212.09 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey PN" ""
-			(at 212.09 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" ""
-			(at 212.09 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "1033 Extension PCB for Audio Test"
-				(path "/60400b2d-85b0-4a79-91f0-f3ee16711cf0/eda5812a-00e3-4a9a-b3f2-690f950d7372"
-					(reference "LCD1")
 					(unit 1)
 				)
 			)
