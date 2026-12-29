@@ -39,6 +39,9 @@
 #define USBPD_NEGOTIATION_MS       2000u  /* soft reset to SNK_READY */
 #define USBPD_POLL_INTERVAL_MS     10u
 #define USBPD_MAX_ATTEMPTS         3u
+#define USBPD_I2C_RETRY_MS         100u   /* PE_FSM reads may fail this long before it is an error: on unplug the
+                                             STUSB4500 (VBUS-powered) stops answering before the 50 ms 3V3
+                                             debounce reports the extension off (bring-up 2026-12-28) */
 
 /* Alerts left unmasked: the same set as ST's usb_pd_init */
 #define USBPD_ALERT_MASK (uint8_t)(0xFFu & ~(STUSB_AL_PRT_STATUS | STUSB_AL_PD_TYPEC_STATUS | \
@@ -64,6 +67,8 @@ static uint32_t         s_last_poll;
 static uint8_t          s_ready_count;
 static uint8_t          s_attempts;   /* kept across power cycles, cleared on success */
 static volatile bool    s_alert_flag;
+static bool             s_i2c_failing;
+static uint32_t         s_i2c_fail_t0;
 
 static const uint32_t TARGET_PDO = STUSB_PDO_FIXED(USBPD_TARGET_MV, USBPD_TARGET_MA);
 
@@ -147,6 +152,28 @@ static void service_alert(void)
   }
 }
 
+/* PE_FSM read with a grace period: 1 = read, 0 = failed but still retrying, -1 = error reported */
+static int read_pe(uint8_t *pe, uint32_t now)
+{
+  if (stusb_read_pe_state(pe) == HAL_OK)
+  {
+    s_i2c_failing = false;
+    return 1;
+  }
+  if (!s_i2c_failing)
+  {
+    s_i2c_failing = true;
+    s_i2c_fail_t0 = now;
+  }
+  if (now - s_i2c_fail_t0 < USBPD_I2C_RETRY_MS)
+  {
+    return 0;
+  }
+  s_i2c_failing = false;
+  fail("PE_FSM read");
+  return -1;
+}
+
 /* Device found: configure PDOs and start the renegotiation, or skip it when not needed. */
 static void configure(void)
 {
@@ -221,6 +248,7 @@ void usbpd_start(void)
   s_t0 = HAL_GetTick();
   s_last_poll = s_t0 - USBPD_PROBE_INTERVAL_MS;
   s_alert_flag = false;
+  s_i2c_failing = false;
 }
 
 void usbpd_stop(void)
@@ -277,9 +305,8 @@ void usbpd_poll(void)
       {
         uint8_t pe = 0;
         s_last_poll = now;
-        if (stusb_read_pe_state(&pe) != HAL_OK)
+        if (read_pe(&pe, now) != 1)
         {
-          fail("PE_FSM read");
           break;
         }
         s_ready_count = (pe == STUSB_PE_SNK_READY) ? (uint8_t)(s_ready_count + 1u) : 0u;
@@ -317,9 +344,8 @@ void usbpd_poll(void)
     {
       uint8_t pe = 0;
       service_alert();
-      if (stusb_read_pe_state(&pe) != HAL_OK)
+      if (read_pe(&pe, now) != 1)
       {
-        fail("PE_FSM read");
         break;
       }
       if (pe != STUSB_PE_SNK_READY || now - s_t0 >= USBPD_LEAVE_READY_MS)
@@ -337,9 +363,8 @@ void usbpd_poll(void)
       {
         uint8_t pe = 0;
         s_last_poll = now;
-        if (stusb_read_pe_state(&pe) != HAL_OK)
+        if (read_pe(&pe, now) != 1)
         {
-          fail("PE_FSM read");
           break;
         }
         s_ready_count = (pe == STUSB_PE_SNK_READY) ? (uint8_t)(s_ready_count + 1u) : 0u;
