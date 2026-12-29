@@ -42,8 +42,8 @@ through the Morpho headers (CN7 / CN10), with several GND pins.
 | **Amplifier control** | TAS_PDN | PB14 | GPIO_Output, start low | Keeps the amp powered down until set up |
 | | TAS_FAULT | PC4 | GPIO_EXTI4, falling edge, pull-up | TAS5825P FAULTZ (open-drain) |
 | **USB PD** | PD_ALERT | PC3 | GPIO_EXTI3, falling edge, pull-up | STUSB4500 ALERT# (open-drain) |
-| **Buttons** | BTN_NEXT | PC0 | GPIO_EXTI0, falling edge, pull-up | Next Track: SW1, silkscreen "Next". Swapped in firmware 2026-12-28 (the silkscreen labels were on the other switches); the schematic still names this net BTN_PLAY until it is relabelled |
-| | BTN_PLAY | PC1 | GPIO_EXTI1, falling edge, pull-up | Play/Pause: SW2, silkscreen "Play/Pause" (schematic net still BTN_NEXT, see above) |
+| **Buttons** | BTN_NEXT | PC0 | GPIO_EXTI0, falling edge, pull-up | Next Track: SW1, silkscreen "Next". Swapped with BTN_PLAY on 2026-12-28 in firmware and schematic net names (the silkscreen labels were on the other switches); copper unchanged |
+| | BTN_PLAY | PC1 | GPIO_EXTI1, falling edge, pull-up | Play/Pause: SW2, silkscreen "Play/Pause" |
 | **Rotary encoder (SW3, Bourns PEC11R-4220K-S0024)** | ENC_A | PA0 (CN7-28) | TIM2_CH1, Encoder Mode TI1 and TI2 | Bourns suggested filter on the board: 10 kΩ pull-up to the extension 3V3, 10 kΩ series, 10 nF to GND (τ ≈ 100 µs). 24 pulses and 24 detents per turn, so one full quadrature cycle (4 counts) per detent: divide the count by 4 |
 | | ENC_B | PA1 (CN7-30) | TIM2_CH2 | Same filter as ENC_A. Swap A/B in firmware (or set the TI1 polarity inverted) if clockwise counts down |
 | | ENC_SW | PB5 (CN10-29) | GPIO_EXTI5, falling edge, pull-up | Push switch: same RC debounce as the buttons (10 kΩ pull-up, 100 nF, 1 kΩ series). Low = pressed |

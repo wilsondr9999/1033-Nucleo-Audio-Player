@@ -6157,7 +6157,7 @@
 		(uuid "ff4fe78a-7ebe-4780-aaaa-4eac588b60c9")
 	)
 	(label "BTN_PLAY"
-		(at 60.96 99.06 0)
+		(at 60.96 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6177,7 +6177,7 @@
 		(uuid "331b33ab-4ea2-45e2-a0b2-c855cd7ba402")
 	)
 	(label "BTN_NEXT"
-		(at 60.96 96.52 0)
+		(at 60.96 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6197,7 +6197,7 @@
 		(uuid "4cd38fef-9791-48b0-bcbe-d3b7049941ab")
 	)
 	(label "BTN_NEXT"
-		(at 110.49 144.78 180)
+		(at 110.49 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6217,7 +6217,7 @@
 		(uuid "5f6ad495-d905-4e69-80be-ff6375144066")
 	)
 	(label "BTN_PLAY"
-		(at 110.49 101.6 180)
+		(at 110.49 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
