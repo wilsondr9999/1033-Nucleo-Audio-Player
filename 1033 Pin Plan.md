@@ -83,6 +83,14 @@ Implemented in `Core/Src/ext_power.c` (2026-12-13):
   re-initialised, PB6 back on TIM4_CH1 at 0 % duty
   (pin high with the inverted polarity, so the backlight is off). LCD_RST and TAS_PDN stay low until their
   drivers release them.
+- **Back-powering (found in bring-up, 2026-12-28):** with the board unplugged but the Nucleo powered, the
+  active lines (SD_CS, LCD_CS, SPI3 MOSI idling high, the internal pull-ups) fed an initialised SD card and
+  the display through their input clamp diodes and held the extension 3V3 at 2.65 V: EXT_3V3_SENSE stayed
+  high, so the firmware never went idle and the rail never fell (3V3 LED on, display dim). The STUSB4500 is
+  powered from VBUS only, so firmware now treats "STUSB4500 not answering on I2C while EXT_3V3_SENSE is high"
+  as VBUS gone: every signal goes idle until the sense drops (`ext_power_force_off()`). If the sense stays
+  high for 1 s with everything idle, the 3V3 is real: start-up runs again and shows the PD error, with no
+  further forced off until the sense has gone low. A later board revision could sense VBUS directly.
 
 No series resistors on the Morpho signal lines (decided 2026-12-12, after checking DS12288 Rev 6):
 - Every MCU pin used is FT or TT (PA0, PA1, PA4–PA7, PB0, PB12–PB15, PC1, PC3: TT_a; PC0, PC2: FT_a; PC4: FT_fa;

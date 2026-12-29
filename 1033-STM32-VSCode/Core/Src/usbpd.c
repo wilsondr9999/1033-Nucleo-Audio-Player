@@ -69,6 +69,7 @@ static uint8_t          s_attempts;   /* kept across power cycles, cleared on su
 static volatile bool    s_alert_flag;
 static bool             s_i2c_failing;
 static bool             s_renegotiating; /* Soft_Reset sent, contract not settled yet */
+static bool             s_no_answer;     /* the STUSB4500 stopped answering on I2C (VBUS gone) */
 static uint32_t         s_i2c_fail_t0;
 
 static const uint32_t TARGET_PDO = STUSB_PDO_FIXED(USBPD_TARGET_MV, USBPD_TARGET_MA);
@@ -110,6 +111,14 @@ static void fail(const char *what)
   finish(USBPD_RESULT_ERROR);
 }
 
+/* The STUSB4500 is powered from VBUS only: no I2C answer means VBUS is gone, even if the
+   3V3 sense still reads high (back-powering through the I/O lines, bring-up 2026-12-28) */
+static void fail_no_answer(const char *what)
+{
+  s_no_answer = true;
+  fail(what);
+}
+
 static bool read_contract(void)
 {
   uint32_t rdo;
@@ -128,7 +137,7 @@ static void evaluate(const char *when)
 {
   if (!read_contract())
   {
-    fail("RDO read");
+    fail_no_answer("RDO read");
     return;
   }
   print_contract(when);
@@ -172,7 +181,7 @@ static int read_pe(uint8_t *pe, uint32_t now)
     return 0;
   }
   s_i2c_failing = false;
-  fail("PE_FSM read");
+  fail_no_answer("PE_FSM read");
   return -1;
 }
 
@@ -188,7 +197,7 @@ static void configure(void)
       stusb_read_snk_pdo(1, &pdo[0]) != HAL_OK || stusb_read_snk_pdo(2, &pdo[1]) != HAL_OK ||
       stusb_read_snk_pdo(3, &pdo[2]) != HAL_OK || !read_contract())
   {
-    fail("I2C read during configuration");
+    fail_no_answer("I2C read during configuration");
     return;
   }
   if (!attached)
@@ -252,6 +261,7 @@ void usbpd_start(void)
   s_last_poll = s_t0 - USBPD_PROBE_INTERVAL_MS;
   s_alert_flag = false;
   s_i2c_failing = false;
+  s_no_answer = false;
 }
 
 void usbpd_stop(void)
@@ -263,6 +273,7 @@ void usbpd_stop(void)
   s_state = ST_IDLE;
   s_result = USBPD_RESULT_NONE;
   s_renegotiating = false;
+  s_no_answer = false;
 }
 
 void usbpd_on_alert(void)
@@ -299,7 +310,7 @@ void usbpd_poll(void)
         }
         else if (now - s_t0 >= USBPD_PROBE_TIMEOUT_MS)
         {
-          fail("STUSB4500 does not answer at 0x28");
+          fail_no_answer("STUSB4500 does not answer at 0x28");
         }
       }
       break;
@@ -398,6 +409,11 @@ void usbpd_poll(void)
       service_alert();
       break;
   }
+}
+
+bool usbpd_no_answer(void)
+{
+  return s_no_answer;
 }
 
 usbpd_result_t usbpd_result(void)

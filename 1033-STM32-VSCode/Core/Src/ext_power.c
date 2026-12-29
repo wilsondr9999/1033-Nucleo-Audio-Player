@@ -23,10 +23,12 @@
  *    so the backlight P-FET Q2 is off.
  */
 #include "ext_power.h"
+#include <stdio.h>
 #include "main.h"
 
 #define EXT_ON_DEBOUNCE_MS  50u  /* 3V3 must be stable high this long */
 #define EXT_OFF_DEBOUNCE_MS 1u   /* and low this long to count as gone */
+#define EXT_FORCED_MAX_MS   1000u /* forced off: give up waiting for the sense to drop after this */
 
 extern I2C_HandleTypeDef hi2c3;
 extern TIM_HandleTypeDef htim4;
@@ -34,6 +36,9 @@ extern TIM_HandleTypeDef htim4;
 static bool     s_on;
 static bool     s_level;
 static uint32_t s_level_since;
+static bool     s_forced;        /* forced off, waiting for the sense to drop */
+static uint32_t s_forced_since;
+static bool     s_force_inhibit; /* a forced off timed out: no more until the sense really drops */
 
 static void set_pull(GPIO_TypeDef *port, uint16_t pin, uint32_t pull)
 {
@@ -143,6 +148,19 @@ bool ext_power_sense_high(void)
   return read_sense();
 }
 
+bool ext_power_force_off(void)
+{
+  if (!s_on || s_force_inhibit)
+  {
+    return false;
+  }
+  s_on = false;
+  set_idle();
+  s_forced = true;
+  s_forced_since = HAL_GetTick();
+  return true;
+}
+
 ext_event_t ext_power_poll(void)
 {
   const uint32_t now = HAL_GetTick();
@@ -154,6 +172,30 @@ ext_event_t ext_power_poll(void)
     s_level_since = now;
   }
   const uint32_t stable_ms = now - s_level_since;
+
+  if (!s_level)
+  {
+    s_force_inhibit = false;
+  }
+  if (s_forced)
+  {
+    if (!s_level && stable_ms >= EXT_OFF_DEBOUNCE_MS)
+    {
+      s_forced = false;                   /* the rail collapsed: normal start-up from here */
+      printf("[pwr] extension 3V3 dropped with all signals idle\r\n");
+    }
+    else if (now - s_forced_since >= EXT_FORCED_MAX_MS)
+    {
+      s_forced = false;                   /* the 3V3 is really there: start up again */
+      s_force_inhibit = true;
+      printf("[pwr] extension 3V3 still present after %u ms idle: starting up again\r\n",
+             (unsigned)EXT_FORCED_MAX_MS);
+    }
+    else
+    {
+      return EXT_EVT_NONE;
+    }
+  }
 
   if (!s_on && s_level && stable_ms >= EXT_ON_DEBOUNCE_MS)
   {

@@ -6,6 +6,7 @@
 #ifndef USBPD_H
 #define USBPD_H
 
+#include <stdbool.h>
 #include <stdint.h>
 
 typedef enum
@@ -29,6 +30,7 @@ void           usbpd_stop(void);       /* call when it goes away */
 void           usbpd_poll(void);       /* call from the main loop */
 void           usbpd_on_alert(void);   /* call from the PD_Alert EXTI callback */
 usbpd_result_t usbpd_result(void);
+bool           usbpd_no_answer(void);  /* STUSB4500 stopped answering on I2C: VBUS is gone */
 const usbpd_contract_t *usbpd_contract(void);
 const char    *usbpd_result_name(usbpd_result_t r);
 

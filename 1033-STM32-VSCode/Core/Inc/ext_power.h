@@ -24,5 +24,7 @@ ext_event_t ext_power_poll(void);       /* call from the main loop */
 bool        ext_power_is_on(void);
 bool        ext_power_sense_high(void);  /* raw pin level, for drivers to stop writing at once */
 void        ext_power_on_edge(void);    /* call from the PC2 EXTI callback */
+bool        ext_power_force_off(void);  /* idle every signal until the sense drops (back-powering);
+                                           false if not on, or a forced off already timed out */
 
 #endif /* EXT_POWER_H */

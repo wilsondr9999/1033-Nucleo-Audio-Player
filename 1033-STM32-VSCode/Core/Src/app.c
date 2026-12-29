@@ -119,6 +119,15 @@ void app_poll(void)
   }
 
   usbpd_poll();
+  if (usbpd_no_answer() && ext_power_is_on() && ext_power_force_off())
+  {
+    /* VBUS is gone but the 3V3 sense still reads high: the I/O lines (SD card, display)
+       are holding the rail up. Idle everything so it can collapse (bring-up 2026-12-28). */
+    printf("[pwr] STUSB4500 not answering with 3V3 sense high: back-powering suspected, all extension signals idle\r\n");
+    lcd_off();
+    usbpd_stop();
+    media_power_off();
+  }
   media_poll();
 
   const uint32_t now = HAL_GetTick();
