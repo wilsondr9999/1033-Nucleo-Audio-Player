@@ -15,6 +15,8 @@
 
 #define TAS_I2C_ADDR_7BIT 0x4Cu
 
+uint32_t tas_wake_ms(void);   /* PDN high to first I2C answer at the last tas_start() */
+
 /* Volume limits for tas_set_volume (dB x 2, i.e. half-dB steps) */
 #define TAS_VOL_MAX_HALF_DB   0      /* 0 dB digital: full scale reaches the AGAIN limit */
 #define TAS_VOL_MIN_HALF_DB   (-160) /* -80 dB */
