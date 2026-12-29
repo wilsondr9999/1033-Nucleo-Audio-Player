@@ -134,9 +134,11 @@ void app_poll(void)
     /* VBUS is gone but the 3V3 sense still reads high: the I/O lines (SD card, display)
        are holding the rail up. Idle everything so it can collapse (bring-up 2026-12-28). */
     printf("[pwr] STUSB4500 not answering with 3V3 sense high: back-powering suspected, all extension signals idle\r\n");
+    player_power_lost();   /* same clean-up as EXT_EVT_OFF */
     lcd_off();
     usbpd_stop();
     media_power_off();
+    s_btn_play = s_btn_next = s_amp_fault = false;
   }
   media_poll();
 
