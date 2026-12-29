@@ -4,6 +4,9 @@
  *
  * On every extension power-up:
  *  1. Wait until the STUSB4500 answers on I2C3 (device ID 0x25 or 0x21).
+ *  1a. Let its own start-up negotiation finish: wait for PE_SNK_READY, up to
+ *     USBPD_SETTLE_MS. If there is still no contract then (RDO 0), the source is USB-C
+ *     without PD (5 V only): report incompatible, without PDO writes or Soft_Reset.
  *  2. Write sink PDO2 and PDO3 = 20 V / 2.5 A into its working registers (NVM untouched)
  *     and set 3 active PDOs. PDO1 stays 5 V, as USB PD requires.
  *  3. Send a Soft_Reset message, so the source re-sends its capabilities and the
@@ -31,6 +34,7 @@
 #define USBPD_TARGET_MA            2500u
 #define USBPD_PROBE_INTERVAL_MS    20u
 #define USBPD_PROBE_TIMEOUT_MS     500u
+#define USBPD_SETTLE_MS            1500u  /* STUSB4500 found to its own start-up contract (bring-up 2026-12-28) */
 #define USBPD_LEAVE_READY_MS       100u   /* time allowed for PE_FSM to leave SNK_READY after the soft reset */
 #define USBPD_NEGOTIATION_MS       2000u  /* soft reset to SNK_READY */
 #define USBPD_POLL_INTERVAL_MS     10u
@@ -46,6 +50,7 @@ typedef enum
 {
   ST_IDLE = 0,
   ST_PROBE,
+  ST_WAIT_SETTLE,
   ST_WAIT_LEAVE_READY,
   ST_WAIT_READY,
   ST_DONE
@@ -256,11 +261,54 @@ void usbpd_poll(void)
             break;
           }
           printf("[pd] STUSB4500 found (ID 0x%02X) after %lu ms\r\n", id, (unsigned long)(now - s_t0));
-          configure();
+          s_state = ST_WAIT_SETTLE;
+          s_t0 = now;
+          s_ready_count = 0;
         }
         else if (now - s_t0 >= USBPD_PROBE_TIMEOUT_MS)
         {
           fail("STUSB4500 does not answer at 0x28");
+        }
+      }
+      break;
+
+    case ST_WAIT_SETTLE:
+      if (now - s_last_poll >= USBPD_POLL_INTERVAL_MS)
+      {
+        uint8_t pe = 0;
+        s_last_poll = now;
+        if (stusb_read_pe_state(&pe) != HAL_OK)
+        {
+          fail("PE_FSM read");
+          break;
+        }
+        s_ready_count = (pe == STUSB_PE_SNK_READY) ? (uint8_t)(s_ready_count + 1u) : 0u;
+        if (s_ready_count >= 2u)
+        {
+          printf("[pd] start-up contract after %lu ms\r\n", (unsigned long)(now - s_t0));
+          configure();
+        }
+        else if (now - s_t0 >= USBPD_SETTLE_MS)
+        {
+          if (!read_contract())
+          {
+            fail("RDO read");
+            break;
+          }
+          if (s_contract.rdo == 0u)
+          {
+            printf("[pd] no PD contract after %u ms (PE_FSM 0x%02X): USB-C supply without PD, 5 V only\r\n",
+                   (unsigned)USBPD_SETTLE_MS, pe);
+            print_contract("contract");
+            (void)stusb_clear_alerts(NULL);    /* start-up alerts are settled by this decision */
+            s_alert_flag = false;
+            finish(USBPD_RESULT_INCOMPATIBLE);
+          }
+          else
+          {
+            printf("[pd] PE_FSM 0x%02X after %u ms, contract present: continuing\r\n", pe, (unsigned)USBPD_SETTLE_MS);
+            configure();
+          }
         }
       }
       break;
@@ -303,7 +351,16 @@ void usbpd_poll(void)
         else if (now - s_t0 >= USBPD_NEGOTIATION_MS)
         {
           printf("[pd] PE_FSM 0x%02X after %u ms\r\n", pe, (unsigned)USBPD_NEGOTIATION_MS);
-          fail("negotiation timeout");
+          if (read_contract() && s_contract.rdo == 0u)
+          {
+            /* No PD contract at all: a USB-C supply without PD, not a driver fault */
+            printf("[pd] no PD contract: USB-C supply without PD, 5 V only\r\n");
+            finish(USBPD_RESULT_INCOMPATIBLE);
+          }
+          else
+          {
+            fail("negotiation timeout");
+          }
         }
       }
       break;
