@@ -67,12 +67,12 @@ void Error_Handler(void);
 #define RCC_OSC_IN_GPIO_Port GPIOF
 #define RCC_OSC_OUT_Pin GPIO_PIN_1
 #define RCC_OSC_OUT_GPIO_Port GPIOF
-#define BTN_Play_Pin GPIO_PIN_0
-#define BTN_Play_GPIO_Port GPIOC
-#define BTN_Play_EXTI_IRQn EXTI0_IRQn
-#define BTN_Next_Pin GPIO_PIN_1
+#define BTN_Next_Pin GPIO_PIN_0
 #define BTN_Next_GPIO_Port GPIOC
-#define BTN_Next_EXTI_IRQn EXTI1_IRQn
+#define BTN_Next_EXTI_IRQn EXTI0_IRQn
+#define BTN_Play_Pin GPIO_PIN_1
+#define BTN_Play_GPIO_Port GPIOC
+#define BTN_Play_EXTI_IRQn EXTI1_IRQn
 #define PWR_Sense_Pin GPIO_PIN_2
 #define PWR_Sense_GPIO_Port GPIOC
 #define PWR_Sense_EXTI_IRQn EXTI2_IRQn
