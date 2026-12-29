@@ -17,6 +17,28 @@ static void fmt_time(char *buf, size_t n, uint32_t s)
   snprintf(buf, n, "%lu:%02lu", (unsigned long)(s / 60u), (unsigned long)(s % 60u));
 }
 
+static uint8_t s_backlight_pct = UI_BACKLIGHT_DEFAULT_PCT;
+
+void ui_set_backlight(uint8_t percent)
+{
+  s_backlight_pct = percent;
+  if (lcd_ready())
+  {
+    lcd_backlight(percent);
+  }
+}
+
+void ui_header(const char *text, lcd_color_t colour)
+{
+  if (!lcd_ready())
+  {
+    return;
+  }
+  const uint16_t paused_w = lcd_text_width("PAUSED", 1);
+  lcd_fill_rect(0, 2, (uint16_t)(LCD_W - paused_w - 2u), 12, LCD_BLACK);
+  lcd_text(0, 2, text, colour, LCD_BLACK, 1);
+}
+
 void ui_power_up(void)
 {
   if (!lcd_init())
@@ -25,7 +47,7 @@ void ui_power_up(void)
   }
   lcd_text_centered(14, "1033 Audio", LCD_WHITE, LCD_BLACK, 2);
   lcd_text_centered(48, "Checking USB-C supply", LCD_GREY, LCD_BLACK, 1);
-  lcd_backlight(UI_BACKLIGHT_DEFAULT_PCT);
+  lcd_backlight(s_backlight_pct);
 }
 
 void ui_show_supply(usbpd_result_t r, const usbpd_contract_t *c)

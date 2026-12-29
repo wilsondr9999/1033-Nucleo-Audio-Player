@@ -16,6 +16,7 @@
 #include "player.h"
 #include "st7735.h"
 #include "ui.h"
+#include "controls.h"
 #include "usbpd.h"
 
 #define BUTTON_LOCKOUT_MS 250u   /* ignore further presses this long (RC debounce is on the board) */
@@ -50,8 +51,8 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
     case BTN_Play_Pin:   s_btn_play = true;      break;
     case BTN_Next_Pin:   s_btn_next = true;      break;
     case Aud_FAULT_Pin:  s_amp_fault = true;     break;
+    case ENC_SW_Pin:     controls_on_switch();   break;
     default:
-      /* ENC_SW (PB5): volume/brightness control comes with the encoder step */
       break;
   }
 }
@@ -101,8 +102,9 @@ static void buttons_poll(uint32_t now)
 void app_init(void)
 {
   ext_power_init();
-  s_last_result = USBPD_RESULT_NONE;
   printf("\r\n1033 STM32 Audio: firmware start, waiting for extension 3V3\r\n");
+  controls_init();
+  s_last_result = USBPD_RESULT_NONE;
 }
 
 void app_poll(void)
@@ -115,6 +117,7 @@ void app_poll(void)
       printf("[lcd] %s\r\n", lcd_ready() ? "display ready" : "display init failed (3V3 lost)");
       usbpd_start();
       media_power_on();
+      controls_power_on();
       break;
     case EXT_EVT_OFF:
       printf("[pwr] extension 3V3 off: all extension signals idle\r\n");
@@ -122,6 +125,7 @@ void app_poll(void)
       lcd_off();
       usbpd_stop();
       media_power_off();
+      controls_power_off();
       s_btn_play = s_btn_next = s_amp_fault = false;
       break;
     default:
@@ -138,6 +142,7 @@ void app_poll(void)
     lcd_off();
     usbpd_stop();
     media_power_off();
+    controls_power_off();
     s_btn_play = s_btn_next = s_amp_fault = false;
   }
   media_poll();
@@ -180,5 +185,6 @@ void app_poll(void)
     player_on_fault();
   }
   buttons_poll(now);
+  controls_poll(now);
   player_poll();
 }

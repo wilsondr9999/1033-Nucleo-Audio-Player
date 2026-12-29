@@ -47,11 +47,13 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
     Core/Src/app.c
     Core/Src/audio_out.c
+    Core/Src/controls.c
     Core/Src/ext_power.c
     Core/Src/font6x12.c
     Core/Src/media.c
     Core/Src/player.c
     Core/Src/sd_spi.c
+    Core/Src/settings.c
     Core/Src/st7735.c
     Core/Src/stusb4500.c
     Core/Src/tas5825p.c

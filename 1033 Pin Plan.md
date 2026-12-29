@@ -68,6 +68,18 @@ brightness mode) was the user's decision:
   dark, and keep the maximum-duty cap given for LCD_BL above.
 - Save volume and brightness in flash, and restore them at start-up.
 
+Implemented in bring-up stage 6 (2026-12-28, `Core/Src/controls.c`, `Core/Src/settings.c`; tested on the board):
+- Encoder on TIM2 (PA0/PA1), 4 counts per detent, read in the main loop; ignored while the extension 3V3
+  is off (its pull-ups are unpowered) and resynchronised at power-on. `CONTROLS_ENC_INVERT` if the
+  direction is ever wrong (clockwise = up on this board).
+- Volume: 1 dB per detent, −60 dB to a **−6 dB cap** (`CONTROLS_VOL_CAP_HALF_DB`; Claude's conservative
+  choice, the 20 V PVDD limit is 0 dB). Shown in yellow on the playback screen's top line for 2 s.
+- Brightness: press ENC_SW; 10 levels on a gamma 2.2 curve, 4 % to the 80 % cap (level 8 = 50 %, the old
+  default); shown in cyan; press again or 5 s idle returns to volume.
+- Flash: last page of bank 2 (0x0807F800, dual-bank mode, 2 KB pages, so no stall of code in bank 1);
+  the linker script stops the program at 510K. 8-byte records appended, last valid one wins, page erased
+  when full. Saved 3 s after the last change, only if different; defaults −20 dB and level 8.
+
 ## Power-up rule (from the project plan)
 The firmware keeps every extension-board signal idle (outputs low or high-impedance) until EXT_3V3_SENSE
 is high, and returns them to idle when it goes low.
