@@ -68,6 +68,7 @@ static uint8_t          s_ready_count;
 static uint8_t          s_attempts;   /* kept across power cycles, cleared on success */
 static volatile bool    s_alert_flag;
 static bool             s_i2c_failing;
+static bool             s_renegotiating; /* Soft_Reset sent, contract not settled yet */
 static uint32_t         s_i2c_fail_t0;
 
 static const uint32_t TARGET_PDO = STUSB_PDO_FIXED(USBPD_TARGET_MV, USBPD_TARGET_MA);
@@ -95,6 +96,7 @@ static void finish(usbpd_result_t r)
 {
   s_result = r;
   s_state = (r == USBPD_RESULT_ERROR) ? ST_IDLE : ST_DONE;
+  s_renegotiating = false;
   if (r == USBPD_RESULT_OK_20V)
   {
     s_attempts = 0;
@@ -237,6 +239,7 @@ static void configure(void)
   }
   s_state = ST_WAIT_LEAVE_READY;
   s_t0 = HAL_GetTick();
+  s_renegotiating = true;
 }
 
 void usbpd_start(void)
@@ -253,12 +256,13 @@ void usbpd_start(void)
 
 void usbpd_stop(void)
 {
-  if (s_state == ST_WAIT_LEAVE_READY || s_state == ST_WAIT_READY)
+  if (s_renegotiating)
   {
     printf("[pd] power lost during negotiation (attempt %u)\r\n", s_attempts);
   }
   s_state = ST_IDLE;
   s_result = USBPD_RESULT_NONE;
+  s_renegotiating = false;
 }
 
 void usbpd_on_alert(void)
