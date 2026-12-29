@@ -1,0 +1,46 @@
+{
+  "_about": "Air pick parts tray overrides (airpick-parts-tray skill). L/W = outline across the lead tips, max tolerance, mm. stackable false = free leads that could bend: lies flat, one layer.",
+  "SWT0315-065025GSA": {
+    "stackable": false,
+    "L": 9.1,
+    "W": 6.05,
+    "H": 6.7,
+    "source": "GCT SWT0315 drawing A1: 8.8 +/-0.3 across the gull-wing leads, body 6.00 +/-0.05, H 6.50 +/-0.2"
+  },
+  "USB4105-GF-A-120": {
+    "stackable": false,
+    "L": 9.1,
+    "W": 8.0,
+    "H": 3.46,
+    "source": "GCT USB4105 drawing B4: shell 8.94 x 7.35 (+/-0.15 general), solder tails and shell stakes inside the 8.94 width; W allows for the rear tails (under 1 mm past the shell in the top view); height 3.31 + stake, BOM 3.46"
+  },
+  "0527450897": {
+    "stackable": false,
+    "L": 10.3,
+    "W": 5.1,
+    "H": 2.2,
+    "source": "Molex SD-52745-050: D 10.1 across the fitting nails (+/-0.2 general), 4.3 depth with actuator locked plus 0.5 terminal tails; height 2.0"
+  },
+  "MEM2061-01-188-00-A": {
+    "stackable": false,
+    "L": 15.7,
+    "W": 14.25,
+    "H": 2.13,
+    "source": "GCT MEM2061 drawing A1: 15.45 overall length incl. tails, 14.00 width (+/-0.25 general); height 1.88"
+  },
+  "DMP2045U-7": {
+    "stackable": true,
+    "source": "SOT23, short stiff leads: tip-sheet body size; cell is far larger",
+    "body_size_ok": true
+  },
+  "ESDA25W": {
+    "stackable": true,
+    "source": "SOT323, short stiff leads: tip-sheet body size; cell is far larger",
+    "body_size_ok": true
+  },
+  "TPS560430X3FDBVR": {
+    "stackable": true,
+    "source": "SOT-23-6, short stiff leads: tip-sheet body size; cell is far larger",
+    "body_size_ok": true
+  }
+}
