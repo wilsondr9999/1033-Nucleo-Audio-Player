@@ -10,6 +10,13 @@
 #include "app_fatfs.h"
 #include "ff.h"
 #include "sd_spi.h"
+#include "ff_gen_drv.h"
+
+/* ST's generated diskio.c calls the driver's disk_initialize only once per run
+   (disk.is_initialized latch), so a card re-inserted or re-powered was never
+   initialized again and every read failed (FatFs error 1; bring-up 2026-12-28).
+   unmount() clears the latch so each mount initializes the card. */
+extern Disk_drvTypeDef disk;
 
 #define CARD_DEBOUNCE_MS 200u   /* card must be in (or out) this long */
 
@@ -50,6 +57,11 @@ static void unmount(void)
 {
   f_mount(NULL, USERPath, 0);
   sd_deinit();
+  const unsigned drv = (unsigned)(USERPath[0] - '0');
+  if (drv < _VOLUMES)
+  {
+    disk.is_initialized[drv] = 0;
+  }
   s_tracks = 0;
   s_first[0] = '\0';
 }
