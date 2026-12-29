@@ -36,6 +36,7 @@ typedef enum
 
 bool        sd_card_present(void);
 sd_status_t sd_init(void);
+sd_status_t sd_last_init_status(void);   /* result of the last sd_init (FatFs keeps only pass/fail) */
 void        sd_deinit(void);            /* card removed or 3V3 gone */
 bool        sd_is_ready(void);
 sd_type_t   sd_type(void);

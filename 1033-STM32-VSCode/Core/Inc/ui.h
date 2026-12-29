@@ -26,6 +26,9 @@ void ui_sd_status(media_state_t st, uint32_t tracks);   /* bottom line of the Po
 void ui_now_playing(const char *title, uint32_t elapsed_s, uint32_t total_s);
 void ui_progress(uint32_t elapsed_s, uint32_t total_s);
 void ui_paused(bool paused);                 /* "PAUSED" marker on the playback screen */
+/* Amplifier die temperature band, centred on the time line: 0 = below 112 C, 1..4 = above
+   112 / 122 / 134 / 146 C (TAS5825P over-temperature warning levels). */
+void ui_amp_temp(uint8_t level);
 void ui_message(const char *title, const char *line, bool error);  /* full-screen message */
 
 #endif /* UI_H */

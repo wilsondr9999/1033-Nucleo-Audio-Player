@@ -18,6 +18,17 @@ static void fmt_time(char *buf, size_t n, uint32_t s)
 }
 
 static uint8_t s_backlight_pct = UI_BACKLIGHT_DEFAULT_PCT;
+static uint8_t s_amp_level;
+
+/* Temperature band between the elapsed and remaining times (the time line is redrawn each second). */
+static void draw_amp_temp(void)
+{
+  static const char *const txt[5] = { "<112C", ">112C", ">122C", ">134C", ">146C" };
+  const lcd_color_t col[5] = { LCD_GREY, LCD_YELLOW, LCD_RGB(255, 140, 0), LCD_RED, LCD_RED };
+  const uint8_t l = (s_amp_level > 4u) ? 4u : s_amp_level;
+  const uint16_t w = lcd_text_width(txt[l], 1);
+  lcd_text((uint16_t)((LCD_W - w) / 2u), TIME_Y, txt[l], col[l], LCD_BLACK, 1);
+}
 
 void ui_set_backlight(uint8_t percent)
 {
@@ -151,6 +162,16 @@ void ui_progress(uint32_t elapsed_s, uint32_t total_s)
   lcd_fill_rect(0, TIME_Y, LCD_W, 12, LCD_BLACK);
   lcd_text(0, TIME_Y, t, LCD_WHITE, LCD_BLACK, 1);
   lcd_text((uint16_t)(LCD_W - lcd_text_width(r, 1)), TIME_Y, r, LCD_WHITE, LCD_BLACK, 1);
+  draw_amp_temp();
+}
+
+void ui_amp_temp(uint8_t level)
+{
+  s_amp_level = level;
+  if (lcd_ready())
+  {
+    draw_amp_temp();
+  }
 }
 
 void ui_paused(bool paused)

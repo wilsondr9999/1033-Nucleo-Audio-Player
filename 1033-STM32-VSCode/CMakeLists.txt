@@ -51,6 +51,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/ext_power.c
     Core/Src/font6x12.c
     Core/Src/media.c
+    Core/Src/mp3.c
     Core/Src/player.c
     Core/Src/sd_spi.c
     Core/Src/settings.c
@@ -62,9 +63,13 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/wav.c
 )
 
+# minimp3 is decoded at -O2 in every build type: at -O0 a frame takes several times longer
+set_source_files_properties(Core/Src/mp3.c PROPERTIES COMPILE_OPTIONS "-O2")
+
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined include paths
+    Middlewares/Third_Party/minimp3
 )
 
 # Add project symbols (macros)

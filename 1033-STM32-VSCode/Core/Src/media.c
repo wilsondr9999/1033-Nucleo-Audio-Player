@@ -23,7 +23,13 @@
    unmount() clears the latch so each mount initializes the card. */
 extern Disk_drvTypeDef disk;
 
-#define CARD_DEBOUNCE_MS 200u   /* card must be in (or out) this long */
+#define CARD_DEBOUNCE_MS 200u   /* card must be out this long */
+/* The push-push slot signals card detect while the card is still moving (pushed past the latch,
+   then springing back), so a card must be in for longer before it is read, and a failed mount
+   is retried: an "SD card read error" was seen on 2026-12-28 that a re-insert cleared. */
+#define CARD_SETTLE_MS   500u   /* card must be in this long before the first mount */
+#define MOUNT_TRIES      3u
+#define MOUNT_RETRY_MS   500u
 #define MEDIA_MAX_TRACKS 512u   /* audio files listed from the root folder */
 #define MEDIA_NAME_POOL  16384u /* bytes for their names (about 40 bytes each typical) */
 
@@ -33,6 +39,7 @@ static bool          s_powered;
 static bool          s_card_level;
 static uint32_t      s_card_since;
 static bool          s_card_handled;
+static uint32_t      s_mount_try;    /* mount attempts for the present card */
 static uint32_t      s_tracks;
 static char          s_names[MEDIA_NAME_POOL];      /* names, each '\0'-terminated */
 static uint16_t      s_order[MEDIA_MAX_TRACKS];     /* offsets into s_names, sorted by name */
@@ -117,7 +124,7 @@ static void unmount(void)
   s_tracks = 0;
 }
 
-static void mount_and_scan(void)
+static bool mount_and_scan(void)
 {
   static DIR     dir;
   static FILINFO fi;
@@ -126,9 +133,9 @@ static void mount_and_scan(void)
   FRESULT fr = f_mount(&USERFatFs, USERPath, 1);   /* 1: mount now (runs sd_init) */
   if (fr != FR_OK)
   {
-    printf("[sd] mount failed: FatFs error %d\r\n", (int)fr);
-    set_state(MEDIA_ERROR);
-    return;
+    printf("[sd] mount failed: FatFs error %d, card init: %s\r\n", (int)fr,
+           sd_status_name(sd_last_init_status()));
+    return false;
   }
 
   const uint32_t mb = sd_sector_count() / 2048u;
@@ -164,8 +171,8 @@ static void mount_and_scan(void)
   if (fr != FR_OK)
   {
     printf("[sd] directory read failed: FatFs error %d\r\n", (int)fr);
-    set_state(MEDIA_ERROR);
-    return;
+    unmount();
+    return false;
   }
   if (dropped != 0u)
   {
@@ -178,14 +185,16 @@ static void mount_and_scan(void)
   }
   printf("[sd] %lu audio file(s) in the root folder, in name order\r\n", (unsigned long)s_tracks);
   set_state(MEDIA_READY);
+  return true;
 }
 
 void media_power_on(void)
 {
   s_powered = true;
   s_card_level = sd_card_present();
-  s_card_since = HAL_GetTick() - CARD_DEBOUNCE_MS;   /* act on the current level at once */
+  s_card_since = HAL_GetTick() - CARD_DEBOUNCE_MS;   /* card already in: mount after the rest of CARD_SETTLE_MS */
   s_card_handled = false;
+  s_mount_try = 0;
 }
 
 void media_power_off(void)
@@ -213,8 +222,11 @@ void media_poll(void)
     s_card_level = level;
     s_card_since = now;
     s_card_handled = false;
+    s_mount_try = 0;
   }
-  if (s_card_handled || now - s_card_since < CARD_DEBOUNCE_MS)
+  const uint32_t wait = !s_card_level ? CARD_DEBOUNCE_MS :
+                        (s_mount_try == 0u) ? CARD_SETTLE_MS : MOUNT_RETRY_MS;
+  if (s_card_handled || now - s_card_since < wait)
   {
     return;
   }
@@ -222,8 +234,30 @@ void media_poll(void)
 
   if (s_card_level)
   {
-    printf("[sd] card inserted\r\n");
-    mount_and_scan();
+    if (s_mount_try == 0u)
+    {
+      printf("[sd] card inserted\r\n");
+    }
+    s_mount_try++;
+    if (!mount_and_scan())
+    {
+      if (s_mount_try < MOUNT_TRIES && sd_card_present())
+      {
+        printf("[sd] attempt %lu of %u failed, retrying in %u ms\r\n", (unsigned long)s_mount_try,
+               MOUNT_TRIES, MOUNT_RETRY_MS);
+        s_card_handled = false;              /* try again after MOUNT_RETRY_MS */
+        s_card_since = HAL_GetTick();
+      }
+      else
+      {
+        printf("[sd] card could not be read after %lu attempt(s)\r\n", (unsigned long)s_mount_try);
+        set_state(MEDIA_ERROR);
+      }
+    }
+    else if (s_mount_try > 1u)
+    {
+      printf("[sd] mounted on attempt %lu\r\n", (unsigned long)s_mount_try);
+    }
   }
   else
   {

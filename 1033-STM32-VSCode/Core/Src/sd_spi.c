@@ -259,7 +259,7 @@ void sd_deinit(void)
   s_sectors = 0;
 }
 
-sd_status_t sd_init(void)
+static sd_status_t init_card(void)
 {
   uint8_t r7[4];
   uint8_t csd[16];
@@ -491,4 +491,19 @@ const char *sd_type_name(sd_type_t t)
     case SD_TYPE_SDHC_SDXC: return "SDHC/SDXC";
     default:                return "none";
   }
+}
+
+static sd_status_t s_last_init = SD_OK;
+
+/* sd_init is called by FatFs (disk_initialize), which keeps only pass/fail: the reason is kept
+   here for the log. */
+sd_status_t sd_init(void)
+{
+  s_last_init = init_card();
+  return s_last_init;
+}
+
+sd_status_t sd_last_init_status(void)
+{
+  return s_last_init;
 }
