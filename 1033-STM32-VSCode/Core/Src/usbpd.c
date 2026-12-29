@@ -4,6 +4,9 @@
  *
  * On every extension power-up:
  *  1. Wait until the STUSB4500 answers on I2C3 (device ID 0x25 or 0x21).
+ *  1a. Let its own start-up negotiation finish: wait for PE_SNK_READY, up to
+ *     USBPD_SETTLE_MS. If there is still no contract then (RDO 0), the source is USB-C
+ *     without PD (5 V only): report incompatible, without PDO writes or Soft_Reset.
  *  2. Write sink PDO2 and PDO3 = 20 V / 2.5 A into its working registers (NVM untouched)
  *     and set 3 active PDOs. PDO1 stays 5 V, as USB PD requires.
  *  3. Send a Soft_Reset message, so the source re-sends its capabilities and the
@@ -31,10 +34,14 @@
 #define USBPD_TARGET_MA            2500u
 #define USBPD_PROBE_INTERVAL_MS    20u
 #define USBPD_PROBE_TIMEOUT_MS     500u
+#define USBPD_SETTLE_MS            1500u  /* STUSB4500 found to its own start-up contract (bring-up 2026-12-28) */
 #define USBPD_LEAVE_READY_MS       100u   /* time allowed for PE_FSM to leave SNK_READY after the soft reset */
 #define USBPD_NEGOTIATION_MS       2000u  /* soft reset to SNK_READY */
 #define USBPD_POLL_INTERVAL_MS     10u
 #define USBPD_MAX_ATTEMPTS         3u
+#define USBPD_I2C_RETRY_MS         100u   /* PE_FSM reads may fail this long before it is an error: on unplug the
+                                             STUSB4500 (VBUS-powered) stops answering before the 50 ms 3V3
+                                             debounce reports the extension off (bring-up 2026-12-28) */
 
 /* Alerts left unmasked: the same set as ST's usb_pd_init */
 #define USBPD_ALERT_MASK (uint8_t)(0xFFu & ~(STUSB_AL_PRT_STATUS | STUSB_AL_PD_TYPEC_STATUS | \
@@ -46,6 +53,7 @@ typedef enum
 {
   ST_IDLE = 0,
   ST_PROBE,
+  ST_WAIT_SETTLE,
   ST_WAIT_LEAVE_READY,
   ST_WAIT_READY,
   ST_DONE
@@ -59,6 +67,10 @@ static uint32_t         s_last_poll;
 static uint8_t          s_ready_count;
 static uint8_t          s_attempts;   /* kept across power cycles, cleared on success */
 static volatile bool    s_alert_flag;
+static bool             s_i2c_failing;
+static bool             s_renegotiating; /* Soft_Reset sent, contract not settled yet */
+static bool             s_no_answer;     /* the STUSB4500 stopped answering on I2C (VBUS gone) */
+static uint32_t         s_i2c_fail_t0;
 
 static const uint32_t TARGET_PDO = STUSB_PDO_FIXED(USBPD_TARGET_MV, USBPD_TARGET_MA);
 
@@ -85,6 +97,7 @@ static void finish(usbpd_result_t r)
 {
   s_result = r;
   s_state = (r == USBPD_RESULT_ERROR) ? ST_IDLE : ST_DONE;
+  s_renegotiating = false;
   if (r == USBPD_RESULT_OK_20V)
   {
     s_attempts = 0;
@@ -96,6 +109,14 @@ static void fail(const char *what)
 {
   printf("[pd] error: %s\r\n", what);
   finish(USBPD_RESULT_ERROR);
+}
+
+/* The STUSB4500 is powered from VBUS only: no I2C answer means VBUS is gone, even if the
+   3V3 sense still reads high (back-powering through the I/O lines, bring-up 2026-12-28) */
+static void fail_no_answer(const char *what)
+{
+  s_no_answer = true;
+  fail(what);
 }
 
 static bool read_contract(void)
@@ -116,7 +137,7 @@ static void evaluate(const char *when)
 {
   if (!read_contract())
   {
-    fail("RDO read");
+    fail_no_answer("RDO read");
     return;
   }
   print_contract(when);
@@ -142,6 +163,28 @@ static void service_alert(void)
   }
 }
 
+/* PE_FSM read with a grace period: 1 = read, 0 = failed but still retrying, -1 = error reported */
+static int read_pe(uint8_t *pe, uint32_t now)
+{
+  if (stusb_read_pe_state(pe) == HAL_OK)
+  {
+    s_i2c_failing = false;
+    return 1;
+  }
+  if (!s_i2c_failing)
+  {
+    s_i2c_failing = true;
+    s_i2c_fail_t0 = now;
+  }
+  if (now - s_i2c_fail_t0 < USBPD_I2C_RETRY_MS)
+  {
+    return 0;
+  }
+  s_i2c_failing = false;
+  fail_no_answer("PE_FSM read");
+  return -1;
+}
+
 /* Device found: configure PDOs and start the renegotiation, or skip it when not needed. */
 static void configure(void)
 {
@@ -154,7 +197,7 @@ static void configure(void)
       stusb_read_snk_pdo(1, &pdo[0]) != HAL_OK || stusb_read_snk_pdo(2, &pdo[1]) != HAL_OK ||
       stusb_read_snk_pdo(3, &pdo[2]) != HAL_OK || !read_contract())
   {
-    fail("I2C read during configuration");
+    fail_no_answer("I2C read during configuration");
     return;
   }
   if (!attached)
@@ -205,6 +248,7 @@ static void configure(void)
   }
   s_state = ST_WAIT_LEAVE_READY;
   s_t0 = HAL_GetTick();
+  s_renegotiating = true;
 }
 
 void usbpd_start(void)
@@ -216,16 +260,20 @@ void usbpd_start(void)
   s_t0 = HAL_GetTick();
   s_last_poll = s_t0 - USBPD_PROBE_INTERVAL_MS;
   s_alert_flag = false;
+  s_i2c_failing = false;
+  s_no_answer = false;
 }
 
 void usbpd_stop(void)
 {
-  if (s_state == ST_WAIT_LEAVE_READY || s_state == ST_WAIT_READY)
+  if (s_renegotiating)
   {
     printf("[pd] power lost during negotiation (attempt %u)\r\n", s_attempts);
   }
   s_state = ST_IDLE;
   s_result = USBPD_RESULT_NONE;
+  s_renegotiating = false;
+  s_no_answer = false;
 }
 
 void usbpd_on_alert(void)
@@ -256,11 +304,53 @@ void usbpd_poll(void)
             break;
           }
           printf("[pd] STUSB4500 found (ID 0x%02X) after %lu ms\r\n", id, (unsigned long)(now - s_t0));
-          configure();
+          s_state = ST_WAIT_SETTLE;
+          s_t0 = now;
+          s_ready_count = 0;
         }
         else if (now - s_t0 >= USBPD_PROBE_TIMEOUT_MS)
         {
-          fail("STUSB4500 does not answer at 0x28");
+          fail_no_answer("STUSB4500 does not answer at 0x28");
+        }
+      }
+      break;
+
+    case ST_WAIT_SETTLE:
+      if (now - s_last_poll >= USBPD_POLL_INTERVAL_MS)
+      {
+        uint8_t pe = 0;
+        s_last_poll = now;
+        if (read_pe(&pe, now) != 1)
+        {
+          break;
+        }
+        s_ready_count = (pe == STUSB_PE_SNK_READY) ? (uint8_t)(s_ready_count + 1u) : 0u;
+        if (s_ready_count >= 2u)
+        {
+          printf("[pd] start-up contract after %lu ms\r\n", (unsigned long)(now - s_t0));
+          configure();
+        }
+        else if (now - s_t0 >= USBPD_SETTLE_MS)
+        {
+          if (!read_contract())
+          {
+            fail("RDO read");
+            break;
+          }
+          if (s_contract.rdo == 0u)
+          {
+            printf("[pd] no PD contract after %u ms (PE_FSM 0x%02X): USB-C supply without PD, 5 V only\r\n",
+                   (unsigned)USBPD_SETTLE_MS, pe);
+            print_contract("contract");
+            (void)stusb_clear_alerts(NULL);    /* start-up alerts are settled by this decision */
+            s_alert_flag = false;
+            finish(USBPD_RESULT_INCOMPATIBLE);
+          }
+          else
+          {
+            printf("[pd] PE_FSM 0x%02X after %u ms, contract present: continuing\r\n", pe, (unsigned)USBPD_SETTLE_MS);
+            configure();
+          }
         }
       }
       break;
@@ -269,9 +359,8 @@ void usbpd_poll(void)
     {
       uint8_t pe = 0;
       service_alert();
-      if (stusb_read_pe_state(&pe) != HAL_OK)
+      if (read_pe(&pe, now) != 1)
       {
-        fail("PE_FSM read");
         break;
       }
       if (pe != STUSB_PE_SNK_READY || now - s_t0 >= USBPD_LEAVE_READY_MS)
@@ -289,9 +378,8 @@ void usbpd_poll(void)
       {
         uint8_t pe = 0;
         s_last_poll = now;
-        if (stusb_read_pe_state(&pe) != HAL_OK)
+        if (read_pe(&pe, now) != 1)
         {
-          fail("PE_FSM read");
           break;
         }
         s_ready_count = (pe == STUSB_PE_SNK_READY) ? (uint8_t)(s_ready_count + 1u) : 0u;
@@ -303,7 +391,16 @@ void usbpd_poll(void)
         else if (now - s_t0 >= USBPD_NEGOTIATION_MS)
         {
           printf("[pd] PE_FSM 0x%02X after %u ms\r\n", pe, (unsigned)USBPD_NEGOTIATION_MS);
-          fail("negotiation timeout");
+          if (read_contract() && s_contract.rdo == 0u)
+          {
+            /* No PD contract at all: a USB-C supply without PD, not a driver fault */
+            printf("[pd] no PD contract: USB-C supply without PD, 5 V only\r\n");
+            finish(USBPD_RESULT_INCOMPATIBLE);
+          }
+          else
+          {
+            fail("negotiation timeout");
+          }
         }
       }
       break;
@@ -312,6 +409,11 @@ void usbpd_poll(void)
       service_alert();
       break;
   }
+}
+
+bool usbpd_no_answer(void)
+{
+  return s_no_answer;
 }
 
 usbpd_result_t usbpd_result(void)

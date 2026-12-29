@@ -83,11 +83,12 @@ static bool clocks_and_amp(uint32_t rate)
   HAL_Delay(2);                            /* clocks running before the DSP is enabled */
   if (tas_start(rate) != HAL_OK)
   {
-    printf("[amp] TAS5825P start failed (no answer at 0x4C or wrong die ID)\r\n");
+    printf("[amp] TAS5825P start failed\r\n");
     audio_out_stop();
     return false;
   }
-  printf("[amp] TAS5825P in Play, volume %d.%d dB\r\n", tas_volume() / 2, (tas_volume() % 2) ? 5 : 0);
+  printf("[amp] TAS5825P in Play (answered %lu ms after PDN high), volume %d.%d dB\r\n",
+         (unsigned long)tas_wake_ms(), tas_volume() / 2, (tas_volume() % 2) ? 5 : 0);
   return true;
 }
 

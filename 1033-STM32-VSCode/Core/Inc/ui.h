@@ -9,8 +9,12 @@
 #include <stdint.h>
 #include "media.h"
 #include "usbpd.h"
+#include "st7735.h"
 
 #define UI_BACKLIGHT_DEFAULT_PCT 50u
+
+void ui_set_backlight(uint8_t percent);   /* remembered for power-up; applied now if the display is on */
+void ui_header(const char *text, lcd_color_t colour);  /* top line of the playback screen (left of PAUSED) */
 
 void ui_power_up(void);                    /* display init + "checking supply" screen + backlight */
 void ui_show_supply(usbpd_result_t r, const usbpd_contract_t *c);

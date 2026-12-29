@@ -42,8 +42,8 @@ through the Morpho headers (CN7 / CN10), with several GND pins.
 | **Amplifier control** | TAS_PDN | PB14 | GPIO_Output, start low | Keeps the amp powered down until set up |
 | | TAS_FAULT | PC4 | GPIO_EXTI4, falling edge, pull-up | TAS5825P FAULTZ (open-drain) |
 | **USB PD** | PD_ALERT | PC3 | GPIO_EXTI3, falling edge, pull-up | STUSB4500 ALERT# (open-drain) |
-| **Buttons** | BTN_PLAY | PC0 | GPIO_EXTI0, falling edge, pull-up | Play/Pause |
-| | BTN_NEXT | PC1 | GPIO_EXTI1, falling edge, pull-up | Next Track |
+| **Buttons** | BTN_NEXT | PC0 | GPIO_EXTI0, falling edge, pull-up | Next Track: SW1, silkscreen "Next". Swapped in firmware 2026-12-28 (the silkscreen labels were on the other switches); the schematic still names this net BTN_PLAY until it is relabelled |
+| | BTN_PLAY | PC1 | GPIO_EXTI1, falling edge, pull-up | Play/Pause: SW2, silkscreen "Play/Pause" (schematic net still BTN_NEXT, see above) |
 | **Rotary encoder (SW3, Bourns PEC11R-4220K-S0024)** | ENC_A | PA0 (CN7-28) | TIM2_CH1, Encoder Mode TI1 and TI2 | Bourns suggested filter on the board: 10 kΩ pull-up to the extension 3V3, 10 kΩ series, 10 nF to GND (τ ≈ 100 µs). 24 pulses and 24 detents per turn, so one full quadrature cycle (4 counts) per detent: divide the count by 4 |
 | | ENC_B | PA1 (CN7-30) | TIM2_CH2 | Same filter as ENC_A. Swap A/B in firmware (or set the TI1 polarity inverted) if clockwise counts down |
 | | ENC_SW | PB5 (CN10-29) | GPIO_EXTI5, falling edge, pull-up | Push switch: same RC debounce as the buttons (10 kΩ pull-up, 100 nF, 1 kΩ series). Low = pressed |
@@ -68,6 +68,18 @@ brightness mode) was the user's decision:
   dark, and keep the maximum-duty cap given for LCD_BL above.
 - Save volume and brightness in flash, and restore them at start-up.
 
+Implemented in bring-up stage 6 (2026-12-28, `Core/Src/controls.c`, `Core/Src/settings.c`; tested on the board):
+- Encoder on TIM2 (PA0/PA1), 4 counts per detent, read in the main loop; ignored while the extension 3V3
+  is off (its pull-ups are unpowered) and resynchronised at power-on. `CONTROLS_ENC_INVERT` if the
+  direction is ever wrong (clockwise = up on this board).
+- Volume: 1 dB per detent, −60 dB to a **−6 dB cap** (`CONTROLS_VOL_CAP_HALF_DB`; Claude's conservative
+  choice, the 20 V PVDD limit is 0 dB). Shown in yellow on the playback screen's top line for 2 s.
+- Brightness: press ENC_SW; 10 levels on a gamma 2.2 curve, 4 % to the 80 % cap (level 8 = 50 %, the old
+  default); shown in cyan; press again or 5 s idle returns to volume.
+- Flash: last page of bank 2 (0x0807F800, dual-bank mode, 2 KB pages, so no stall of code in bank 1);
+  the linker script stops the program at 510K. 8-byte records appended, last valid one wins, page erased
+  when full. Saved 3 s after the last change, only if different; defaults −20 dB and level 8.
+
 ## Power-up rule (from the project plan)
 The firmware keeps every extension-board signal idle (outputs low or high-impedance) until EXT_3V3_SENSE
 is high, and returns them to idle when it goes low.
@@ -83,6 +95,14 @@ Implemented in `Core/Src/ext_power.c` (2026-12-13):
   re-initialised, PB6 back on TIM4_CH1 at 0 % duty
   (pin high with the inverted polarity, so the backlight is off). LCD_RST and TAS_PDN stay low until their
   drivers release them.
+- **Back-powering (found in bring-up, 2026-12-28):** with the board unplugged but the Nucleo powered, the
+  active lines (SD_CS, LCD_CS, SPI3 MOSI idling high, the internal pull-ups) fed an initialised SD card and
+  the display through their input clamp diodes and held the extension 3V3 at 2.65 V: EXT_3V3_SENSE stayed
+  high, so the firmware never went idle and the rail never fell (3V3 LED on, display dim). The STUSB4500 is
+  powered from VBUS only, so firmware now treats "STUSB4500 not answering on I2C while EXT_3V3_SENSE is high"
+  as VBUS gone: every signal goes idle until the sense drops (`ext_power_force_off()`). If the sense stays
+  high for 1 s with everything idle, the 3V3 is real: start-up runs again and shows the PD error, with no
+  further forced off until the sense has gone low. A later board revision could sense VBUS directly.
 
 No series resistors on the Morpho signal lines (decided 2026-12-12, after checking DS12288 Rev 6):
 - Every MCU pin used is FT or TT (PA0, PA1, PA4–PA7, PB0, PB12–PB15, PC1, PC3: TT_a; PC0, PC2: FT_a; PC4: FT_fa;
@@ -143,7 +163,7 @@ No series resistors on the Morpho signal lines (decided 2026-12-12, after checki
 - **Playback runs only** with the extension 3V3 on, a 20 V / 2.5 A contract and audio files on the card;
   TAS_PDN stays low otherwise. Losing the contract or pulling the card shuts the amplifier down properly;
   losing the 3V3 drops PDN at once.
-- **Buttons:** Play/Pause (PC0) mutes with the TAS5825P's volume ramp and feeds silence; Next (PC1) skips
+- **Buttons:** Play/Pause (PC1, swapped 2026-12-28) mutes with the TAS5825P's volume ramp and feeds silence; Next (PC0) skips
   to the next file. 250 ms lock-out on top of the board's RC debounce.
 - **FAULTZ** (PC4 falling): fault registers 0x70–0x73 logged to the serial port, then cleared.
 

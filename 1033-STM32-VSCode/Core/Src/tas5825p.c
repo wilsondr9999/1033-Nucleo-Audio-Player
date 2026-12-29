@@ -17,6 +17,7 @@
  */
 #include "tas5825p.h"
 #include "main.h"
+#include <stdio.h>
 
 extern I2C_HandleTypeDef hi2c3;
 
@@ -38,6 +39,14 @@ extern I2C_HandleTypeDef hi2c3;
 #define REG_BOOK          0x7Fu
 
 #define DIE_ID_TAS5825P   0x97u
+#define TAS_PDN_WAKE_MS   100u    /* PDN high to first I2C answer, at most */
+
+static uint32_t s_wake_ms;
+
+uint32_t tas_wake_ms(void)
+{
+  return s_wake_ms;
+}
 
 #define CTRL2_DIS_DSP     (1u << 4)
 #define CTRL2_MUTE        (1u << 3)
@@ -113,17 +122,23 @@ HAL_StatusTypeDef tas_start(uint32_t sample_rate)
 
   HAL_GPIO_WritePin(Aud_PDN_GPIO_Port, Aud_PDN_Pin, GPIO_PIN_SET);
 
-  /* I2C answers only once PDN is high; give it up to 20 ms */
-  for (uint32_t t0 = HAL_GetTick(); HAL_GetTick() - t0 < 20u;)
+  /* I2C answers only once PDN is high (SLASET9A gives no time). On the first board it ACKs at
+     once but DIE_ID reads 0x00 until the device has initialised (bring-up 2026-12-28), so wait
+     for the right ID, up to TAS_PDN_WAKE_MS, and log the time it took. */
+  const uint32_t t0 = HAL_GetTick();
+  while (HAL_GetTick() - t0 < TAS_PDN_WAKE_MS)
   {
-    if (rd(REG_DIE_ID, &id, 1) == HAL_OK)
+    st = rd(REG_DIE_ID, &id, 1);
+    if (st == HAL_OK && id == DIE_ID_TAS5825P)
     {
-      st = HAL_OK;
       break;
     }
   }
+  s_wake_ms = HAL_GetTick() - t0;
   if (st != HAL_OK || id != DIE_ID_TAS5825P)
   {
+    printf("[amp] TAS5825P DIE_ID: %s after %lu ms, id 0x%02X (expected 0x97)\r\n", st == HAL_OK ? "read" : "no answer",
+           (unsigned long)s_wake_ms, id);
     tas_pdn_low();
     return HAL_ERROR;
   }
@@ -132,25 +147,29 @@ HAL_StatusTypeDef tas_start(uint32_t sample_rate)
   if (wr(REG_PAGE, 0x00u) != HAL_OK || wr(REG_BOOK, 0x00u) != HAL_OK || wr(REG_PAGE, 0x00u) != HAL_OK ||
       wr(REG_DEVICE_CTRL2, ctrl2(STATE_HIZ)) != HAL_OK)   /* Hi-Z, DSP enabled */
   {
+    printf("[amp] TAS5825P page/book/Hi-Z write failed (I2C error 0x%08lX)\r\n", (unsigned long)HAL_I2C_GetError(&hi2c3));
     tas_pdn_low();
     return HAL_ERROR;
   }
   HAL_Delay(5);                                           /* at least 5 ms (9.5.3.1 step 5) */
 
+  int step = 0;
   st = tas_apply_ppc3_config();
-  if (st == HAL_OK) st = wr(REG_PAGE, 0x00u);
-  if (st == HAL_OK) st = wr(REG_BOOK, 0x00u);
-  if (st == HAL_OK) st = wr(REG_PAGE, 0x00u);
-  if (st == HAL_OK) st = wr(REG_SAP_CTRL1, SAP_I2S_24BIT);
-  if (st == HAL_OK) st = wr(REG_SIG_CH_CTRL, fs_mode(sample_rate));
-  if (st == HAL_OK) st = wr(REG_AGAIN, AGAIN_SETTING);
-  if (st == HAL_OK) st = wr(REG_DIG_VOL, vol_reg(s_vol_half_db));
-  if (st == HAL_OK) st = wr(REG_GPIO0_SEL, GPIO0_SEL_FAULTZ);
-  if (st == HAL_OK) st = wr(REG_GPIO_CTRL, 0x01u);        /* GPIO0 output (FAULTZ) */
-  if (st == HAL_OK) st = wr(REG_FAULT_CLEAR, 0x80u);
-  if (st == HAL_OK) st = wr(REG_DEVICE_CTRL2, ctrl2(STATE_PLAY));
+  if (st == HAL_OK) { step = 1; st = wr(REG_PAGE, 0x00u); }
+  if (st == HAL_OK) { step = 2; st = wr(REG_BOOK, 0x00u); }
+  if (st == HAL_OK) { step = 3; st = wr(REG_PAGE, 0x00u); }
+  if (st == HAL_OK) { step = 4; st = wr(REG_SAP_CTRL1, SAP_I2S_24BIT); }
+  if (st == HAL_OK) { step = 5; st = wr(REG_SIG_CH_CTRL, fs_mode(sample_rate)); }
+  if (st == HAL_OK) { step = 6; st = wr(REG_AGAIN, AGAIN_SETTING); }
+  if (st == HAL_OK) { step = 7; st = wr(REG_DIG_VOL, vol_reg(s_vol_half_db)); }
+  if (st == HAL_OK) { step = 8; st = wr(REG_GPIO0_SEL, GPIO0_SEL_FAULTZ); }
+  if (st == HAL_OK) { step = 9; st = wr(REG_GPIO_CTRL, 0x01u); }        /* GPIO0 output (FAULTZ) */
+  if (st == HAL_OK) { step = 10; st = wr(REG_FAULT_CLEAR, 0x80u); }
+  if (st == HAL_OK) { step = 11; st = wr(REG_DEVICE_CTRL2, ctrl2(STATE_PLAY)); }
   if (st != HAL_OK)
   {
+    printf("[amp] TAS5825P start sequence failed at step %d (0 = PPC3 config), I2C error 0x%08lX\r\n",
+           step, (unsigned long)HAL_I2C_GetError(&hi2c3));
     tas_pdn_low();
     return st;
   }

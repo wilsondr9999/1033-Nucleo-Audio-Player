@@ -539,8 +539,8 @@ static void MX_GPIO_Init(void)
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(SD_CS_GPIO_Port, SD_CS_Pin, GPIO_PIN_RESET);
 
-  /*Configure GPIO pins : BTN_Play_Pin BTN_Next_Pin PD_Alert_Pin Aud_FAULT_Pin */
-  GPIO_InitStruct.Pin = BTN_Play_Pin|BTN_Next_Pin|PD_Alert_Pin|Aud_FAULT_Pin;
+  /*Configure GPIO pins : BTN_Next_Pin BTN_Play_Pin PD_Alert_Pin Aud_FAULT_Pin */
+  GPIO_InitStruct.Pin = BTN_Next_Pin|BTN_Play_Pin|PD_Alert_Pin|Aud_FAULT_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
   GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
