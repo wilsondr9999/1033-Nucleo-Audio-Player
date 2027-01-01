@@ -44,9 +44,9 @@ Copy .wav and .mp3 files to the root folder of the card and insert it. Tracks pl
 Files in other formats are skipped.
 
 ## Fabrication
-The PCB is a 4-layer design, about 70 x 83 mm, made to OSH Park's 4-layer rules. The file [1033 Audio Test OSH Park Gerbers.zip](Fabrication/OSH%20Park%202026-12-14/1033%20Audio%20Test%20OSH%20Park%20Gerbers.zip) is ready to upload to [OSH Park](https://oshpark.com). The specifications used are in [1033 OshPark 4-Layer Specs](1033%20OshPark%204-Layer%20Specs.md).
+The PCB is a 4-layer design, about 70 x 83 mm, made to OSH Park's 4-layer rules. The file [1033 Audio Test OSH Park Gerbers.zip](Fabrication/20270101%20OSH%20Park/1033%20Audio%20Test%20OSH%20Park%20Gerbers.zip) is ready to upload to [OSH Park](https://oshpark.com). The specifications used are in [1033 OshPark 4-Layer Specs](1033%20OshPark%204-Layer%20Specs.md).
 
-For a solder stencil, use the [F_Paste](Fabrication/OSH%20Park%202026-12-14/1033%20Extension%20PCB%20for%20Audio%20Test-F_Paste.gtp) Gerber file. A 3D-printable [solder stencil jig](FreeCAD%20Project/Solder%20Stencil%20Jig/) holds the board and lines up the stencil.
+For a solder stencil, use the [F_Paste](Fabrication/20270101%20OSH%20Park/1033%20Extension%20PCB%20for%20Audio%20Test-F_Paste.gtp) Gerber file. A 3D-printable [solder stencil jig](FreeCAD%20Project/Solder%20Stencil%20Jig/) holds the board and lines up the stencil.
 
 ## Parts and Assembly
 All parts and manufacturer part numbers are in the [BOM](Fabrication/BOM%202026-12-14/1033%20BOM.csv). The display (East Rising ER-TFT0.96-4) is sold by its maker at [BuyDisplay.com](https://www.buydisplay.com/0-96-inch-mini-color-tft-lcd-display-module-80x160-ips-tft-st7735).
