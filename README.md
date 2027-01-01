@@ -24,6 +24,10 @@ The firmware is written for the NUCLEO-G474RE and decodes MP3 files in real time
 - A microSD card
 - Two speakers, wired to the 4-position terminal block
 
+**Other Nucleo-64 boards:** a different Nucleo-64 board may still work for .wav playback, but .mp3 playback needs an MCU with a floating-point unit (FPU) and enough speed to decode MP3 files in real time. Nucleo-64 boards based on the older STM32F series may not work properly.
+
+**Morpho sockets:** the Nucleo-64's Morpho headers have 19 pins per row (2 x 19), but the sockets on the bottom of this board have 20 per row (2 x 20), because those are much more widely available. Plug the board in with the extra pair of sockets hanging past the bottom end of the Nucleo's headers (past pins 37 and 38, nearest this board's bottom edge), not the top. Plugging it in one position off could damage the Nucleo, this board, or both.
+
 **Note:** the speaker outputs are bridge-tied. Never connect either speaker wire to ground, and don't join the two channels' wires together.
 
 ## Using It
