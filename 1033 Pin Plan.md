@@ -154,6 +154,10 @@ No series resistors on the Morpho signal lines (decided 2026-12-12, after checki
   Play. The firmware writes only book 0 / page 0 registers and leaves the DSP at its power-up defaults;
   `tas_apply_ppc3_config()` is the place for a PPC3 export if the default does not pass audio, or for
   speaker EQ. **First thing to check on hardware.**
+- **Left and right are swapped in firmware** (`AUDIO_SWAP_LR` in `Core/Inc/audio_out.h`): the TAS5825P plays
+  the I2S left channel on OUT_A (SLASET9A 9.4.2.1), but the board wires OUT_A to the R+/R- terminals and OUT_B
+  to L+/L-. Found 2027-01-01 with a left-only test file. In the fault registers, CH1 is therefore the R
+  terminals and CH2 the L terminals. Set it to 0 if a later board revision changes the wiring.
 - **I2S2 output** (`Core/Src/audio_out.c`): circular DMA over two halves of 2048 stereo frames (46 ms at
   44.1 kHz); the main loop refills the half just played and counts late refills as underruns. Rates
   16, 22.05, 32, 44.1 and 48 kHz (actual rates within 0.4 %, see clock notes).

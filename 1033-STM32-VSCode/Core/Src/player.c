@@ -549,8 +549,9 @@ static void amp_monitor(void)
   }
   if ((f.warning & 0x30u) != (s_amp_warn & 0x30u) && (f.warning & 0x30u) != 0u)
   {
+    /* CH1 is OUT_A, wired to the R terminals; CH2 is OUT_B, the L terminals (audio_out.h) */
     printf("[amp] cycle-by-cycle current limit warning:%s%s\r\n",
-           (f.warning & 0x20u) ? " left" : "", (f.warning & 0x10u) ? " right" : "");
+           (f.warning & 0x20u) ? " right (OUT_A)" : "", (f.warning & 0x10u) ? " left (OUT_B)" : "");
   }
   if ((f.chan | f.global1 | f.global2) != 0u)
   {

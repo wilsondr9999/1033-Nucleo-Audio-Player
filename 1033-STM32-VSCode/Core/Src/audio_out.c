@@ -119,6 +119,18 @@ int16_t *audio_out_next_half(void)
 
 void audio_out_filled(void)
 {
+#if AUDIO_SWAP_LR
+  if (s_filling >= 0)
+  {
+    int16_t *p = &s_buf[(uint32_t)s_filling * AUDIO_HALF_FRAMES * 2u];
+    for (uint32_t i = 0; i < AUDIO_HALF_FRAMES; i++, p += 2)
+    {
+      const int16_t l = p[0];
+      p[0] = p[1];
+      p[1] = l;
+    }
+  }
+#endif
   __disable_irq();
   if (s_need == s_filling)      /* a newer request (the other half) is kept */
   {
